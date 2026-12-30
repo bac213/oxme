@@ -4,8 +4,13 @@
 [![Zone 2: GPL-3.0](https://img.shields.io/badge/Zone%202%20(gpl3%2F)-GPL--3.0--only-orange.svg)](./gpl3/LICENSE)
 [![REUSE SPDX](https://img.shields.io/badge/SPDX%20Boundary-REUSE.toml-brightgreen.svg)](./REUSE.toml)
 [![Suite Version](https://img.shields.io/badge/Suite-v1.0.0--apache2%20(7%2F7%20Verified)-success.svg)](./MODEL_ROSTER.md)
+[![Main App](https://img.shields.io/badge/Main%20App-JLC--Easy--EDA--Pi--Agents-blueviolet.svg)](https://github.com/bac213/JLC-Easy-EDA-Pi-Agents/)
 
 **OXME** 是面向原理图（Schematic）与 PCB 自动布局、审查和知识检索的开源神经网络模型工厂与双许可发布仓。全套 `v1.0.0-apache2` 模型均基于**纯宽松开源硬件语料（`3,682` 个审计仓库、`1,163` 块多引擎标定主板）从零训练（From-Scratch Clean-Room）**，导出为轻量级跨平台 ONNX（全套 7 个模型仅 **`42.76 MB`**）。
+
+> [!NOTE]
+> **姐妹仓库 / 主工程开源地址**：[**bac213/JLC-Easy-EDA-Pi-Agents**](https://github.com/bac213/JLC-Easy-EDA-Pi-Agents/)  
+> 面向嘉立创 EDA 专业版的多角色 AI 硬件设计桌面工作台：集成 OXME 全套轻量级本地 ONNX 模型与 RAG 知识库，跑通选型验算、建封装、原理图、PCB 布线铺铜、丝印、DFM 与官方 DRC 闭环，支持防篡改哈希链审计与跨版本重放，免 `.eext` 插件直驱。
 
 ---
 
