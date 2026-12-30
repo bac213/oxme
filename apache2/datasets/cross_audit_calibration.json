@@ -1,0 +1,690 @@
+{
+  "boards": [
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "6/6",
+      "mean_sch_diff": 0.333,
+      "pcb_astra": 2.67,
+      "pcb_orig": 3.33,
+      "pgix_match": "6/6",
+      "project_id": "ad26__AliRezaJoodi_AVR_Projects_TrainingBoard_Dimmer_v1_0",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "8/8",
+      "mean_sch_diff": 0.25,
+      "pcb_astra": 3.67,
+      "pcb_orig": 3.33,
+      "pgix_match": "7/8",
+      "project_id": "ad26__gridballast_gridballastOpenHardware_Controller",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "6/6",
+      "mean_sch_diff": 0.277,
+      "pcb_astra": 3.67,
+      "pcb_orig": 4.0,
+      "pgix_match": "5/6",
+      "project_id": "ad26__iic_jku_SG13G2_ATBS_ADC_TE0890",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "23/24",
+      "mean_sch_diff": 0.165,
+      "pcb_astra": 4.0,
+      "pcb_orig": 4.0,
+      "pgix_match": "19/24",
+      "project_id": "ad26__Indemsys_Multifunctional_charger_BACKPMAN30_BACKPMAN3Rev1_0",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "6/7",
+      "mean_sch_diff": 0.429,
+      "pcb_astra": 4.0,
+      "pcb_orig": 3.67,
+      "pgix_match": "7/7",
+      "project_id": "ad26__Leonhard17_HobbyBot_RoboticArm_DevBoard_V2",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "13/13",
+      "mean_sch_diff": 0.33,
+      "pcb_astra": 1.67,
+      "pcb_orig": 1.0,
+      "pgix_match": "11/13",
+      "project_id": "ad26__PY1CX_Overkill_USB_HUB_USB_Hub",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "10/13",
+      "mean_sch_diff": 0.374,
+      "pcb_astra": 3.33,
+      "pcb_orig": 3.33,
+      "pgix_match": "13/13",
+      "project_id": "ad26__sjfricke_MrTruman_MRTRUMAN",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "10/11",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 3.33,
+      "pcb_orig": 3.67,
+      "pgix_match": "11/11",
+      "project_id": "jlc__jlc_012345kxy_ch32v203_4in1_esc_ProPrj___2026_08_23_ce2b",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "3/3",
+      "mean_sch_diff": 0.268,
+      "pcb_astra": 3.67,
+      "pcb_orig": 3.67,
+      "pgix_match": "3/3",
+      "project_id": "jlc__jlc_FJUTMTI_MTI_Hardware_Projects_26_R1_6d53",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "17/19",
+      "mean_sch_diff": 0.67,
+      "pcb_astra": 2.33,
+      "pcb_orig": 2.33,
+      "pgix_match": "15/19",
+      "project_id": "jlc__jlc_miclle_cybertrack_CyberTrack_A3_04f7",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": false,
+      "direction": "forward",
+      "l2_match": "2/2",
+      "mean_sch_diff": 0.752,
+      "pcb_astra": 3.33,
+      "pcb_orig": 3.0,
+      "pgix_match": "2/2",
+      "project_id": "jlc__jlc_MLH_999_LR2012_PA_8W_Lora_Board_Handheld_Mainboard_20261_1d20",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "4/4",
+      "mean_sch_diff": 0.165,
+      "pcb_astra": 3.33,
+      "pcb_orig": 3.0,
+      "pgix_match": "4/4",
+      "project_id": "jlc__jlc_OuYang_187569__ProPrj_21__2026_07_27_5ecb",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": false,
+      "direction": "forward",
+      "l2_match": "2/2",
+      "mean_sch_diff": 1.0,
+      "pcb_astra": 2.67,
+      "pcb_orig": 3.0,
+      "pgix_match": "2/2",
+      "project_id": "jlc__jlc_SimpleAstronaut_Agent_Light_Agent_Light_v1_layout_b273",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "13/13",
+      "mean_sch_diff": 0.505,
+      "pcb_astra": 3.67,
+      "pcb_orig": 3.33,
+      "pgix_match": "13/13",
+      "project_id": "kicad__ciborg971_ProtoBoard__ProtoBoard__e836ebc9",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "6/6",
+      "mean_sch_diff": 0.33,
+      "pcb_astra": 3.0,
+      "pcb_orig": 3.0,
+      "pgix_match": "6/6",
+      "project_id": "kicad__Freimor_HRDW-HIDKey__USB_duck_v2__b5bb6158",
+      "source_engine": "gemini_web"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "20/21",
+      "mean_sch_diff": 0.11,
+      "pcb_astra": 4.0,
+      "pcb_orig": 4.33,
+      "pgix_match": "20/21",
+      "project_id": "kicad__Gato513_kicad-mcp__hackrf-one__558d7355",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "7/7",
+      "mean_sch_diff": 0.5,
+      "pcb_astra": 3.67,
+      "pcb_orig": 4.0,
+      "pgix_match": "7/7",
+      "project_id": "kicad__jblang_z80ctrl__z80ctrlng__f92a4d56",
+      "source_engine": "gemini_web"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "9/9",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 4.0,
+      "pcb_orig": 4.0,
+      "pgix_match": "9/9",
+      "project_id": "kicad__jfedor2_hid-remapper__Remapper__c76b92da",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "6/6",
+      "mean_sch_diff": 0.33,
+      "pcb_astra": 2.67,
+      "pcb_orig": 3.0,
+      "pgix_match": "6/6",
+      "project_id": "kicad__JMET04_aicad-agent__wand__30f0d3e7",
+      "source_engine": "gemini_web"
+    },
+    {
+      "consensus_gold": false,
+      "direction": "forward",
+      "l2_match": "11/11",
+      "mean_sch_diff": 0.268,
+      "pcb_astra": 3.67,
+      "pcb_orig": 2.67,
+      "pgix_match": "9/11",
+      "project_id": "kicad__klaus-liebler_sensact__sensactHsNano2__9abe9282",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "7/7",
+      "mean_sch_diff": 0.33,
+      "pcb_astra": 3.33,
+      "pcb_orig": 4.0,
+      "pgix_match": "6/7",
+      "project_id": "kicad__LadyRoninEngineer_Si473x__MBRadioDual2__9a722897",
+      "source_engine": "gemini_web"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "10/11",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 3.33,
+      "pcb_orig": 3.67,
+      "pgix_match": "11/11",
+      "project_id": "kicad__Lakemountain-Keyboards_hardware__left__6f900ccf",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "10/20",
+      "mean_sch_diff": 0.186,
+      "pcb_astra": 3.67,
+      "pcb_orig": 3.67,
+      "pgix_match": "18/20",
+      "project_id": "kicad__lynchaj_duodyne__input-output.Media__08a5f4e9",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "forward",
+      "l2_match": "5/5",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 2.67,
+      "pcb_orig": 3.0,
+      "pgix_match": "5/5",
+      "project_id": "kicad__tuton-RCJ_2025PCB__04-line__79fd04cf",
+      "source_engine": "agy"
+    },
+    {
+      "consensus_gold": false,
+      "direction": "forward",
+      "l2_match": "3/3",
+      "mean_sch_diff": 1.0,
+      "pcb_astra": 3.0,
+      "pcb_orig": 2.67,
+      "pgix_match": "3/3",
+      "project_id": "kicad__webertom6_applied-elec__pcb_applied__0a806a31",
+      "source_engine": "gemini_web"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "1/1",
+      "mean_sch_diff": 0.629,
+      "pcb_astra": 3.33,
+      "pcb_orig": 3.67,
+      "pgix_match": "1/1",
+      "project_id": "ad26__akoen_SPICE_Y_SPICEBot",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "2/2",
+      "mean_sch_diff": 0.165,
+      "pcb_astra": 3.0,
+      "pcb_orig": 3.0,
+      "pgix_match": "2/2",
+      "project_id": "ad26__AliRezaJoodi_AVR_Projects_v1_0",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "3/3",
+      "mean_sch_diff": 0.191,
+      "pcb_astra": 3.67,
+      "pcb_orig": 3.67,
+      "pgix_match": "2/3",
+      "project_id": "ad26__bantybanty_USB_UART_ISO_CP2102_USB_UART_ISO_CP2102",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "4/5",
+      "mean_sch_diff": 0.5,
+      "pcb_astra": 3.67,
+      "pcb_orig": 3.67,
+      "pgix_match": "5/5",
+      "project_id": "ad26__daharoni_Miniscope_CMOS_Imaging_Sensor_PCB_Serializer4Sensor",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": false,
+      "direction": "reverse",
+      "l2_match": "2/2",
+      "mean_sch_diff": 0.1,
+      "pcb_astra": 2.33,
+      "pcb_orig": 3.33,
+      "pgix_match": "1/2",
+      "project_id": "ad26__lasithhaputhanthri_Restaurant_Robot_Working_LUNA",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "9/11",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 2.67,
+      "pcb_orig": 3.0,
+      "pgix_match": "11/11",
+      "project_id": "ad26__Surafelwd_Hardware_Based_Stepper_Motor_Angle_Controller_moto",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "0/17",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 2.0,
+      "pcb_orig": 2.67,
+      "pgix_match": "17/17",
+      "project_id": "ad26__zongr_ce_8_bit_CPU_FPGA_4bit_decoder",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "2/2",
+      "mean_sch_diff": 0.33,
+      "pcb_astra": 3.0,
+      "pcb_orig": 3.33,
+      "pgix_match": "2/2",
+      "project_id": "jlc__jlc_FJUTMTI_MTI_Hardware_Projects_676d",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": false,
+      "direction": "reverse",
+      "l2_match": "1/1",
+      "mean_sch_diff": 0.686,
+      "pcb_astra": 2.33,
+      "pcb_orig": 2.67,
+      "pgix_match": "1/1",
+      "project_id": "jlc__jlc_FJUTMTI_MTI_Hardware_Projects_ProPrj_2026_R1__2026_11_29_057d",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "16/17",
+      "mean_sch_diff": 0.5,
+      "pcb_astra": 2.67,
+      "pcb_orig": 3.0,
+      "pgix_match": "16/17",
+      "project_id": "jlc__jlc_flitfancy_Existime_FFS_20261020_ba2d",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "2/2",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 3.67,
+      "pcb_orig": 3.0,
+      "pgix_match": "2/2",
+      "project_id": "jlc__jlc_OuYang_187569__ProPrj_21__2026_07_27_238b",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "11/13",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 3.0,
+      "pcb_orig": 3.33,
+      "pgix_match": "13/13",
+      "project_id": "jlc__jlc_spinnyballs_KEY_N_DOCK_project_6852",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "12/15",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 3.0,
+      "pcb_orig": 3.67,
+      "pgix_match": "13/15",
+      "project_id": "jlc__jlc_XiangyuYue_boardwise_ProPrj___2026_09_16_2814",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "2/2",
+      "mean_sch_diff": 0.132,
+      "pcb_astra": 3.33,
+      "pcb_orig": 3.33,
+      "pgix_match": "2/2",
+      "project_id": "kicad__ADDTDR_Pitanga__ltp_kikad__1f3a7149",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "0/16",
+      "mean_sch_diff": 0.33,
+      "pcb_astra": 4.0,
+      "pcb_orig": 3.67,
+      "pgix_match": "0/16",
+      "project_id": "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "13/13",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 3.33,
+      "pcb_orig": 3.0,
+      "pgix_match": "13/13",
+      "project_id": "kicad__benanderman_spork-8__ALU__4e65cafd",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "16/16",
+      "mean_sch_diff": 0.33,
+      "pcb_astra": 3.33,
+      "pcb_orig": 3.67,
+      "pgix_match": "16/16",
+      "project_id": "kicad__boert_16M2164-Ersatz__16M2164_Ersatz_16dRAM__17b86d43",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "5/5",
+      "mean_sch_diff": 0.225,
+      "pcb_astra": 3.0,
+      "pcb_orig": 2.67,
+      "pgix_match": "5/5",
+      "project_id": "kicad__dannyandreev_TheLittleRascal-Electrical__Prime_Mover__4b0b5691",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "6/8",
+      "mean_sch_diff": 0.34,
+      "pcb_astra": 3.33,
+      "pcb_orig": 3.0,
+      "pgix_match": "8/8",
+      "project_id": "kicad__ideometre_BigMax__bigmax__76fd6b4e",
+      "source_engine": "codex_62sol"
+    },
+    {
+      "consensus_gold": true,
+      "direction": "reverse",
+      "l2_match": "11/11",
+      "mean_sch_diff": 0.0,
+      "pcb_astra": 2.67,
+      "pcb_orig": 3.33,
+      "pgix_match": "11/11",
+      "project_id": "kicad__MarkWestbroek_MusicBrain__musicbrain-matrix-c__0ca23f90",
+      "source_engine": "codex_62sol"
+    }
+  ],
+  "consensus_gold_count": 39,
+  "consensus_gold_pids": [
+    "ad26__AliRezaJoodi_AVR_Projects_TrainingBoard_Dimmer_v1_0",
+    "ad26__gridballast_gridballastOpenHardware_Controller",
+    "ad26__iic_jku_SG13G2_ATBS_ADC_TE0890",
+    "ad26__Indemsys_Multifunctional_charger_BACKPMAN30_BACKPMAN3Rev1_0",
+    "ad26__Leonhard17_HobbyBot_RoboticArm_DevBoard_V2",
+    "ad26__PY1CX_Overkill_USB_HUB_USB_Hub",
+    "ad26__sjfricke_MrTruman_MRTRUMAN",
+    "jlc__jlc_012345kxy_ch32v203_4in1_esc_ProPrj___2026_08_23_ce2b",
+    "jlc__jlc_FJUTMTI_MTI_Hardware_Projects_26_R1_6d53",
+    "jlc__jlc_miclle_cybertrack_CyberTrack_A3_04f7",
+    "jlc__jlc_OuYang_187569__ProPrj_21__2026_07_27_5ecb",
+    "kicad__ciborg971_ProtoBoard__ProtoBoard__e836ebc9",
+    "kicad__Freimor_HRDW-HIDKey__USB_duck_v2__b5bb6158",
+    "kicad__Gato513_kicad-mcp__hackrf-one__558d7355",
+    "kicad__jblang_z80ctrl__z80ctrlng__f92a4d56",
+    "kicad__jfedor2_hid-remapper__Remapper__c76b92da",
+    "kicad__JMET04_aicad-agent__wand__30f0d3e7",
+    "kicad__LadyRoninEngineer_Si473x__MBRadioDual2__9a722897",
+    "kicad__Lakemountain-Keyboards_hardware__left__6f900ccf",
+    "kicad__lynchaj_duodyne__input-output.Media__08a5f4e9",
+    "kicad__tuton-RCJ_2025PCB__04-line__79fd04cf",
+    "ad26__akoen_SPICE_Y_SPICEBot",
+    "ad26__AliRezaJoodi_AVR_Projects_v1_0",
+    "ad26__bantybanty_USB_UART_ISO_CP2102_USB_UART_ISO_CP2102",
+    "ad26__daharoni_Miniscope_CMOS_Imaging_Sensor_PCB_Serializer4Sensor",
+    "ad26__Surafelwd_Hardware_Based_Stepper_Motor_Angle_Controller_moto",
+    "ad26__zongr_ce_8_bit_CPU_FPGA_4bit_decoder",
+    "jlc__jlc_FJUTMTI_MTI_Hardware_Projects_676d",
+    "jlc__jlc_flitfancy_Existime_FFS_20261020_ba2d",
+    "jlc__jlc_OuYang_187569__ProPrj_21__2026_07_27_238b",
+    "jlc__jlc_spinnyballs_KEY_N_DOCK_project_6852",
+    "jlc__jlc_XiangyuYue_boardwise_ProPrj___2026_09_16_2814",
+    "kicad__ADDTDR_Pitanga__ltp_kikad__1f3a7149",
+    "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+    "kicad__benanderman_spork-8__ALU__4e65cafd",
+    "kicad__boert_16M2164-Ersatz__16M2164_Ersatz_16dRAM__17b86d43",
+    "kicad__dannyandreev_TheLittleRascal-Electrical__Prime_Mover__4b0b5691",
+    "kicad__ideometre_BigMax__bigmax__76fd6b4e",
+    "kicad__MarkWestbroek_MusicBrain__musicbrain-matrix-c__0ca23f90"
+  ],
+  "engines": {
+    "agy": {
+      "boards_audited": 20,
+      "l2_exact_match_rate": 0.9038,
+      "matched_ics_total": 208,
+      "pcb_grade": {
+        "astra_mean": 3.334,
+        "equating_linear": {
+          "a": 0.8601,
+          "b": 0.4957,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        },
+        "mae": 0.3,
+        "mean_bias_raw_minus_astra": -0.034,
+        "n": 20,
+        "pearson_r": 0.8356,
+        "raw_mean": 3.3,
+        "spearman_rho": 0.7586
+      },
+      "pgix_exact_match_rate": 0.9135,
+      "sch_grade": {
+        "astra_mean": 3.752,
+        "equating_linear": {
+          "a": 1.0622,
+          "b": -0.0806,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        },
+        "mae": 0.309,
+        "mean_bias_raw_minus_astra": -0.144,
+        "n": 97,
+        "pearson_r": 0.7962,
+        "raw_mean": 3.609,
+        "spearman_rho": 0.7651
+      },
+      "scheme_grade": {
+        "astra_mean": 3.654,
+        "equating_linear": {
+          "a": 0.8562,
+          "b": 0.3134,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        },
+        "mae": 0.382,
+        "mean_bias_raw_minus_astra": 0.248,
+        "n": 208,
+        "pearson_r": 0.7644,
+        "raw_mean": 3.901,
+        "spearman_rho": 0.7601
+      }
+    },
+    "codex_62sol": {
+      "boards_audited": 20,
+      "l2_exact_match_rate": 0.7284,
+      "matched_ics_total": 162,
+      "pcb_grade": {
+        "astra_mean": 3.067,
+        "equating_linear": {
+          "a": 1.4268,
+          "b": -1.5478,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        },
+        "mae": 0.366,
+        "mean_bias_raw_minus_astra": 0.168,
+        "n": 20,
+        "pearson_r": 0.5758,
+        "raw_mean": 3.234,
+        "spearman_rho": 0.5468
+      },
+      "pgix_exact_match_rate": 0.8704,
+      "sch_grade": {
+        "astra_mean": 3.547,
+        "equating_linear": {
+          "a": 0.933,
+          "b": -0.0242,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        },
+        "mae": 0.345,
+        "mean_bias_raw_minus_astra": 0.281,
+        "n": 83,
+        "pearson_r": 0.8419,
+        "raw_mean": 3.827,
+        "spearman_rho": 0.8398
+      },
+      "scheme_grade": {
+        "astra_mean": 3.241,
+        "equating_linear": {
+          "a": 1.0342,
+          "b": -0.0693,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        },
+        "mae": 0.287,
+        "mean_bias_raw_minus_astra": -0.04,
+        "n": 162,
+        "pearson_r": 0.855,
+        "raw_mean": 3.201,
+        "spearman_rho": 0.8464
+      }
+    },
+    "gemini_web": {
+      "boards_audited": 5,
+      "l2_exact_match_rate": 1.0,
+      "matched_ics_total": 29,
+      "pcb_grade": {
+        "astra_mean": 3.134,
+        "equating_linear": {
+          "a": 0.6099,
+          "b": 1.1006,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        },
+        "mae": 0.332,
+        "mean_bias_raw_minus_astra": 0.2,
+        "n": 5,
+        "pearson_r": 0.8205,
+        "raw_mean": 3.334,
+        "spearman_rho": 0.73
+      },
+      "pgix_exact_match_rate": 0.9655,
+      "sch_grade": {
+        "astra_mean": 3.445,
+        "equating_linear": {
+          "a": 0.7606,
+          "b": 0.613,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        },
+        "mae": 0.498,
+        "mean_bias_raw_minus_astra": 0.278,
+        "n": 6,
+        "pearson_r": 0.8205,
+        "raw_mean": 3.723,
+        "spearman_rho": 0.308
+      },
+      "scheme_grade": {
+        "astra_mean": 3.207,
+        "equating_linear": {
+          "a": 1.3874,
+          "b": -2.6058,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        },
+        "mae": 0.983,
+        "mean_bias_raw_minus_astra": 0.983,
+        "n": 29,
+        "pearson_r": 0.6509,
+        "raw_mean": 4.19,
+        "spearman_rho": 0.5069
+      }
+    }
+  },
+  "generated_at": "2026-12-26T18:00:52",
+  "reference_auditor": "codex_gpt_6_3_astra_audit",
+  "total_completed_audits": 45
+}

@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oxme.dev/schemas/oxme.model-manifest.v2.schema.json",
+  "title": "OXME Unified Neural Model Manifest v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "suite_version",
+    "edition",
+    "zone",
+    "license_spdx",
+    "target_distribution",
+    "permissive_only",
+    "training_lineage",
+    "status",
+    "generated_at",
+    "git_commit",
+    "contracts",
+    "allowed_upstream_spdx",
+    "forbidden_upstream_spdx",
+    "models",
+    "companion_assets"
+  ],
+  "properties": {
+    "schema": {
+      "const": "oxme.model-manifest.v2"
+    },
+    "suite_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.-]+)?$"
+    },
+    "edition": {
+      "type": "string",
+      "enum": ["apache2-permissive", "gpl3-extended"]
+    },
+    "zone": {
+      "type": "string",
+      "enum": ["apache2", "gpl3"]
+    },
+    "license_spdx": {
+      "type": "string",
+      "enum": ["Apache-2.0", "GPL-3.0-only"]
+    },
+    "target_distribution": {
+      "type": "string",
+      "enum": ["default_bundled_fallback", "optional_standalone_download"]
+    },
+    "permissive_only": {
+      "type": "boolean"
+    },
+    "training_lineage": {
+      "type": "string",
+      "enum": ["from_scratch_clean_room", "extended_3cad"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["complete", "partial_staging"]
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "git_commit": {
+      "type": "string"
+    },
+    "contracts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^oxme\\.[a-z_]+\\.v[0-9]+$"
+      }
+    },
+    "allowed_upstream_spdx": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "forbidden_upstream_spdx": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "role",
+          "contract",
+          "suite_version",
+          "edition",
+          "license_spdx",
+          "training_lineage",
+          "research_ref",
+          "runtime",
+          "path",
+          "bytes",
+          "sha256",
+          "opset",
+          "op_count",
+          "inputs",
+          "outputs"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "sense",
+              "draft",
+              "draft_judge",
+              "macro",
+              "micro",
+              "micro_judge_balanced",
+              "micro_judge_copper"
+            ]
+          },
+          "role": { "type": "string" },
+          "contract": {
+            "type": "string",
+            "pattern": "^oxme\\.[a-z_]+\\.v[0-9]+$"
+          },
+          "suite_version": { "type": "string" },
+          "edition": {
+            "type": "string",
+            "enum": ["apache2-permissive", "gpl3-extended"]
+          },
+          "license_spdx": {
+            "type": "string",
+            "enum": ["Apache-2.0", "GPL-3.0-only"]
+          },
+          "training_lineage": {
+            "type": "string",
+            "enum": ["from_scratch_clean_room", "extended_3cad"]
+          },
+          "research_ref": { "type": "string" },
+          "runtime": {
+            "type": "string",
+            "enum": ["rust_zero_dep", "onnxruntime"]
+          },
+          "legacy_ids": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "legacy_path": { "type": "string" },
+          "tiers": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": ["k", "nms_top"],
+              "properties": {
+                "k": { "type": "integer", "minimum": 1 },
+                "nms_top": { "type": "integer", "minimum": 1 }
+              }
+            }
+          },
+          "path": { "type": "string" },
+          "bytes": { "type": "integer", "minimum": 1 },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "opset": { "type": "integer", "const": 17 },
+          "op_count": { "type": "integer", "minimum": 1 },
+          "inputs": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": ["dtype", "shape"],
+              "properties": {
+                "dtype": { "type": "string" },
+                "shape": {
+                  "type": "array",
+                  "items": { "type": ["string", "integer"] }
+                }
+              }
+            }
+          },
+          "outputs": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": ["dtype", "shape"],
+              "properties": {
+                "dtype": { "type": "string" },
+                "shape": {
+                  "type": "array",
+                  "items": { "type": ["string", "integer"] }
+                }
+              }
+            }
+          },
+          "metrics_summary": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "companion_assets": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["contract", "path", "bytes", "sha256"],
+        "properties": {
+          "contract": { "type": "string" },
+          "path": { "type": "string" },
+          "bytes": { "type": "integer", "minimum": 1 },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "pending_models": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

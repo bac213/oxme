@@ -1,0 +1,14 @@
+OXME v1.0.0 Apache-2.0 Permissive Model Suite (`apache2/`)
+Copyright 2026 OXME Contributors
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these model weights, manifests, or companion packs except in compliance with
+the License. See `apache2/LICENSE` for the complete verbatim license text.
+
+All neural weights in this directory were trained strictly From-Scratch
+(`from_scratch_clean_room`) exclusively on permissive open-source hardware
+designs (zero GPL, LGPL, AGPL, CC-BY-SA, CERN-OHL-S/W/1.2, or NC corpora; zero
+legacy copyleft weight initialization or rollouts).
+
+Complete upstream open-hardware repository attributions are listed in
+`apache2/THIRD_PARTY_NOTICES.md`.

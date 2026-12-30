@@ -1,0 +1,109 @@
+{
+  "contract": "oxme.rag-manifest.v1",
+  "suite_version": "1.0.0",
+  "license_zone": "apache2",
+  "license": "Apache-2.0",
+  "generated_at": "2026-12-27T20:39:28Z",
+  "pure_permissive_verified": true,
+  "zero_competitor_verified": true,
+  "source_valid_projects": 1163,
+  "source_subcircuits_total": 9050,
+  "recommended_production_lite": [
+    "distilled-rag-pack.lite.json",
+    "seed-modules.lite.json",
+    "recurring-pitfalls.lite.json"
+  ],
+  "artifacts": [
+    {
+      "file": "distilled-rag-pack.lite.json",
+      "role": "distilled_rag_lite",
+      "bytes": 5052291,
+      "size_mb": 4.82,
+      "sha256": "bfea22b1e2803010878736cc34e44908556e140deaa0e16487051443d8285e3e",
+      "counts": {
+        "schemes": 555,
+        "submodules": 560,
+        "project_schemes": 250,
+        "l2_categories": 28,
+        "max_per_l2": 20
+      }
+    },
+    {
+      "file": "distilled-rag-pack.json",
+      "role": "distilled_rag_full",
+      "bytes": 16364887,
+      "size_mb": 15.61,
+      "sha256": "6e2359f67eb9655f59fa06fd951f1ba333b5b09b74182541fa47f9c30b79e5a0",
+      "counts": {
+        "schemes": 1443,
+        "submodules": 1452,
+        "project_schemes": 1163,
+        "l2_categories": 28,
+        "max_per_l2": 54
+      }
+    },
+    {
+      "file": "seed-modules.lite.json",
+      "role": "seed_modules_lite",
+      "bytes": 3190662,
+      "size_mb": 3.04,
+      "sha256": "fa07f88a2201ec0e93e830774e02ef2ab37770b417eae544c1e727af583b4406",
+      "counts": {
+        "modules": 696,
+        "trust_level": "board_proven"
+      }
+    },
+    {
+      "file": "seed-modules.json",
+      "role": "seed_modules_full",
+      "bytes": 14613591,
+      "size_mb": 13.94,
+      "sha256": "23deb1fc5efeeebb0841b48b072acb1fd666307466e03423d97b95ff1ae77b4c",
+      "counts": {
+        "modules": 2078
+      }
+    },
+    {
+      "file": "pgix_labels.jsonl",
+      "role": "pgix_v3_labels",
+      "bytes": 7481936,
+      "size_mb": 7.14,
+      "sha256": "54904e7c96e5243d95f2e4329afcdc7ce206d1d4935784418e05b992f281a3cd",
+      "counts": {
+        "subcircuits": 9050
+      }
+    },
+    {
+      "file": "recurring-pitfalls.lite.json",
+      "role": "recurring_pitfalls_lite",
+      "bytes": 356300,
+      "size_mb": 0.34,
+      "sha256": "8d7e225029e6d27d001af25fac6d28fc1abd01c8c7f3828ecc484413bb9de931",
+      "counts": {
+        "pitfalls": 240,
+        "by_kind": {
+          "review_pitfall": 213,
+          "pcb_defect": 15,
+          "sch_defect": 12
+        },
+        "min_project_support": 3,
+        "max_project_support": 717
+      }
+    },
+    {
+      "file": "recurring-pitfalls.json",
+      "role": "recurring_pitfalls_full",
+      "bytes": 743396,
+      "size_mb": 0.71,
+      "sha256": "9515e139cddbf96f961280453a195bb083cf0a313165d0be3c440b9ee0c0e307",
+      "counts": {
+        "pitfalls": 583,
+        "by_kind": {
+          "review_pitfall": 377,
+          "pcb_defect": 65,
+          "sch_defect": 141
+        }
+      }
+    }
+  ]
+}

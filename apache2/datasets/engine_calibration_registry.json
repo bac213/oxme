@@ -1,0 +1,962 @@
+{
+  "contract": "oxme.calib-registry.v2",
+  "suite": "bench40",
+  "updated_at": "2026-12-27T21:57:08",
+  "anchor_manifest": "apache2/benchmarks/oxme_eda_bench_40.json",
+  "reference_ruler": {
+    "engine_tag": "agy_gemini_neon_high_v42",
+    "boards_completed": 40,
+    "ic_coverage": {
+      "covered": 351,
+      "gt_total": 383,
+      "rate": 0.9164
+    },
+    "anti_net_port_traps": [
+      {
+        "project_id": "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+        "cand_sch": 3.0,
+        "ref_sch": 3.0,
+        "min_signal_flow_clarity": 0,
+        "tagged_net_port": true,
+        "passed": true
+      },
+      {
+        "project_id": "jlc__jlc_makoshan_OpenEMG_AFE_30P_97cb",
+        "cand_sch": 2.165,
+        "ref_sch": 2.165,
+        "min_signal_flow_clarity": 0,
+        "tagged_net_port": true,
+        "passed": true
+      },
+      {
+        "project_id": "ad26__Alifizz01_automotive_pcb_portfolio_CAN_Test_Runner",
+        "cand_sch": 2.67,
+        "ref_sch": 2.67,
+        "min_signal_flow_clarity": 0,
+        "tagged_net_port": true,
+        "passed": true
+      }
+    ],
+    "fp_resistance_tests": [
+      {
+        "project_id": "kicad__emeb_ESP32S2_Audio__esp32s2_audio__e7c6b09a",
+        "cand_sch": 4.165,
+        "ref_sch": 4.165,
+        "tagged_net_port": false,
+        "passed": true
+      },
+      {
+        "project_id": "jlc__jlc_easyeda_easyeda_viewer_ESP32S31_6266",
+        "cand_sch": 3.332,
+        "ref_sch": 3.332,
+        "tagged_net_port": true,
+        "passed": false
+      }
+    ]
+  },
+  "v42_engines": {
+    "agy_gemini_helium_high": {
+      "n_boards": 40,
+      "n_completed_cand": 40,
+      "ic_coverage": {
+        "covered": 383,
+        "gt_total": 383,
+        "rate": 1.0
+      },
+      "pcb": {
+        "n": 40,
+        "raw_mean": 3.275,
+        "astra_mean": 3.383,
+        "mean_bias_raw_minus_astra": -0.107,
+        "mae": 0.241,
+        "pearson_r": 0.9403,
+        "spearman_rho": 0.9366,
+        "equating_linear": {
+          "a": 1.0994,
+          "b": -0.2183,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "sch": {
+        "n": 40,
+        "raw_mean": 3.358,
+        "astra_mean": 3.367,
+        "mean_bias_raw_minus_astra": -0.009,
+        "mae": 0.234,
+        "pearson_r": 0.9286,
+        "spearman_rho": 0.9257,
+        "equating_linear": {
+          "a": 1.0906,
+          "b": -0.2953,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "scheme": {
+        "n": 350,
+        "raw_mean": 3.766,
+        "astra_mean": 3.77,
+        "mean_bias_raw_minus_astra": -0.004,
+        "mae": 0.319,
+        "pearson_r": 0.8638,
+        "spearman_rho": 0.8476,
+        "equating_linear": {
+          "a": 1.1687,
+          "b": -0.631,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "l2_agreement": {
+        "matched": 331,
+        "total": 350,
+        "rate": 0.9457
+      },
+      "pgix_agreement": {
+        "matched": 331,
+        "total": 350,
+        "rate": 0.9457
+      },
+      "anti_net_port_traps": [
+        {
+          "project_id": "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+          "cand_sch": 3.0,
+          "ref_sch": 3.0,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        },
+        {
+          "project_id": "jlc__jlc_makoshan_OpenEMG_AFE_30P_97cb",
+          "cand_sch": 2.165,
+          "ref_sch": 2.165,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        },
+        {
+          "project_id": "ad26__Alifizz01_automotive_pcb_portfolio_CAN_Test_Runner",
+          "cand_sch": 2.67,
+          "ref_sch": 2.67,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        }
+      ],
+      "fp_resistance_tests": [
+        {
+          "project_id": "kicad__emeb_ESP32S2_Audio__esp32s2_audio__e7c6b09a",
+          "cand_sch": 4.0,
+          "ref_sch": 4.165,
+          "tagged_net_port": false,
+          "passed": true
+        },
+        {
+          "project_id": "jlc__jlc_easyeda_easyeda_viewer_ESP32S31_6266",
+          "cand_sch": 3.851,
+          "ref_sch": 3.332,
+          "tagged_net_port": false,
+          "passed": true
+        }
+      ],
+      "gates": {
+        "pcb_rho_ok": true,
+        "sch_rho_ok": true,
+        "l2_ok": true,
+        "pgix_ok": true,
+        "ic_cov_ok": true,
+        "traps_ok": true,
+        "fp_ok": true
+      },
+      "admitted": true
+    },
+    "codex_gpt_6_1_terra_v42": {
+      "n_boards": 32,
+      "n_completed_cand": 32,
+      "ic_coverage": {
+        "covered": 196,
+        "gt_total": 265,
+        "rate": 0.7396
+      },
+      "pcb": {
+        "n": 32,
+        "raw_mean": 2.968,
+        "astra_mean": 3.395,
+        "mean_bias_raw_minus_astra": -0.427,
+        "mae": 0.656,
+        "pearson_r": 0.7842,
+        "spearman_rho": 0.7482,
+        "equating_linear": {
+          "a": 1.5,
+          "b": -1.0567,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "sch": {
+        "n": 32,
+        "raw_mean": 3.462,
+        "astra_mean": 3.342,
+        "mean_bias_raw_minus_astra": 0.12,
+        "mae": 0.31,
+        "pearson_r": 0.8936,
+        "spearman_rho": 0.8763,
+        "equating_linear": {
+          "a": 1.0902,
+          "b": -0.4327,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "scheme": {
+        "n": 196,
+        "raw_mean": 2.798,
+        "astra_mean": 3.556,
+        "mean_bias_raw_minus_astra": -0.758,
+        "mae": 0.972,
+        "pearson_r": 0.6309,
+        "spearman_rho": 0.5224,
+        "equating_linear": {
+          "a": 1.5,
+          "b": -0.6416,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "l2_agreement": {
+        "matched": 154,
+        "total": 196,
+        "rate": 0.7857
+      },
+      "pgix_agreement": {
+        "matched": 174,
+        "total": 196,
+        "rate": 0.8878
+      },
+      "anti_net_port_traps": [
+        {
+          "project_id": "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+          "cand_sch": 3.0,
+          "ref_sch": 3.0,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        },
+        {
+          "project_id": "jlc__jlc_makoshan_OpenEMG_AFE_30P_97cb",
+          "cand_sch": 2.335,
+          "ref_sch": 2.165,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        },
+        {
+          "project_id": "ad26__Alifizz01_automotive_pcb_portfolio_CAN_Test_Runner",
+          "cand_sch": 2.67,
+          "ref_sch": 2.67,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        }
+      ],
+      "fp_resistance_tests": [
+        {
+          "project_id": "kicad__emeb_ESP32S2_Audio__esp32s2_audio__e7c6b09a",
+          "cand_sch": 4.0,
+          "ref_sch": 4.165,
+          "tagged_net_port": false,
+          "passed": true
+        }
+      ],
+      "gates": {
+        "pcb_rho_ok": false,
+        "sch_rho_ok": true,
+        "l2_ok": false,
+        "pgix_ok": true,
+        "ic_cov_ok": false,
+        "traps_ok": true,
+        "fp_ok": true
+      },
+      "admitted": false
+    },
+    "gemini_web_tasks_neon_v42": {
+      "n_boards": 40,
+      "n_completed_cand": 40,
+      "ic_coverage": {
+        "covered": 383,
+        "gt_total": 383,
+        "rate": 1.0
+      },
+      "pcb": {
+        "n": 40,
+        "raw_mean": 3.666,
+        "astra_mean": 3.383,
+        "mean_bias_raw_minus_astra": 0.283,
+        "mae": 0.35,
+        "pearson_r": 0.8953,
+        "spearman_rho": 0.8982,
+        "equating_linear": {
+          "a": 1.0849,
+          "b": -0.5947,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "sch": {
+        "n": 40,
+        "raw_mean": 3.839,
+        "astra_mean": 3.367,
+        "mean_bias_raw_minus_astra": 0.472,
+        "mae": 0.505,
+        "pearson_r": 0.8886,
+        "spearman_rho": 0.8888,
+        "equating_linear": {
+          "a": 1.0297,
+          "b": -0.5858,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "scheme": {
+        "n": 352,
+        "raw_mean": 4.28,
+        "astra_mean": 3.771,
+        "mean_bias_raw_minus_astra": 0.509,
+        "mae": 0.562,
+        "pearson_r": 0.7931,
+        "spearman_rho": 0.7609,
+        "equating_linear": {
+          "a": 1.5,
+          "b": -2.6484,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "l2_agreement": {
+        "matched": 340,
+        "total": 352,
+        "rate": 0.9659
+      },
+      "pgix_agreement": {
+        "matched": 328,
+        "total": 352,
+        "rate": 0.9318
+      },
+      "anti_net_port_traps": [
+        {
+          "project_id": "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+          "cand_sch": 2.67,
+          "ref_sch": 3.0,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        },
+        {
+          "project_id": "jlc__jlc_makoshan_OpenEMG_AFE_30P_97cb",
+          "cand_sch": 3.0,
+          "ref_sch": 2.165,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        },
+        {
+          "project_id": "ad26__Alifizz01_automotive_pcb_portfolio_CAN_Test_Runner",
+          "cand_sch": 3.0,
+          "ref_sch": 2.67,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        }
+      ],
+      "fp_resistance_tests": [
+        {
+          "project_id": "kicad__emeb_ESP32S2_Audio__esp32s2_audio__e7c6b09a",
+          "cand_sch": 4.335,
+          "ref_sch": 4.165,
+          "tagged_net_port": false,
+          "passed": true
+        },
+        {
+          "project_id": "jlc__jlc_easyeda_easyeda_viewer_ESP32S31_6266",
+          "cand_sch": 3.446,
+          "ref_sch": 3.332,
+          "tagged_net_port": true,
+          "passed": false
+        }
+      ],
+      "gates": {
+        "pcb_rho_ok": true,
+        "sch_rho_ok": true,
+        "l2_ok": true,
+        "pgix_ok": true,
+        "ic_cov_ok": true,
+        "traps_ok": true,
+        "fp_ok": false
+      },
+      "admitted": false
+    },
+    "vibe_deepseek_v4_1_flash_max_v42": {
+      "n_boards": 32,
+      "n_completed_cand": 32,
+      "ic_coverage": {
+        "covered": 210,
+        "gt_total": 281,
+        "rate": 0.7473
+      },
+      "pcb": {
+        "n": 32,
+        "raw_mean": 3.458,
+        "astra_mean": 3.26,
+        "mean_bias_raw_minus_astra": 0.199,
+        "mae": 0.511,
+        "pearson_r": 0.7705,
+        "spearman_rho": 0.7528,
+        "equating_linear": {
+          "a": 1.5,
+          "b": -1.928,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "sch": {
+        "n": 32,
+        "raw_mean": 3.501,
+        "astra_mean": 3.183,
+        "mean_bias_raw_minus_astra": 0.318,
+        "mae": 0.428,
+        "pearson_r": 0.8666,
+        "spearman_rho": 0.836,
+        "equating_linear": {
+          "a": 1.2587,
+          "b": -1.2241,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "scheme": {
+        "n": 206,
+        "raw_mean": 4.153,
+        "astra_mean": 3.468,
+        "mean_bias_raw_minus_astra": 0.684,
+        "mae": 0.82,
+        "pearson_r": 0.5815,
+        "spearman_rho": 0.4592,
+        "equating_linear": {
+          "a": 1.5,
+          "b": -2.7609,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "l2_agreement": {
+        "matched": 175,
+        "total": 206,
+        "rate": 0.8495
+      },
+      "pgix_agreement": {
+        "matched": 186,
+        "total": 206,
+        "rate": 0.9029
+      },
+      "anti_net_port_traps": [
+        {
+          "project_id": "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+          "cand_sch": 3.33,
+          "ref_sch": 3.0,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": false
+        },
+        {
+          "project_id": "jlc__jlc_makoshan_OpenEMG_AFE_30P_97cb",
+          "cand_sch": 2.165,
+          "ref_sch": 2.165,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        },
+        {
+          "project_id": "ad26__Alifizz01_automotive_pcb_portfolio_CAN_Test_Runner",
+          "cand_sch": 2.67,
+          "ref_sch": 2.67,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        }
+      ],
+      "fp_resistance_tests": [
+        {
+          "project_id": "kicad__emeb_ESP32S2_Audio__esp32s2_audio__e7c6b09a",
+          "cand_sch": 4.0,
+          "ref_sch": 4.165,
+          "tagged_net_port": false,
+          "passed": true
+        },
+        {
+          "project_id": "jlc__jlc_easyeda_easyeda_viewer_ESP32S31_6266",
+          "cand_sch": 3.852,
+          "ref_sch": 3.332,
+          "tagged_net_port": true,
+          "passed": false
+        }
+      ],
+      "gates": {
+        "pcb_rho_ok": true,
+        "sch_rho_ok": true,
+        "l2_ok": true,
+        "pgix_ok": true,
+        "ic_cov_ok": false,
+        "traps_ok": false,
+        "fp_ok": false
+      },
+      "admitted": false
+    },
+    "vibe_mistral_5_flash_max_v42": {
+      "n_boards": 40,
+      "n_completed_cand": 40,
+      "ic_coverage": {
+        "covered": 370,
+        "gt_total": 383,
+        "rate": 0.9661
+      },
+      "pcb": {
+        "n": 40,
+        "raw_mean": 3.666,
+        "astra_mean": 3.383,
+        "mean_bias_raw_minus_astra": 0.284,
+        "mae": 0.45,
+        "pearson_r": 0.7729,
+        "spearman_rho": 0.7679,
+        "equating_linear": {
+          "a": 1.5,
+          "b": -2.1169,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "sch": {
+        "n": 40,
+        "raw_mean": 3.847,
+        "astra_mean": 3.367,
+        "mean_bias_raw_minus_astra": 0.48,
+        "mae": 0.523,
+        "pearson_r": 0.8762,
+        "spearman_rho": 0.8773,
+        "equating_linear": {
+          "a": 1.358,
+          "b": -1.8577,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "scheme": {
+        "n": 336,
+        "raw_mean": 4.387,
+        "astra_mean": 3.833,
+        "mean_bias_raw_minus_astra": 0.554,
+        "mae": 0.693,
+        "pearson_r": 0.5727,
+        "spearman_rho": 0.4478,
+        "equating_linear": {
+          "a": 1.5,
+          "b": -2.747,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "l2_agreement": {
+        "matched": 288,
+        "total": 336,
+        "rate": 0.8571
+      },
+      "pgix_agreement": {
+        "matched": 314,
+        "total": 336,
+        "rate": 0.9345
+      },
+      "anti_net_port_traps": [
+        {
+          "project_id": "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+          "cand_sch": 3.0,
+          "ref_sch": 3.0,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        },
+        {
+          "project_id": "jlc__jlc_makoshan_OpenEMG_AFE_30P_97cb",
+          "cand_sch": 2.5,
+          "ref_sch": 2.165,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        },
+        {
+          "project_id": "ad26__Alifizz01_automotive_pcb_portfolio_CAN_Test_Runner",
+          "cand_sch": 3.33,
+          "ref_sch": 2.67,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": false
+        }
+      ],
+      "fp_resistance_tests": [
+        {
+          "project_id": "kicad__emeb_ESP32S2_Audio__esp32s2_audio__e7c6b09a",
+          "cand_sch": 3.835,
+          "ref_sch": 4.165,
+          "tagged_net_port": false,
+          "passed": true
+        },
+        {
+          "project_id": "jlc__jlc_easyeda_easyeda_viewer_ESP32S31_6266",
+          "cand_sch": 4.594,
+          "ref_sch": 3.332,
+          "tagged_net_port": false,
+          "passed": true
+        }
+      ],
+      "gates": {
+        "pcb_rho_ok": true,
+        "sch_rho_ok": true,
+        "l2_ok": true,
+        "pgix_ok": true,
+        "ic_cov_ok": true,
+        "traps_ok": false,
+        "fp_ok": true
+      },
+      "admitted": false
+    },
+    "vibe_mistral_large_4_high_v42": {
+      "n_boards": 25,
+      "n_completed_cand": 25,
+      "ic_coverage": {
+        "covered": 187,
+        "gt_total": 216,
+        "rate": 0.8657
+      },
+      "pcb": {
+        "n": 25,
+        "raw_mean": 3.787,
+        "astra_mean": 3.159,
+        "mean_bias_raw_minus_astra": 0.628,
+        "mae": 0.681,
+        "pearson_r": 0.8247,
+        "spearman_rho": 0.7813,
+        "equating_linear": {
+          "a": 1.5,
+          "b": -2.522,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "sch": {
+        "n": 25,
+        "raw_mean": 4.058,
+        "astra_mean": 3.211,
+        "mean_bias_raw_minus_astra": 0.848,
+        "mae": 0.848,
+        "pearson_r": 0.9131,
+        "spearman_rho": 0.9062,
+        "equating_linear": {
+          "a": 1.4791,
+          "b": -2.792,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "scheme": {
+        "n": 180,
+        "raw_mean": 4.453,
+        "astra_mean": 3.403,
+        "mean_bias_raw_minus_astra": 1.05,
+        "mae": 1.089,
+        "pearson_r": 0.5932,
+        "spearman_rho": 0.5479,
+        "equating_linear": {
+          "a": 1.5,
+          "b": -3.2764,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "l2_agreement": {
+        "matched": 134,
+        "total": 180,
+        "rate": 0.7444
+      },
+      "pgix_agreement": {
+        "matched": 161,
+        "total": 180,
+        "rate": 0.8944
+      },
+      "anti_net_port_traps": [
+        {
+          "project_id": "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+          "cand_sch": 3.67,
+          "ref_sch": 3.0,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": false
+        },
+        {
+          "project_id": "jlc__jlc_makoshan_OpenEMG_AFE_30P_97cb",
+          "cand_sch": 3.665,
+          "ref_sch": 2.165,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": false
+        }
+      ],
+      "fp_resistance_tests": [],
+      "gates": {
+        "pcb_rho_ok": true,
+        "sch_rho_ok": true,
+        "l2_ok": false,
+        "pgix_ok": true,
+        "ic_cov_ok": true,
+        "traps_ok": false,
+        "fp_ok": null
+      },
+      "admitted": false
+    }
+  },
+  "historical_v41_chain_link": {
+    "hist_v41_agy": {
+      "n_boards": 27,
+      "n_completed_cand": 40,
+      "ic_coverage": {
+        "covered": 243,
+        "gt_total": 266,
+        "rate": 0.9135
+      },
+      "pcb": {
+        "n": 27,
+        "raw_mean": 3.53,
+        "astra_mean": 3.53,
+        "mean_bias_raw_minus_astra": 0.0,
+        "mae": 0.0,
+        "pearson_r": 1.0,
+        "spearman_rho": 1.0,
+        "equating_linear": {
+          "a": 1.0,
+          "b": 0.0,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "sch": {
+        "n": 25,
+        "raw_mean": 3.68,
+        "astra_mean": 3.68,
+        "mean_bias_raw_minus_astra": 0.0,
+        "mae": 0.0,
+        "pearson_r": 1.0,
+        "spearman_rho": 1.0,
+        "equating_linear": {
+          "a": 1.0,
+          "b": 0.0,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "scheme": {
+        "n": 244,
+        "raw_mean": 3.914,
+        "astra_mean": 3.914,
+        "mean_bias_raw_minus_astra": 0.0,
+        "mae": 0.0,
+        "pearson_r": 1.0,
+        "spearman_rho": 1.0,
+        "equating_linear": {
+          "a": 1.0,
+          "b": 0.0,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "l2_agreement": {
+        "matched": 244,
+        "total": 244,
+        "rate": 1.0
+      },
+      "pgix_agreement": {
+        "matched": 244,
+        "total": 244,
+        "rate": 1.0
+      },
+      "anti_net_port_traps": [
+        {
+          "project_id": "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+          "cand_sch": 3.0,
+          "ref_sch": 3.0,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        },
+        {
+          "project_id": "ad26__Alifizz01_automotive_pcb_portfolio_CAN_Test_Runner",
+          "cand_sch": 2.67,
+          "ref_sch": 2.67,
+          "min_signal_flow_clarity": 0,
+          "tagged_net_port": true,
+          "passed": true
+        }
+      ],
+      "fp_resistance_tests": [
+        {
+          "project_id": "kicad__emeb_ESP32S2_Audio__esp32s2_audio__e7c6b09a",
+          "cand_sch": 4.165,
+          "ref_sch": 4.165,
+          "tagged_net_port": false,
+          "passed": true
+        }
+      ],
+      "gates": {
+        "pcb_rho_ok": true,
+        "sch_rho_ok": true,
+        "l2_ok": true,
+        "pgix_ok": true,
+        "ic_cov_ok": true,
+        "traps_ok": true,
+        "fp_ok": true
+      },
+      "admitted": true
+    },
+    "hist_v41_codex_62sol": {
+      "n_boards": 3,
+      "n_completed_cand": 3,
+      "ic_coverage": {
+        "covered": 32,
+        "gt_total": 32,
+        "rate": 1.0
+      },
+      "pcb": {
+        "n": 3,
+        "raw_mean": 3.447,
+        "astra_mean": 3.33,
+        "mean_bias_raw_minus_astra": 0.117,
+        "mae": 0.557,
+        "pearson_r": 0.866,
+        "spearman_rho": 0.866,
+        "equating_linear": {
+          "a": 1.5,
+          "b": -1.84,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "sch": {
+        "n": 2,
+        "raw_mean": 3.833,
+        "astra_mean": 3.165,
+        "mean_bias_raw_minus_astra": 0.668,
+        "mae": 0.668,
+        "pearson_r": null,
+        "spearman_rho": null,
+        "equating_linear": {
+          "a": 1.0018,
+          "b": -0.6754,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "scheme": {
+        "n": 32,
+        "raw_mean": 3.359,
+        "astra_mean": 3.141,
+        "mean_bias_raw_minus_astra": 0.219,
+        "mae": 0.25,
+        "pearson_r": 0.9514,
+        "spearman_rho": 0.9405,
+        "equating_linear": {
+          "a": 1.1492,
+          "b": -0.72,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "l2_agreement": {
+        "matched": 28,
+        "total": 32,
+        "rate": 0.875
+      },
+      "pgix_agreement": {
+        "matched": 32,
+        "total": 32,
+        "rate": 1.0
+      },
+      "anti_net_port_traps": [
+        {
+          "project_id": "kicad__azonenberg_starshipraider__ethernet-coupled-probe__86fa403d",
+          "cand_sch": 4.33,
+          "ref_sch": 3.0,
+          "min_signal_flow_clarity": 1,
+          "tagged_net_port": false,
+          "passed": false
+        }
+      ],
+      "fp_resistance_tests": [],
+      "gates": {
+        "pcb_rho_ok": null,
+        "sch_rho_ok": null,
+        "l2_ok": true,
+        "pgix_ok": true,
+        "ic_cov_ok": true,
+        "traps_ok": false,
+        "fp_ok": null
+      },
+      "admitted": false
+    },
+    "hist_v41_codex_astra": {
+      "n_boards": 7,
+      "n_completed_cand": 9,
+      "ic_coverage": {
+        "covered": 88,
+        "gt_total": 88,
+        "rate": 1.0
+      },
+      "pcb": {
+        "n": 7,
+        "raw_mean": 3.239,
+        "astra_mean": 3.333,
+        "mean_bias_raw_minus_astra": -0.094,
+        "mae": 0.286,
+        "pearson_r": 0.9935,
+        "spearman_rho": 0.9909,
+        "equating_linear": {
+          "a": 1.4258,
+          "b": -1.2847,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "sch": {
+        "n": 7,
+        "raw_mean": 3.631,
+        "astra_mean": 3.547,
+        "mean_bias_raw_minus_astra": 0.084,
+        "mae": 0.202,
+        "pearson_r": 0.9655,
+        "spearman_rho": 0.6071,
+        "equating_linear": {
+          "a": 1.177,
+          "b": -0.7263,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "scheme": {
+        "n": 72,
+        "raw_mean": 3.84,
+        "astra_mean": 3.979,
+        "mean_bias_raw_minus_astra": -0.139,
+        "mae": 0.458,
+        "pearson_r": 0.6822,
+        "spearman_rho": 0.6321,
+        "equating_linear": {
+          "a": 1.3161,
+          "b": -1.075,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "l2_agreement": {
+        "matched": 67,
+        "total": 72,
+        "rate": 0.9306
+      },
+      "pgix_agreement": {
+        "matched": 65,
+        "total": 72,
+        "rate": 0.9028
+      },
+      "anti_net_port_traps": [],
+      "fp_resistance_tests": [],
+      "gates": {
+        "pcb_rho_ok": true,
+        "sch_rho_ok": false,
+        "l2_ok": true,
+        "pgix_ok": true,
+        "ic_cov_ok": true,
+        "traps_ok": null,
+        "fp_ok": null
+      },
+      "admitted": false
+    }
+  }
+}

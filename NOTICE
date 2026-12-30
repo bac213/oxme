@@ -1,0 +1,13 @@
+OXME — Open EDA / PCB Neural Model Factory
+Copyright 2026 OXME Contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE and
+LICENSES/Apache-2.0.txt), with the sole exception of the isolated optional
+extended release zone under `gpl3/`, which is governed exclusively by the GNU
+General Public License v3.0 (GPL-3.0-only; see gpl3/LICENSE and
+LICENSES/GPL-3.0-only.txt).
+
+See REUSE.toml and LICENSING.md for the exact path-to-license boundary map.
+See apache2/THIRD_PARTY_NOTICES.md for the complete attribution ledger of
+permissive open-source hardware repositories used to train the Apache-2.0
+clean-room model suite.

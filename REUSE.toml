@@ -1,0 +1,42 @@
+version = 1
+
+# =============================================================================
+# OXME Dual-License Zone Specification (FSFE REUSE 3.3 / SPDX Machine-Readable)
+#
+# Zone 1 — Apache-2.0 (`/` source code, contracts, schemas, research & `apache2/`)
+# Zone 2 — GPL-3.0-only (`gpl3/` strictly isolated optional extended zone)
+# =============================================================================
+
+# Default: All repository source code, schemas, docs, research & `apache2/` zone
+[[annotations]]
+path = "**"
+precedence = "override"
+SPDX-FileCopyrightText = "OXME Contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Explicit Apache-2.0 Permissive Release Zone
+[[annotations]]
+path = "apache2/**"
+precedence = "override"
+SPDX-FileCopyrightText = "OXME Contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Explicit GPL-3.0-only Extended Release Zone (STRICTLY ISOLATED)
+[[annotations]]
+path = "gpl3/**"
+precedence = "override"
+SPDX-FileCopyrightText = "OXME Contributors"
+SPDX-License-Identifier = "GPL-3.0-only"
+
+# License texts themselves
+[[annotations]]
+path = "LICENSES/Apache-2.0.txt"
+precedence = "override"
+SPDX-FileCopyrightText = "Apache Software Foundation"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "LICENSES/GPL-3.0-only.txt"
+precedence = "override"
+SPDX-FileCopyrightText = "Free Software Foundation, Inc."
+SPDX-License-Identifier = "GPL-3.0-only"

@@ -1,0 +1,54 @@
+{
+  "schema": "oxme.dataset-manifest.v1",
+  "suite_version": "1.0.0",
+  "zone": "apache2",
+  "license_spdx": "Apache-2.0",
+  "permissive_only": true,
+  "generated_at": "2026-12-27T20:36:44Z",
+  "annotation_schema": "eda_project_v4.1",
+  "summary": {
+    "primary_projects": 1163,
+    "cross_audit_records": 45,
+    "cad_breakdown": {
+      "ad26": 515,
+      "jlc": 166,
+      "kicad": 482
+    },
+    "spdx_breakdown": {
+      "Apache-2.0": 164,
+      "BSD-2-Clause": 12,
+      "BSD-3-Clause": 45,
+      "CC-BY-3.0": 1,
+      "CC-BY-4.0": 19,
+      "CC0-1.0": 41,
+      "CERN-OHL-P-2.0": 62,
+      "ISC": 3,
+      "MIT": 780,
+      "MIT License": 13,
+      "MIT-0": 1,
+      "Public Domain": 3,
+      "Unlicense": 19
+    }
+  },
+  "files": {
+    "primary_annotations": {
+      "path": "v4_project_annotations_apache2.jsonl.gz",
+      "records": 1163,
+      "raw_bytes": 54294926,
+      "bytes": 15698516,
+      "sha256": "bc1eb1ab496054d87ad68d3ee8d951964848d8d3e863778aeae3396ef19ae91c"
+    },
+    "cross_audit_annotations": {
+      "path": "v4_cross_audit_apache2.jsonl.gz",
+      "records": 45,
+      "raw_bytes": 1893061,
+      "bytes": 468033,
+      "sha256": "83f704585f65cfee361e3ff9d31f0149023efbbc2c8f52b63724c0345a772169"
+    },
+    "cross_audit_calibration": {
+      "path": "cross_audit_calibration.json",
+      "bytes": 20982,
+      "sha256": "a47b5a69c0bd318f10d46bae3ec788f2fa418bc67f756ed6d02ceaafa67937c7"
+    }
+  }
+}

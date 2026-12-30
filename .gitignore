@@ -1,0 +1,50 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Temp bundles & OS / IDE clutter
+.bundles_tmp/
+/dist_release/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.log
+src/core/rag/tools_ad26/batch_jobs.txt
+src/core/rag/tools_ad26/batch_run.log
+
+# Heavy local raw CAD corpora, workspaces, training binaries & paper PDFs (root-anchored so apache2/datasets & gpl3/datasets stay tracked!)
+/datasets/
+*excluded_copyleft*/
+**/annotations_excluded_copyleft/
+/models/
+/legacy_weights/
+/legacy_archive/
+/research/papers/
+/research/paper_notes_next6/raw/
+/tools/
+
+# Keep apache2/ & gpl3/ LICENSE / NOTICE / README / THIRD_PARTY_NOTICES / manifest.json in Git, ignore heavy release binaries
+apache2/models/**/*.onnx
+apache2/models/**/*.pt
+apache2/models/**/*.bin
+apache2/models/**/*.jsonl
+apache2/models/**/*.npz
+apache2/rag/**/*.json
+!apache2/rag/manifest.json
+apache2/rag/**/*.jsonl
+apache2/rag/**/*.sqlite
+gpl3/models/**/*.onnx
+gpl3/models/**/*.pt
+gpl3/models/**/*.bin
+gpl3/models/**/*.jsonl
+gpl3/models/**/*.npz
+gpl3/rag/**/*.json
+gpl3/rag/**/*.jsonl
+gpl3/rag/**/*.sqlite

@@ -1,0 +1,41 @@
+{
+  "schema": "oxme.dataset-manifest.v1",
+  "suite_version": "1.0.0",
+  "zone": "gpl3",
+  "license_spdx": "GPL-3.0-only",
+  "permissive_only": false,
+  "generated_at": "2026-12-27T20:36:44Z",
+  "annotation_schema": "eda_project_v4.1",
+  "allowed_extra_spdx": [
+    "CC BY-SA 4.0",
+    "CC-BY-SA-4.0",
+    "GPL-3.0",
+    "GPL-3.0-only",
+    "GPL-3.0-or-later",
+    "LGPL-2.1",
+    "LGPL-2.1-only",
+    "LGPL-2.1-or-later",
+    "LGPL-3.0",
+    "LGPL-3.0-only",
+    "LGPL-3.0-or-later"
+  ],
+  "excluded_incompatible_counts": {},
+  "summary": {
+    "extra_gpl3_compatible_projects": 11,
+    "cad_breakdown": {
+      "kicad": 11
+    },
+    "spdx_breakdown": {
+      "CC-BY-SA-4.0": 11
+    }
+  },
+  "files": {
+    "extra_annotations": {
+      "path": "v4_project_annotations_gpl3_extra.jsonl.gz",
+      "records": 11,
+      "raw_bytes": 508461,
+      "bytes": 155259,
+      "sha256": "f365cfa2202fc338a6329bef37bf0502ef41f9d91ecf67f560daef9a0c25a50a"
+    }
+  }
+}
