@@ -32,12 +32,13 @@ os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
 torch.set_num_threads(1)
 
 HERE = Path(__file__).resolve().parent
+OXME_ROOT = HERE.parents[3]
 OUT_DIR = HERE / "out"
-EXPORTS = Path(r"E:\rwkk\tools\pcb-rag-judge-lab\altium_flagships\exports")
-INVENTORY = Path(r"E:\rwkk\tools\pcb-rag-judge-lab\altium_flagships\altium_geometry_inventory.json")
-CATALOG = Path(r"E:\rwkk\tools\pcb-rag-judge-lab\altium_flagships\new_board_catalog.json")
-TARGET_PACK = Path(r"E:\rwkk\tools\pcb-foundation\data\unified\macro_boardflow_v1\boardflow_macro_v1.pt.gz")
-MACRO_SOURCE = Path(r"E:\rwkk\tools\pcb-macro-lab\src\extract_macro_dataset.py")
+EXPORTS = OXME_ROOT / "datasets" / "raw_cad" / "ad26_exports"
+INVENTORY = OXME_ROOT / "datasets" / "raw_cad" / "ad26_manifests" / "altium_geometry_inventory.json"
+CATALOG = OXME_ROOT / "datasets" / "raw_cad" / "ad26_manifests" / "new_board_catalog.json"
+TARGET_PACK = OXME_ROOT / "datasets" / "training_packs" / "permissive_pcb" / "macro_boardflow_v1" / "boardflow_macro_v1.pt.gz"
+MACRO_SOURCE = OXME_ROOT / "src" / "core" / "macro" / "src" / "extract_macro_dataset.py"
 
 # The macro source's stable limits are retained as explicit quality gates.
 MIN_OUTLINE_POINTS = 3

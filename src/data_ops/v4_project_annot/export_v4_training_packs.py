@@ -75,6 +75,7 @@ ENGINE_NAME_TO_ID = {
     "mistral_5_flash": 3,
     "codex_astra": 4,
     "codex_62sol": 5,
+    "mistral_5_flash_nopersona": 6,
 }
 
 PERM_SPDX_TP: Set[str] = {
@@ -119,6 +120,8 @@ def _norm_repo(repo: str) -> str:
 def _engine_family(eng: str) -> str:
     e = str(eng or "").lower()
     if "mistral_5_flash" in e or "mistral-5-flash" in e:
+        if "nopersona" in e:
+            return "mistral_5_flash_nopersona"
         return "mistral_5_flash"
     if e.startswith("gemini_web"):
         return "gemini_web"
@@ -248,6 +251,7 @@ REGISTRY_KEY_BY_FAMILY = {
     "agy_helium": "agy_gemini_helium_high",
     "gemini_web": "gemini_web_tasks_neon_v42",
     "mistral_5_flash": "vibe_mistral_5_flash_max_v42",
+    "mistral_5_flash_nopersona": "vibe_mistral_5_flash_max_v42_nopersona",
 }
 
 
@@ -314,7 +318,7 @@ def build_engine_calibrator(
     }
 
     metric_to_reg = {"pcb_grade": "pcb", "sch_grade": "sch", "scheme_grade": "scheme"}
-    for fam in ("agy_helium", "gemini_web", "mistral_5_flash", "codex_astra", "codex_62sol"):
+    for fam in ("agy_helium", "gemini_web", "mistral_5_flash", "mistral_5_flash_nopersona", "codex_astra", "codex_62sol"):
         cal_table[fam] = {}
         reg_key = REGISTRY_KEY_BY_FAMILY.get(fam, "")
         re_obj = reg_engines.get(reg_key) or {}

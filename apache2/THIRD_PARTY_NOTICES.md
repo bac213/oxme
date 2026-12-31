@@ -1,11 +1,11 @@
 # Third-Party Open-Hardware Attribution Notices (`OXME v4.0.0-apache2`)
 
 - **Suite Version**: `4.0.0` (`apache2-permissive` — Full 5-Line Clean-Room From-Scratch Suite)
-- **Generated At**: `2026-12-28 17:52:22`
+- **Generated At**: `2026-12-31 08:52:56`
 - **Permissive-Only Verified**: `true` (`0` GPL / LGPL / CERN-OHL-S / CERN-OHL-W / CERN-OHL-1.2 / CC-BY-SA / NC boards included)
-- **Total Verified Permissive Repositories**: `3682` unique `(repo, cad)` entries covering `5967` unique board IDs across SCH, Sense, Macro, and Micro
-- **Unique Repos by CAD**: `{'ad26': 678, 'jlc': 106, 'kicad': 2898}`
-- **Unique Repos by SPDX License**: `{'Apache-2.0': 422, 'BSD License': 1, 'BSD-2-Clause': 48, 'BSD-3-Clause': 126, 'CC BY 3.0': 1, 'CC-BY-3.0': 4, 'CC-BY-4.0': 89, 'CC0 1.0': 1, 'CC0-1.0': 112, 'CERN-OHL-P-2.0': 223, 'ISC': 5, 'MIT': 2590, 'MIT License': 7, 'MIT-0': 1, 'Public Domain': 2, 'Unlicense': 50}`
+- **Total Verified Permissive Repositories**: `3983` unique `(repo, cad)` entries covering `6430` unique board IDs across SCH, Sense, Macro, and Micro
+- **Unique Repos by CAD**: `{'ad26': 715, 'jlc': 138, 'kicad': 3130}`
+- **Unique Repos by SPDX License**: `{'Apache-2.0': 463, 'BSD License': 1, 'BSD-2-Clause': 51, 'BSD-3-Clause': 134, 'CC BY 3.0': 1, 'CC-BY-3.0': 4, 'CC-BY-4.0': 106, 'CC0 1.0': 1, 'CC0-1.0': 122, 'CERN-OHL-P-2.0': 266, 'ISC': 5, 'MIT': 2762, 'MIT License': 7, 'MIT-0': 1, 'Public Domain': 2, 'Unlicense': 55, 'WTFPL': 2}`
 
 All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `micro_judge_balanced`,
 `micro_judge_copper`) and companion assets in `apache2/` were trained strictly
@@ -73,6 +73,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `alliedvision/adapter_Toradex_Ixora_Carrier` | ad26 | `MIT` | Macro, Micro | 1 |
 | `alliedvision/adapter_Wandboard_i.MX6` | ad26 | `MIT` | Macro, Micro | 1 |
 | `alpelectronics/SAMD51_DevBoard` | ad26 | `MIT` | Macro, Micro | 1 |
+| `AlpGoXd/mergen-21` | ad26 | `CC-BY-4.0` | Macro, Micro | 1 |
 | `altay-brusan/water-tank-telemeter` | ad26 | `MIT` | Macro, Micro | 1 |
 | `AlyssonM/Jade` | ad26 | `MIT` | Macro | 1 |
 | `amaarayman-2006/smart-nursery-project` | ad26 | `MIT` | Macro, Micro | 1 |
@@ -87,6 +88,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `angelonardone/Ruby` | ad26 | `MIT` | Macro | 1 |
 | `angelsix/retrosix-resources` | ad26 | `MIT` | Macro, Micro | 2 |
 | `AntiFailsafe/4-20mA_Acquisition_System` | ad26 | `MIT` | Macro, Micro | 1 |
+| `antmicro/axiom-gamma-low-speed-bridge` | ad26 | `MIT` | Macro, Micro | 1 |
+| `antmicro/axiom-gamma-video-output-module` | ad26 | `MIT` | Macro, Micro | 1 |
 | `anuragmakineni/adaptive_lighting` | ad26 | `Apache-2.0` | Macro, Micro | 2 |
 | `AnZ2G/Autonomous-ModelCar-AURIX-TC364` | ad26 | `MIT` | Macro, Micro | 7 |
 | `arashgolgol/SAM9` | ad26 | `MIT` | Micro | 1 |
@@ -98,6 +101,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `ariatgz/CAN_Debugger` | ad26 | `MIT` | Macro, Micro | 1 |
 | `ArmanArvand/iMX8M_mini_Ref_Hardware_AAR` | ad26 | `MIT` | Macro, Micro | 1 |
 | `ArnauQuintana/HydroPore` | ad26 | `MIT` | Macro, Micro | 1 |
+| `arwidcool/WCH_Cube` | ad26 | `MIT` | Macro, Micro | 1 |
 | `auxren/BuchlaBusBoardPSU` | ad26 | `MIT` | Macro | 1 |
 | `AvindaShamal/MedMonitor` | ad26 | `MIT` | Macro, Micro | 1 |
 | `awklau/SimpleClock` | ad26 | `MIT` | Macro, Micro | 1 |
@@ -125,9 +129,12 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `bronsonp/LED-Shield` | ad26 | `MIT` | Macro | 1 |
 | `Bryanh002/ERGOS-Dynamic-Humanoid-Platform` | ad26 | `MIT` | Macro, Micro | 1 |
 | `bryanriosb/JARVAS-UWB-RTLS` | ad26 | `Apache-2.0` | Macro, Micro | 2 |
+| `BUBOYUE/ELEC5550_Design-project` | ad26 | `BSD-3-Clause` | Macro, Micro | 1 |
+| `CadeXinyu/NCLP` | ad26 | `MIT` | Macro, Micro | 1 |
 | `Caedan511/robot-controller` | ad26 | `MIT` | Macro, Micro | 1 |
 | `Caler10/WUTE_PDB_STM32F407_FreeRTOS` | ad26 | `Apache-2.0` | Macro, Micro | 4 |
 | `canwoh/balance-car` | ad26 | `MIT` | Macro | 1 |
+| `CARSSCenter/OpenNerve-Charger` | ad26 | `CC-BY-4.0` | Macro, Micro | 2 |
 | `Chamodh1994/MultiBoard_Line_Follower` | ad26 | `MIT` | Macro, Micro | 2 |
 | `cifertech/ESP32-DIV` | ad26 | `MIT` | Macro | 1 |
 | `clavinohou/1sLipo` | ad26 | `MIT` | Macro, Micro | 1 |
@@ -163,6 +170,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Dominik-Workshop/cube-sat-eps` | ad26 | `MIT` | Macro, Micro | 1 |
 | `Donelook/Control-Board` | ad26 | `Unlicense` | Macro, Micro | 1 |
 | `dotimothy/TheDoPro` | ad26 | `MIT` | Macro, Micro | 1 |
+| `DynamixYANG/highendusb3hub` | ad26 | `CC-BY-4.0` | Macro, Micro | 1 |
 | `ECE411group4/ECE-411-Project` | ad26 | `CC0-1.0` | Macro | 2 |
 | `eclipse-kuksa/kuksa-hardware` | ad26 | `Apache-2.0` | Macro, Micro | 2 |
 | `EEEManchester/Food-Computer` | ad26 | `MIT` | Macro | 2 |
@@ -179,6 +187,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `epfl-mobots/stm32f4-discovery-CanTransceiver` | ad26 | `CC0-1.0` | Macro | 1 |
 | `ephrenm/Hyperloop-BTCU` | ad26 | `MIT` | Macro, Micro | 1 |
 | `EternalStarCHN/None-sensor-BLDCM` | ad26 | `MIT` | Macro, Micro | 1 |
+| `ethan6138/ENPH-253` | ad26 | `MIT` | Macro | 3 |
 | `ethanmpeterson/boards` | ad26 | `MIT` | Macro, Micro | 4 |
 | `ETHZ-TEC/RocketLogger` | ad26 | `BSD-3-Clause` | Micro | 1 |
 | `EuclidLou/GPS_CLOCK` | ad26 | `MIT` | Macro, Micro | 1 |
@@ -195,6 +204,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `filippotorreggiani/miomicro` | ad26 | `MIT` | Macro, Micro | 4 |
 | `ForlingTec/STLINK_JLINK_DAPLINK_Debugger` | ad26 | `MIT` | Macro, Micro | 1 |
 | `francescosacco/Zillion` | ad26 | `CC0-1.0` | Macro, Micro | 1 |
+| `Fri3dCamp/badge` | ad26 | `BSD-3-Clause` | Macro, Micro | 4 |
 | `Fri3dCamp/badge_2024_hw` | ad26 | `Apache-2.0` | Macro, Micro | 2 |
 | `Fri3dCamp/blaster_2024` | ad26 | `Apache-2.0` | Macro | 1 |
 | `Fri3dCamp/communicator_2024` | ad26 | `Apache-2.0` | Macro | 2 |
@@ -213,6 +223,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `giahuy-hcmut/BMS-Lead-acid-battery` | ad26 | `MIT` | Macro | 2 |
 | `Global-Health-Labs/nPOC-BB` | ad26 | `CC0-1.0` | Macro, Micro | 3 |
 | `gluonsandquarks/jirachi` | ad26 | `MIT` | Macro, Micro | 1 |
+| `goshdarnharris/3u-module` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `gottlieb/SLUGS` | ad26 | `MIT` | Macro | 1 |
 | `GriboNexGen/DSOXLAN` | ad26 | `MIT` | Macro | 1 |
 | `gridballast/gridballastOpenHardware` | ad26 | `MIT` | Macro, Micro | 3 |
@@ -222,6 +233,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `h13-0/Fan` | ad26 | `MIT` | Macro | 1 |
 | `h13-0/RoboCup` | ad26 | `MIT` | Macro | 1 |
 | `Habib-creater/stm32f411-imu-development-board` | ad26 | `MIT` | Macro, Micro | 1 |
+| `haiha-ux/pcb-review-crossformat` | ad26 | `MIT` | Macro, Micro | 1 |
 | `halilayan/Buck-Boost-Converter` | ad26 | `MIT` | Micro | 1 |
 | `haliltepedelen/3-Phase-Universal-Bridge-for-Motor-Control` | ad26 | `Unlicense` | Macro, Micro | 1 |
 | `haliltepedelen/IPM-Based-Variable-Frequency-Drive` | ad26 | `Unlicense` | Macro, Micro | 1 |
@@ -233,6 +245,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `HarukaKaminari/SuborRemix` | ad26 | `MIT` | Macro | 3 |
 | `haydeneagle/ultrasonic-tank-monitor` | ad26 | `MIT` | Macro, Micro | 1 |
 | `HDwayne/esp32c3-haptic-motor-controller` | ad26 | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
+| `Heavy-Vehicle-Networking-At-U-Tulsa/CAN-Logger-2` | ad26 | `MIT` | Macro, Micro | 1 |
 | `Hello-FPGA/BISS-C-Board` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `HexabitzPlatform/H03R0x-Hardware` | ad26 | `MIT` | Macro | 1 |
 | `hiteshbhoyar03/Cubesat-master` | ad26 | `MIT` | Macro, Micro | 4 |
@@ -254,18 +267,21 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Hydron-4hv/QCW_MMC_PCB` | ad26 | `MIT` | Macro | 1 |
 | `hyperspec-ai/orion-ros2-reference` | ad26 | `MIT` | Macro, Micro | 2 |
 | `I-D-IEEE-ITBA/asimov-cup-csm` | ad26 | `MIT` | Macro, Micro | 2 |
+| `iDifferent-studio/micro_lio` | ad26 | `CC-BY-4.0` | Macro, Micro | 1 |
 | `IDirkI/ProtoCPU` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `ieee-aess-essths-sbc/AESS-DRONE` | ad26 | `MIT` | Macro | 1 |
 | `igorktech/levitron` | ad26 | `MIT` | Macro | 1 |
 | `ihartwig/sata-modular-backplane` | ad26 | `MIT` | Macro | 1 |
 | `ihmcrobotics/ihmc-ethersnacks-board-hardware` | ad26 | `BSD-3-Clause` | Macro, Micro | 1 |
 | `iic-jku/SG13G2_ATBS-ADC` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
+| `ila-Electronics/SC7A20H-Breakout-Board` | ad26 | `MIT` | Macro, Micro | 1 |
 | `iloevera/robocon-can-bus-tester` | ad26 | `CERN-OHL-P-2.0` | Macro | 1 |
 | `IlorDash/HAQuDA` | ad26 | `MIT` | Macro, Micro | 3 |
 | `Indemsys/Backup-controller_BACKPMAN-v2.0` | ad26 | `MIT` | Macro, Micro | 1 |
 | `Indemsys/Frequency_Inverter` | ad26 | `MIT` | Micro | 3 |
 | `Indemsys/LedMatrix_8x8_Control` | ad26 | `MIT` | Macro, Micro | 1 |
 | `Indemsys/Multifunctional-charger-BACKPMAN30` | ad26 | `MIT` | Micro | 1 |
+| `inertialsense/IS-hdw` | ad26 | `MIT` | Macro, Micro | 9 |
 | `introlab/securbot` | ad26 | `Apache-2.0` | Macro | 1 |
 | `iowlabs/FluOpti` | ad26 | `MIT` | Macro, Micro | 2 |
 | `ishandutta2007/Robotic-Arm-Mini` | ad26 | `MIT` | Macro, Micro | 7 |
@@ -286,15 +302,19 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `issus/VapourPhaseReflowShield` | ad26 | `MIT` | Macro | 1 |
 | `ivan-hryshko/Rocket-logger` | ad26 | `MIT` | Macro, Micro | 1 |
 | `JaccoVeldscholten/SmartDispenser` | ad26 | `MIT` | Macro, Micro | 1 |
+| `jacdac/jacdac-ddk` | ad26 | `CC-BY-4.0` | Macro, Micro | 39 |
 | `jafari-robot/Throwbot` | ad26 | `MIT` | Macro, Micro | 3 |
 | `JakubBohunicky/Oscilloscope` | ad26 | `MIT` | Macro, Micro | 2 |
 | `JavadRah/3GigaHZ` | ad26 | `BSD-3-Clause` | Macro | 4 |
+| `jaytlang/networkedlasers` | ad26 | `BSD-3-Clause` | Macro, Micro | 1 |
+| `Jchisholm204/robocopyright` | ad26 | `Unlicense` | Macro, Micro | 3 |
 | `jeremy-daily/Teensy-Crash-EDR` | ad26 | `MIT` | Macro, Micro | 1 |
 | `jeremy-daily/TeensyCaper` | ad26 | `MIT` | Macro, Micro | 1 |
 | `JermYeWorm/Hemo-Monitoring-Wearable` | ad26 | `MIT` | Macro | 1 |
 | `jerryok826/Lab-Power-Supply` | ad26 | `MIT` | Macro, Micro | 2 |
 | `jguyonfrance/Current-Probe` | ad26 | `MIT` | Macro | 1 |
 | `John-A-Chen/Solid-Connections` | ad26 | `MIT` | Macro | 1 |
+| `jonathan-garnier/rpi_pico_2_halow_hat` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `JonathanMichaelEdwards/STM32MP157C_SBC` | ad26 | `MIT` | Macro, Micro | 1 |
 | `JonisK/FlatSat` | ad26 | `MIT` | Macro | 4 |
 | `jorisoffouga/Expansion-Board-WaRP7` | ad26 | `BSD-3-Clause` | Macro, Micro | 1 |
@@ -302,6 +322,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `josuebcc/hexapod-ros2` | ad26 | `MIT` | Macro | 1 |
 | `JovankaBry/Motion-Controlled-Car-With-Gyroscope` | ad26 | `MIT` | Macro | 4 |
 | `JRNitre/JoystickFreeJoy` | ad26 | `MIT` | Macro, Micro | 1 |
+| `jsloan256/dione` | ad26 | `CC-BY-4.0` | Macro | 1 |
+| `jsloan256/titan` | ad26 | `CC-BY-4.0` | Macro, Micro | 1 |
 | `JuanGonzalez47/CubeSat_UD34_Electronic_Products_Design` | ad26 | `MIT` | Macro, Micro | 1 |
 | `JuanRosadio98/Minisumo-LVL-Senior` | ad26 | `MIT` | Macro, Micro | 1 |
 | `JulienGuitter/Spider` | ad26 | `MIT` | Macro, Micro | 2 |
@@ -356,6 +378,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `makaram99/electronics` | ad26 | `MIT` | Macro, Micro | 2 |
 | `makerviet/maker-bot` | ad26 | `MIT` | Macro, Micro | 7 |
 | `makinteract/VirtualComponent` | ad26 | `MIT` | Macro, Micro | 2 |
+| `ManoDaSilva/RNG` | ad26 | `WTFPL` | Macro, Micro | 1 |
 | `MarcosCarballoV/Adafruit_FeatherWing_TouchSlider` | ad26 | `MIT` | Macro, Micro | 1 |
 | `MarcosCarballoV/MB102_Upgrade` | ad26 | `MIT` | Macro, Micro | 1 |
 | `MarcosCarballoV/Thermoflagger_Battery_Protection` | ad26 | `MIT` | Macro, Micro | 1 |
@@ -381,6 +404,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `mikaelhaji/bracket-bot` | ad26 | `Apache-2.0` | Macro, Micro | 2 |
 | `MikeEckels/WS2812B-StarTopper` | ad26 | `MIT` | Macro, Micro | 1 |
 | `milkrusk/BootlegSC` | ad26 | `MIT` | Macro, Micro | 1 |
+| `mindThomas/STM32F0-MotorDriver` | ad26 | `MIT` | Macro, Micro | 1 |
 | `MingshanHe/7DoF-Robot` | ad26 | `MIT` | Macro, Micro | 3 |
 | `MingshanHe/BLDC-Driver-and-Application` | ad26 | `MIT` | Macro | 1 |
 | `MIXR-FYDP/mixr-hardware` | ad26 | `MIT` | Macro, Micro | 3 |
@@ -397,6 +421,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `mufpga/MicroFPGA-electronics` | ad26 | `MIT` | Macro, Micro | 4 |
 | `myildirim6198/STM32BasedAudioDSPPlattform` | ad26 | `MIT` | Macro, Micro | 1 |
 | `myildirim6198/UltrasoundMicrophoneArrayAdapterBAT` | ad26 | `MIT` | Macro, Micro | 1 |
+| `myriadrf/LimeSDR-Mini-v2` | ad26 | `Apache-2.0` | Micro | 6 |
 | `mzy2364/Motorcycle_ECU` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `NA-varez/FIRST_BUCK` | ad26 | `MIT` | Macro, Micro | 1 |
 | `naminic/EMWIN-Learning` | ad26 | `MIT` | Macro, Micro | 1 |
@@ -424,12 +449,14 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `nubibus18/Vital-Monitoring-Patch-` | ad26 | `MIT` | Macro, Micro | 1 |
 | `NuclearInstruments/dt5550w-cable-adapter-cad` | ad26 | `MIT` | Macro | 1 |
 | `NuclearInstruments/dt5550w_pitch_adapter` | ad26 | `MIT` | Macro | 1 |
+| `NXP-Robotics/NXP-FMUMRT` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `Nxyoutou/Rocket_StateEstimation` | ad26 | `CC0-1.0` | Macro, Micro | 1 |
 | `NYCUAlex/Asfaloth_L2` | ad26 | `MIT` | Macro, Micro | 2 |
 | `NyleCohen/rcls_kbd` | ad26 | `MIT` | Macro | 1 |
 | `obitvn/8ms-esp32-pH-water` | ad26 | `MIT` | Macro, Micro | 1 |
 | `odriverobotics/ODriveHardware` | ad26 | `MIT` | Macro, Micro | 2 |
 | `ohmbre/ohmlette` | ad26 | `MIT` | Micro | 1 |
+| `oliverstraus246-beep/the-reaper` | ad26 | `MIT` | Micro | 1 |
 | `Oluwasholape/SS2026_HWE_Lab_Team_A6` | ad26 | `MIT` | Macro | 1 |
 | `OmSarulkar/TSAL4.0` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `openchips/ASM2464PD-USB4-to-PCIe4-M.2` | ad26 | `BSD-3-Clause` | Macro, Micro | 1 |
@@ -480,6 +507,10 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `pporyzala/LSM303DLHC_BoB` | ad26 | `MIT` | Macro | 1 |
 | `pporyzala/NixieClock_LC516_HW` | ad26 | `MIT` | Macro, Micro | 4 |
 | `PrecisionMechatronicsLab/PneuSoRD` | ad26 | `MIT` | Macro, Micro | 2 |
+| `ProjectHexapod/Main` | ad26 | `MIT` | Macro, Micro | 3 |
+| `pulp-bio/HELIOS-R` | ad26 | `Apache-2.0` | Macro | 3 |
+| `pulp-platform/fmc_peripheral_boards` | ad26 | `CC-BY-4.0` | Macro, Micro | 5 |
+| `pulp-platform/gap9-shield` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `pulp-platform/pulp-dronet` | ad26 | `Apache-2.0` | Macro, Micro | 2 |
 | `pxmkv/MMv4` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `qemu-gazebo-sim/pioneer_2DX-Interface` | ad26 | `MIT` | Macro, Micro | 1 |
@@ -531,6 +562,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `SasaKaranovic/USB-Power-supply-Active-Load-Tester` | ad26 | `MIT` | Macro, Micro | 1 |
 | `satlab/bluebox` | ad26 | `MIT` | Macro, Micro | 1 |
 | `sciyen/ES-Lux` | ad26 | `BSD-3-Clause` | Macro, Micro | 1 |
+| `SeanXLee/universal-pe-starterkit` | ad26 | `BSD-3-Clause` | Macro, Micro | 14 |
 | `Semi-ATE/Brduino-Nano` | ad26 | `MIT` | Macro, Micro | 1 |
 | `septentrio-gnss/MosaicAlto` | ad26 | `MIT` | Macro, Micro | 1 |
 | `septentrio-gnss/MosaicBus` | ad26 | `MIT` | Macro | 1 |
@@ -552,7 +584,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Sirius-RX/SP_Ultra_CAP` | ad26 | `MIT` | Macro, Micro | 2 |
 | `sivulich/TP_FINAL_LABO_DE_MICROS_ALTIUM` | ad26 | `MIT` | Macro, Micro | 1 |
 | `sjfricke/MrTruman` | ad26 | `MIT` | Macro, Micro | 1 |
+| `sjkncs/DevClaw-Robot` | ad26 | `MIT` | Micro | 7 |
 | `SKNMIPSA/ADS1292-ECG-Module` | ad26 | `MIT` | Macro, Micro | 1 |
+| `SMART-FALCON-AI/monitait_watcher_jet` | ad26 | `Apache-2.0` | Macro, Micro | 2 |
 | `smartgrids-aau/Mechalino_Arena` | ad26 | `MIT` | Macro | 1 |
 | `Sobollion/Ebytastic` | ad26 | `Apache-2.0` | Macro | 1 |
 | `solosky/miniclock` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
@@ -561,6 +595,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `song23333/AMC3302` | ad26 | `MIT` | Macro | 1 |
 | `Sowhum/pcb-designs` | ad26 | `MIT` | Macro | 1 |
 | `srazojr/QUADCAPE` | ad26 | `Apache-2.0` | Macro | 1 |
+| `ssloy/penny` | ad26 | `WTFPL` | Macro, Micro | 1 |
 | `stcharlie98/CogniBee` | ad26 | `MIT` | Macro, Micro | 1 |
 | `sTeeLM/Firefly` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `StrathSEDS-on-GitHub/Firefly-Mini` | ad26 | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
@@ -645,6 +680,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Wiznet/wiznet-iot-shield-hardware-kr` | ad26 | `Apache-2.0` | Macro, Micro | 4 |
 | `wolvwatch/wolv` | ad26 | `MIT` | Macro, Micro | 1 |
 | `wonderfulnx/Leggiero` | ad26 | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
+| `worthleychristopher-dev/IC-Test-Fixture-Capstone` | ad26 | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `wramsdell/Teensy-4.1-PoE` | ad26 | `MIT` | Macro, Micro | 1 |
 | `WU-ss/ECG-Detection-Cloth` | ad26 | `MIT` | Macro, Micro | 1 |
 | `wuxx/HC6502` | ad26 | `Apache-2.0` | Macro, Micro | 4 |
@@ -655,6 +691,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `xinhangliu/cube8` | ad26 | `MIT` | Macro, Micro | 1 |
 | `XITechs/EMGMonitor` | ad26 | `MIT` | Macro, Micro | 1 |
 | `xlstacklab/20NSDI_VMscatter` | ad26 | `MIT` | Macro, Micro | 1 |
+| `XuanyouLiu/EITWatch_Hardware` | ad26 | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `xuio/etch-for-altium` | ad26 | `MIT-0` | Macro, Micro | 1 |
 | `xxxlzjxxx/DebugTool` | ad26 | `Apache-2.0` | Macro, Micro | 1 |
 | `yangli3735/ESP32-C3-Environmental-Sensor-Node-PCB` | ad26 | `CERN-OHL-P-2.0` | Macro | 1 |
@@ -697,8 +734,12 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `012345kxy/ch32v307-multirotor-flight-controller` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `2160763843a-cpu/qingpingdiao-eda` | jlc | `MIT` | Macro, Micro | 1 |
 | `AAAclc/SchFirm` | jlc | `MIT` | Macro, Micro | 2 |
+| `AAAzhengdianmoney/nano-pi5-m2-wireless-card` | jlc | `MIT` | Macro, Micro | 1 |
 | `Absurdity233/PhysPCB-Agent` | jlc | `MIT` | Macro, Micro | 1 |
 | `aidileide/eprj3-eco-pilot` | jlc | `MIT` | Macro, Micro | 2 |
+| `amithgopakumar/saffron-grow-controller` | jlc | `MIT` | Macro, Micro | 2 |
+| `anonsaber/pcie-to-m2` | jlc | `CERN-OHL-P-2.0` | Macro | 2 |
+| `AntonVanke/HUB-75E` | jlc | `MIT` | Macro, Micro | 1 |
 | `asmrawa/STM32-GD32f407-development-board-open-source` | jlc | `MIT` | Macro, Micro | 1 |
 | `AugetyYoYo/YoYo-USBPD-CAN-Analyzer` | jlc | `MIT` | Macro, Micro | 1 |
 | `AzidoPP/STM-C4` | jlc | `MIT` | Macro, Micro | 1 |
@@ -707,11 +748,20 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `c123178/jlc-forge-agent` | jlc | `MIT` | Macro, Micro | 2 |
 | `C29999/pcb-jlc-design` | jlc | `MIT` | Macro, Micro | 1 |
 | `Ccmra404/stm32f103cbt6-rs485-io-controller` | jlc | `MIT` | Macro | 2 |
+| `chcbaram/baram-can` | jlc | `MIT` | Macro, Micro | 1 |
+| `chcbaram/baram-dac` | jlc | `MIT` | Macro, Micro | 1 |
+| `chcbaram/baram-ecat-h6e` | jlc | `MIT` | Macro, Micro | 1 |
+| `chcbaram/baram-hpm-jtag` | jlc | `MIT` | Macro, Micro | 2 |
+| `chilly23/Codex-Micropad` | jlc | `MIT` | Macro | 1 |
 | `chilly23/PCBGolf-master-Comma.ai` | jlc | `MIT` | Macro, Micro | 2 |
+| `CommandCenter12/esp32-Hacakthon-Dec-10` | jlc | `MIT` | Macro, Micro | 1 |
 | `DhairyaAPImaster/60-Agni` | jlc | `MIT` | Macro, Micro | 1 |
+| `dsgmxc/2026_fpga_qrs` | jlc | `MIT` | Macro, Micro | 5 |
 | `easyeda/easyeda-viewer` | jlc | `Apache-2.0` | Macro, Micro | 2 |
 | `easyeda/eext-plm-integration-demo` | jlc | `Apache-2.0` | Macro, Micro | 1 |
+| `enkhbold470/neuromouse26` | jlc | `MIT` | Macro, Micro | 2 |
 | `Enter-tainer/gps_tracker` | jlc | `Apache-2.0` | Macro, Micro | 2 |
+| `EternalIllusion/FlipperCN` | jlc | `CC0-1.0` | Macro | 1 |
 | `evenwhite0406/ESP32-Bionic-Butterfly` | jlc | `MIT` | Macro, Micro | 1 |
 | `fablab-bergamo/fatar-pcb-replacement` | jlc | `MIT` | Macro | 2 |
 | `FJUTMTI/MTI-Hardware-Projects` | jlc | `MIT` | Macro, Micro | 39 |
@@ -731,10 +781,17 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Gongqibin/lceda-ai-hardware-skill` | jlc | `MIT` | Macro, Micro | 1 |
 | `gridinwork/ESP32-S3-Flight-Controller` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `gridinwork/LoRa-433-1W-Telemetry-Air-Module-mLRS` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
+| `gridinwork/LoRa-433-1W-Telemetry-Ground-Station-mLRS` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `gridinwork/Power-Module-PDB-Current-Sensor` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
+| `gridinwork/STM32-3-Axis-Gimbal-Controller-DRV8311-SimpleFOC` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
+| `gridinwork/STM32H743-Flight-Controller-ArduPilot` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
+| `herewegao/3s-lipo-monitor` | jlc | `MIT` | Macro, Micro | 1 |
 | `HiggsQi/agentpad-s3-hardware` | jlc | `MIT` | Macro, Micro | 1 |
+| `horie-t/krilly` | jlc | `MIT` | Macro | 1 |
 | `humbertcleopatr-hash/mechpcb-studio` | jlc | `MIT` | Macro, Micro | 3 |
 | `hyr106/assertboard` | jlc | `MIT` | Macro, Micro | 2 |
+| `ImLZzH/flyback-aux-supply` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
+| `Irislea-miltheus/AsterRelay` | jlc | `MIT` | Macro | 1 |
 | `IUaena-CC/circuitguard-eda` | jlc | `Apache-2.0` | Macro, Micro | 3 |
 | `JayooYuan/stm32-quadruped-robot` | jlc | `MIT` | Macro, Micro | 1 |
 | `je1gyzw/wishboard` | jlc | `MIT` | Macro, Micro | 6 |
@@ -747,14 +804,18 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `l-K-D-l/lceda-project-review` | jlc | `MIT` | Macro, Micro | 2 |
 | `lemonsana/layout-polish-agent` | jlc | `MIT` | Macro, Micro | 3 |
 | `licnsug/bldc-driver-gen3` | jlc | `MIT` | Macro, Micro | 1 |
+| `licnsug/STM32-Si4713-FM-Transmitter` | jlc | `MIT` | Macro, Micro | 1 |
 | `LiHuaHon/STM32G030F6P6_Start` | jlc | `MIT` | Macro, Micro | 1 |
 | `linbing-wolf/optochess-v2` | jlc | `MIT` | Macro | 2 |
 | `links1919/wishboard` | jlc | `MIT` | Macro, Micro | 3 |
 | `linxi27667/agent-eda-flow` | jlc | `MIT` | Macro, Micro | 1 |
+| `lizhixiaowangzi-ops/iso-can-f072` | jlc | `MIT` | Macro, Micro | 1 |
+| `lrs2187/EspCalc` | jlc | `MIT` | Macro, Micro | 1 |
 | `LuyangLyu/30MHz-FM-Transmitter` | jlc | `MIT` | Macro, Micro | 1 |
 | `M-luthfiarrazzaq/gamma-radiation-uav` | jlc | `MIT` | Macro, Micro | 2 |
 | `magnetpackk/LCEDA-GatePilot` | jlc | `MIT` | Macro, Micro | 1 |
 | `mark99626ashwin/DIY-ESP8266-Board7` | jlc | `MIT` | Macro, Micro | 2 |
+| `Melody-ly/DRV8701E-Dual-EDA` | jlc | `MIT` | Macro, Micro | 1 |
 | `miclle/cybertrack` | jlc | `Apache-2.0` | Macro, Micro | 2 |
 | `MLH-999/LR2012-PA-8W-Lora-Board` | jlc | `MIT` | Macro, Micro | 1 |
 | `mnblzs/solar-car-hardware` | jlc | `CC0-1.0` | Macro, Micro | 2 |
@@ -770,27 +831,35 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `OuYang-187569/-` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 11 |
 | `PaiJiang153/pcb-smt-viewer` | jlc | `MIT` | Macro | 1 |
 | `paper-tei/smart_car` | jlc | `MIT` | Macro, Micro | 9 |
+| `peculiarimages/BGixie-hardware` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 2 |
 | `pluto566/board-harness-compat-workflow` | jlc | `MIT` | Macro, Micro | 2 |
 | `PonderForge/NUCTest` | jlc | `MIT` | Macro, Micro | 1 |
+| `PrashantHalai-212/STM32-FLIGHT-CONTROLLER` | jlc | `MIT` | Macro, Micro | 2 |
 | `Prateek-elec/ip5310-power-bank-module` | jlc | `MIT` | Macro, Micro | 1 |
 | `Prateek-elec/uart-to-can-gps-adapter` | jlc | `MIT` | Macro, Micro | 1 |
 | `pulsefoundry/Aster-CSA` | jlc | `MIT` | Macro, Micro | 1 |
 | `qiciqiqi/Buck-Boost-DSP-Controller` | jlc | `MIT` | Macro, Micro | 1 |
 | `realRurichan/Ruri-Passport` | jlc | `MIT` | Macro, Micro | 1 |
 | `ResAlexander/stc8H-U-tssop20-board` | jlc | `BSD-3-Clause` | Macro, Micro | 1 |
+| `RyuhungLiu/USB-PD-48V-ORing` | jlc | `MIT` | Macro, Micro | 3 |
 | `Saie12/ZENER_TRNG` | jlc | `MIT` | Macro, Micro | 1 |
 | `Sakinge/stm32-minimum-system-board` | jlc | `MIT` | Macro, Micro | 1 |
+| `shockley6668/legged-robot-RL` | jlc | `MIT` | Macro | 1 |
 | `SimpleAstronaut/Agent-Light` | jlc | `MIT` | Macro, Micro | 1 |
 | `simplementeUnPorito/analog-electronics-pcb` | jlc | `MIT` | Macro, Micro | 1 |
 | `songbinglin999-ux/eda-board-review` | jlc | `MIT` | Macro | 1 |
 | `TH-Tang/CH32-Data-Collector` | jlc | `Unlicense` | Macro, Micro | 1 |
+| `unioncyclist/controller-public` | jlc | `MIT` | Macro, Micro | 3 |
 | `v0id-byte/lceda-pcb-automation` | jlc | `MIT` | Macro, Micro | 1 |
+| `wangjiarui007/Ucb102` | jlc | `MIT` | Micro | 1 |
 | `weizhinu/ai-glasses-pcb-workflow` | jlc | `MIT` | Macro, Micro | 1 |
 | `WieHeistDu119/silksight-agent` | jlc | `MIT` | Macro, Micro | 1 |
 | `wolfg1969/my-esphome` | jlc | `MIT` | Macro, Micro | 1 |
+| `xiaofu-dop/STC89C52RC-core-board` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `XinOrigin/pogoforge` | jlc | `MIT` | Macro, Micro | 1 |
 | `XinzeQing/ne555-five-wave-generator` | jlc | `MIT` | Macro, Micro | 1 |
 | `yangr8640-eng/veriboard-agent` | jlc | `MIT` | Macro, Micro | 2 |
+| `yoyouC/pedalboard-y4-hardware` | jlc | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `yushengbuzhichu/boardlink` | jlc | `MIT` | Macro, Micro | 3 |
 | `zdxddmx/smartcar-hardware` | jlc | `MIT` | Macro, Micro | 5 |
 | `zewuro/plc-sandwich` | jlc | `MIT` | Macro, Micro | 1 |
@@ -798,6 +867,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `zmjjcjb/nrf52840-wireless-dap-plus` | jlc | `MIT` | Macro | 1 |
 | `ZSJ666-S/pcb-agent` | jlc | `Apache-2.0` | Macro, Micro | 1 |
 | `0101shift/Project_OAK` | kicad | `MIT` | Sense | 2 |
+| `0xjmux/ESP-PROG-Adapter` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
+| `0xPolybit/pcb-kicad` | kicad | `MIT` | Macro | 2 |
+| `0xSufi/fieldforge` | kicad | `Apache-2.0` | Macro | 1 |
 | `1708018656-ship-it/-manbo-robot-dog` | kicad | `MIT` | Macro, Sense | 1 |
 | `1999AZZAR/pcb-skill` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `19AJ137/SiliCa` | kicad | `Unlicense` | Sense | 1 |
@@ -830,6 +902,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `89Mods/padauk-pgm` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `986-Studio/FelinaePurr` | kicad | `BSD-3-Clause` | Sense | 1 |
 | `A2R-Lab/Crazyflie_FPGA_Deck` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `a6-a9-ai/BLE-beacon-38x28mm-high-autonomy-CR2477` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `a6c0424fa083/LightController_PCB` | kicad | `MIT` | Sense | 1 |
 | `aabadie/aabadie-pcb` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
 | `aaknitt/daisy_daughterboard` | kicad | `MIT` | Sense | 1 |
@@ -868,6 +941,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `aditya-1225/atmega328p-ws2812b-controller-pcb` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `adityabhalerao22/Powersupply5V` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `adlerweb/uPoff` | kicad | `BSD-2-Clause` | Macro, Micro, Sense | 1 |
+| `adr-xoq/StreamForge` | kicad | `MIT` | Macro | 1 |
+| `Adrian-dre/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `Adrian-dre/KiCad_Traffic_Light_Controller_guide` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `adrians/tracer` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `AEFeinstein/Super-2022-Swadge-HW` | kicad | `MIT` | Sense | 2 |
@@ -882,7 +957,10 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `afhinestrosa/ewi-analog-synth` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `agaelema/Precision-Voltage-Reference` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Agent-Bid/MiniBench` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `agg-85/flight-controller` | kicad | `MIT` | Macro, Micro | 1 |
 | `agkaminski/emuprom` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
+| `agkaminski/FellaPC` | kicad | `CC0-1.0` | Macro, Micro | 1 |
+| `agkaminski/keyboard2` | kicad | `BSD-3-Clause` | Macro, Micro | 2 |
 | `agrif/kicad-actions` | kicad | `MIT` | Sense | 1 |
 | `aguscsc/Bidirectional-Buck-DC-DC-converter` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `AgustinPrietoValdez/competition-robots` | kicad | `MIT` | Macro, Micro, Sense | 4 |
@@ -908,6 +986,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `akita11/TD4_OR1` | kicad | `MIT` | Sense | 4 |
 | `akouz/HBnode` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `aksell/byggern-PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `akshat-kumar10/5A-Buck-Converter` | kicad | `MIT` | Macro | 1 |
 | `AkshathRaghav/boilernet` | kicad | `Apache-2.0` | Sense | 2 |
 | `akuker/hw_projects` | kicad | `BSD-3-Clause` | Macro, Sense | 1 |
 | `Akutagawa50/LineSensorVer2` | kicad | `MIT` | Macro, Sense | 1 |
@@ -920,6 +999,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Alberto0235/DRSSTC-Fiber-Optic-Interrupter` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `AlecRossCS/SMPS-Board` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `alefinot/Dashboard-V2` | kicad | `MIT` | Sense | 1 |
+| `Aleh-Zamzhytski/KommOK-HOSAS` | kicad | `Apache-2.0` | Macro | 2 |
 | `AleksaHeler/OpenHand` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `Aleksey710/74HC595x4` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `aleksul/FanController` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -936,10 +1016,12 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `ali5ter/Penfold_ADSR` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ali5ter/Penfold_VCO` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `alighieribot/lpc11u14-board-bringup` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `AliKhorasaniEEE/ESP32-S3-Development-Board` | kicad | `MIT` | Macro | 1 |
 | `Alli-Ekundayo/scpt-rl` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `Alloyed/KitsBlips` | kicad | `MIT` | Macro, Micro, Sense | 5 |
 | `alorcs/Irrigation-System-v2` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
 | `AlpenglowIndustries/Alpenglow_SMTGarden_PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `Alper-UYANIK/spider-ethernet-dev-board` | kicad | `MIT` | Macro, Micro | 1 |
 | `alpha-137-036/RV523` | kicad | `Apache-2.0` | Sense | 3 |
 | `altLab/AltoEspectro` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `alvarop/chaac` | kicad | `MIT` | Macro, Micro, Sense | 6 |
@@ -950,10 +1032,12 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `ALXCO-Hardware/squareboi` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 3 |
 | `alxklso/ISP-cubesat` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `amacleod/lampyrida` | kicad | `MIT` | Sense | 1 |
+| `Aman-Kumar-19/usb-uart-cp2102-kicad` | kicad | `MIT` | Macro | 1 |
 | `AmboVent-1690-108/AmboVent` | kicad | `Unlicense` | Micro, Sense | 1 |
 | `AMIFEX-IT/ESP32-S3-SMALL` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `AminRep/PCB_Design` | kicad | `CC0-1.0` | Sense | 3 |
 | `AMLing2/MAS500_Drone_Arena` | kicad | `MIT` | Sense | 1 |
+| `amogdya/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `amogdya/KiCad_Traffic_Light_Controller` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `AMR-Frederico/Fred_PCB` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `amwales-888/py32f002bf15p6` | kicad | `MIT` | Sense | 1 |
@@ -994,10 +1078,12 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Apoll011/avi-hw-mesh-node` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `APrymas/Capacitance-Frequency-Meter` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `aquarius-plus/aquarius-plus-pcbs` | kicad | `MIT` | Macro, Micro, Sense | 6 |
+| `aragonedwardpaul27-prog/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro | 1 |
 | `aragonedwardpaul27-prog/KiCad_Traffic_Light_Controller_guide` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `AralOR/Lab_Buddy` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ararobo/ROBOCON_2025_A_PCB` | kicad | `MIT` | Macro, Micro, Sense | 6 |
 | `Arav0001/navion-dev` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `aravhawk/velocity-flex-v2` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `aravind7s/ADP2384_EVL` | kicad | `MIT` | Sense | 1 |
 | `AravinthPanch/arabeat-hardware` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `AravinthPanch/various-hardware-projects` | kicad | `Apache-2.0` | Sense | 1 |
@@ -1021,6 +1107,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `ArtieBots/Artie00` | kicad | `MIT` | Macro, Sense | 2 |
 | `ArtoLabs/Sensi-pot` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `artsi0m/6sem_practice` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
+| `artsi0m/HS_tube_KiCAD` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `arvjus/Extended_RC6502_Apple1` | kicad | `MIT` | Sense | 4 |
 | `arxwtf/2023_PiezoPreamp2` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `arxwtf/2024_PiezoPreamp3` | kicad | `MIT` | Sense | 1 |
@@ -1039,6 +1126,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `astuder/icp-101xx` | kicad | `BSD-2-Clause` | Macro, Micro, Sense | 2 |
 | `astuder/neopixel-punk-console` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `ASURacingTeam/EV19-SafetyShutdown` | kicad | `MIT` | Macro, Micro, Sense | 5 |
+| `atait/kicad-ql` | kicad | `MIT` | Macro | 1 |
 | `ataradov/free-dap` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
 | `ataradov/usb-sniffer-lite` | kicad | `BSD-3-Clause` | Sense | 1 |
 | `ataweg/DataLogger` | kicad | `MIT` | Sense | 1 |
@@ -1053,6 +1141,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `atoomnetmarc/IoT12` | kicad | `Apache-2.0` | Sense | 2 |
 | `atoomnetmarc/Jennic-JN5148-001-M04-breakout` | kicad | `Apache-2.0` | Sense | 1 |
 | `atoomnetmarc/Minew-MS88SF2-breakout` | kicad | `Apache-2.0` | Sense | 1 |
+| `atoomnetmarc/n-teller` | kicad | `Apache-2.0` | Macro | 1 |
+| `atoomnetmarc/n-teller-xl-diy` | kicad | `Apache-2.0` | Macro | 1 |
 | `atoomnetmarc/PMOD-extended-SPI-TFT` | kicad | `Apache-2.0` | Sense | 1 |
 | `atoomnetmarc/PMOD-USB-UART` | kicad | `Apache-2.0` | Macro, Sense | 1 |
 | `atoomnetmarc/SAMD21-breakout` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
@@ -1088,6 +1178,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `b38tn1k/chordtoy` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `b4ck5p4c3/caroline` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `baba2712/smart-helmet-with-anc` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `Babayagga-bite/rpi-qnmr` | kicad | `MIT` | Macro | 1 |
 | `badjeff/paw3395-pcb` | kicad | `CERN-OHL-P-2.0` | Sense | 1 |
 | `badjeff/pmw3610-pcb` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `bajaunicamp/Placa-Painel-N25` | kicad | `MIT` | Macro, Sense | 1 |
@@ -1110,11 +1201,13 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `barn53/ESP-PogoPin-Programmer` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `barrettotte/mech-mouse-jiggler` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Barsy-Barsevich/AH3-hardware` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `bartertveldt/pcbtestkit` | kicad | `MIT` | Macro | 5 |
 | `Bartosz-Woj/Arduino-Programming-Shield` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `bash227/ECG-Motor-Control-Power-Management-PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `basillx1/mspm0-accelerometer-board` | kicad | `MIT` | Sense | 1 |
 | `BASM/sh` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `bbokser/persuasive_waker` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `bc339276/myPCB` | kicad | `Apache-2.0` | Macro | 2 |
 | `bcelary/KICAD_OptoInputMinimal` | kicad | `MIT` | Macro, Sense | 1 |
 | `bclswl0827/OpenNixie` | kicad | `MIT` | Sense | 1 |
 | `BeagleBoom/Snouts` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
@@ -1124,6 +1217,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `ben5049/Smart-Watch` | kicad | `Apache-2.0` | Sense | 3 |
 | `benanderman/spork-8` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `benceharomi/smart-projector-remote` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `benchuk/esp-pedal` | kicad | `MIT` | Macro, Micro | 1 |
 | `benchuk/SmartHomeDIY` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `bendixsonnenberg/watering_controller` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `BenEf97/PCB_Design` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1143,6 +1237,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Beukhof-Techniek/ESP32-EnBaFu-Meter` | kicad | `Apache-2.0` | Sense | 1 |
 | `bfiete/BeefyScope` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `bgb-0/TUe-CBL-Circular-Electronics` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
+| `bhoppe-dev/Shortcut_Keyboard` | kicad | `BSD-2-Clause` | Macro, Micro | 1 |
 | `bhuvanprakash/boardproof` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `bhuvi-777/Arduino-Nano-custom-PCB` | kicad | `MIT` | Micro, Sense | 1 |
 | `bigbass1997/remote64` | kicad | `BSD-2-Clause` | Macro, Sense | 1 |
@@ -1156,6 +1251,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `bitbane/CANT` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
 | `bitbank2/KiCad_Projects` | kicad | `Apache-2.0` | Macro, Sense | 2 |
 | `bitbank2/LED_Clock` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
+| `bitbank2/RPI_UNO_Shield` | kicad | `Apache-2.0` | Macro | 1 |
 | `bitmorse/specklesensor` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `bitomaxsp/UNOvx` | kicad | `MIT` | Sense | 1 |
 | `bitraf/bitraf-hydroponics` | kicad | `MIT` | Macro, Micro, Sense | 4 |
@@ -1163,6 +1259,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `BitwiseAjeet/ESP32_BASED_PCB-KiCAD` | kicad | `MIT` | Sense | 1 |
 | `bjsi/openworkshop` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `bklaric1/xiao_esp32_s3_mainboard` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
+| `BlabbotLance-011/KiCad_555_timer_clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `Black-FX/RP2040_Mouse_KiCAD` | kicad | `BSD-3-Clause` | Sense | 2 |
 | `BlackPancakes/RP2040-Logic-Analyzer` | kicad | `CERN-OHL-P-2.0` | Sense | 1 |
 | `BLEarrings/Hardware` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1194,6 +1291,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Bread80/CPCModular` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 5 |
 | `breadboardbasics/Lucid` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `brenocq/bldc-motor` | kicad | `MIT` | Macro, Sense | 1 |
+| `brianzhibo-design/RealWorldClaw` | kicad | `Apache-2.0` | Macro, Micro | 2 |
 | `brown-studios/minuet` | kicad | `MIT` | Sense | 3 |
 | `BrunoLemoel/Osc-Reg555-1.0v` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `bsce26023/Line-Following-Robot` | kicad | `MIT` | Macro, Sense | 1 |
@@ -1204,6 +1302,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `btrinite/robocars_hat_hw` | kicad | `MIT` | Sense | 1 |
 | `bubbajfett/kicad-guitar-pedals` | kicad | `CC0-1.0` | Macro, Micro, Sense | 4 |
 | `Bubi2001/OpenINS` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `buganini/Kikakuka` | kicad | `MIT` | Micro | 1 |
 | `Bugatsec/OpenDeck-RP2040-v0` | kicad | `MIT` | Macro, Sense | 1 |
 | `Built-By-Gio/light-board` | kicad | `MIT` | Macro, Sense | 1 |
 | `Bumb1eris/PCB_Business_Card` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1227,6 +1326,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `calstar/blackbox-ng` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 3 |
 | `cameo-5958/pokeboy` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `canardos/bluetooth-wall-player` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `canerak/fitil` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `CanGulmez/BLDC-Motor-Driver` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `CanGulmez/EV-Control-System` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `CanSat-FUSiON/CanSat_ARS` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1262,14 +1362,20 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Cemetech/TI-DCC` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 2 |
 | `Cenciarini/HighSpeed-LineFollower-STM32` | kicad | `MIT` | Macro, Sense | 1 |
 | `centrevillage/ideal-groove-box` | kicad | `MIT` | Macro, Micro, Sense | 3 |
+| `CesarOtoniel/charlieplexedHeart` | kicad | `Apache-2.0` | Micro | 1 |
 | `chacal/AEM10941-solar-charger` | kicad | `MIT` | Macro, Sense | 1 |
 | `chacal/SPV1050-solar-charger` | kicad | `MIT` | Macro, Sense | 2 |
 | `chaitravi-ce/ESP32-S2_PCB-Design` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `challengethecyber/ctf-2023-badge` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `chalume/PCB_JIG_KICAD` | kicad | `MIT` | Macro | 1 |
+| `Chan33122/kicad-project-merge` | kicad | `MIT` | Micro | 1 |
 | `charkster/xiao_rp2040_level_shifter_v1` | kicad | `MIT` | Macro, Sense | 1 |
 | `charlespax/macroprocessor` | kicad | `MIT` | Macro, Sense | 2 |
 | `charlieh0tel/ddf_array` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
 | `charlieh0tel/ee_stuff` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
+| `charlieh0tel/emi_magloop` | kicad | `BSD-3-Clause` | Macro | 1 |
+| `charlieh0tel/hp-z3817a` | kicad | `BSD-3-Clause` | Macro | 1 |
+| `charlieh0tel/rpi_hats` | kicad | `BSD-3-Clause` | Macro, Micro | 1 |
 | `ChengminLi/AI-PCB-layout` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
 | `chenzhjie/Battery-Remoter` | kicad | `MIT` | Sense | 1 |
 | `cherri03ly25/at-iot` | kicad | `MIT` | Sense | 4 |
@@ -1285,6 +1391,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `chl33/Room133` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Chlorophytus/RMoy` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `chrisgillis/nextbusclock` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `chrismars91/kicad_led_business_card` | kicad | `MIT` | Macro, Micro | 1 |
 | `Chrissyuh/SmartWateringFlowerPot` | kicad | `MIT` | Sense | 1 |
 | `ChristianHirsch/brewce-cooker-hardware` | kicad | `Apache-2.0` | Sense | 1 |
 | `christrotter/mk18-pcb` | kicad | `MIT` | Macro, Sense | 1 |
@@ -1294,6 +1401,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `ciaa/Hardware` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 6 |
 | `ciborg971/ProtoBoard` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `CIDCO-dev/Poseidon` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `Cimos/etchy` | kicad | `Apache-2.0` | Macro, Micro | 2 |
+| `Cimos/kicad-druid` | kicad | `MIT` | Macro | 1 |
 | `CindyPotvin/TemperatureLogger_ESP-12F` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ciniml/TangFPGAExtensions` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 4 |
 | `CircuitMonkey/advanced-synth-module-rack` | kicad | `MIT` | Macro, Micro, Sense | 2 |
@@ -1303,7 +1412,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `CIRCUITSTATE/Mitayi-Pico-D1` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `citrus3000psi/Time-Sleuth` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `CK20000/Isolated-Half-Bridge-Driver` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `CK20000/pcbx` | kicad | `MIT` | Micro | 1 |
 | `CK20000/STM32-Digital-Twin-Project-Status-Architecture` | kicad | `MIT` | Sense | 2 |
+| `CK20000/STM32h743-devboard-betaflight` | kicad | `MIT` | Macro | 1 |
 | `ckemere/ELEC327` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ckemere/usb-imu` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `ckoern/SojournerST-hardware` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1324,9 +1435,12 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `cnobile2012/Li-IonBatteryProtection` | kicad | `MIT` | Sense | 1 |
 | `codeandrelax/DelayEffectPedal` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `codeandrelax/nRF-Visit-Card` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `CodeKi0303/split-beat-he-hardware` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
+| `codemyriad/protogon` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `Coderbeeko/rp2040-custom-devboard` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `codingcatgirl/split-flap-fae-pcb` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `CogniPilot/spinali_mcxn_t1_shields` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
+| `cohen5/kicad-assistant` | kicad | `MIT` | Macro, Micro | 1 |
 | `colorBanded/nmm-fw` | kicad | `MIT` | Macro, Sense | 1 |
 | `colwilliamsnz/YAOEF` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `colwilliamsnz/YAORP32` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1350,11 +1464,13 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `cracked-machine/tps54202_inverting_breakout` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `craigg96/VESC6_OPEN_HARDWARE` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `CrazyGadgetMods/GC-Nano-Suite` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
+| `Crem2y/pico-console-v2-pcb` | kicad | `MIT` | Macro, Micro | 1 |
 | `Crem2y/rp2350a_main_board` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `crexodon/LED-Window-Matrix-Neo` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `CRG-Glen/CD32-to-A500-gamepad` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `crides/steno` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `crmaykish/mackerel-68k` | kicad | `MIT` | Macro, Micro, Sense | 5 |
+| `Crriminson/line-follower-pcb` | kicad | `MIT` | Macro | 1 |
 | `crteensy/ESC-single-F051T8Yx` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `crteensy/HypaLoc` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `CRTified/CANdiBar` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1371,6 +1487,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `cyber-murmel/chubby-hat` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `cybergear-robotics/cyberboard-raspberrypi` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `cybergear-robotics/cyberboard-usb` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `cybergear-robotics/cybergear-canbus-pcb` | kicad | `MIT` | Macro | 1 |
+| `cyfdecyf/c-dux` | kicad | `MIT` | Macro | 4 |
 | `cyril279/keyboards` | kicad | `MIT` | Macro, Sense | 1 |
 | `d0n13/automation` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `D3SXX/STM32-Battery-Management` | kicad | `MIT` | Macro, Micro, Sense | 2 |
@@ -1379,6 +1497,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `DADDesign-Projects/Asynchronous-SPDIF-Mixer` | kicad | `MIT` | Sense | 1 |
 | `daguirrem/DSPBoard-PCB` | kicad | `MIT` | Sense | 1 |
 | `daisybiopcr/mira` | kicad | `MIT` | Sense | 1 |
+| `dajaz-ai/KiCad_555_Timer_Clock_demo2` | kicad | `MIT` | Macro, Micro | 1 |
 | `dajaz-ai/KICAD_trafficlight_pcb` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `damianevans/project-busker` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `danchouzhou/canShield` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1389,6 +1508,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `daniel-bernet/local-voice-satellite` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `daniel-starke/vkvm` | kicad | `BSD-2-Clause` | Sense | 3 |
 | `daniel360kim/OceanAI` | kicad | `MIT` | Sense | 3 |
+| `danielDanielq/KiCad_Controller` | kicad | `MIT` | Macro | 1 |
 | `danielDanielq/NXP-Cup-Portfolio` | kicad | `Apache-2.0` | Macro, Sense | 2 |
 | `DanielG/asmb4` | kicad | `BSD-3-Clause` | Sense | 1 |
 | `danielljeon/nerve_gps_pcb` | kicad | `MIT` | Macro, Sense | 1 |
@@ -1408,6 +1528,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `DanyYanev/Laufdaten.info-Indoor-Display` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Darexsh/mentoring_board_darexsh` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `darsh-agrawal71/bt-rc-car-pcb-kicad-prj` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `darshp848/open-actuator-drive` | kicad | `Apache-2.0` | Macro, Micro | 1 |
 | `DartFrogTek/PCIe-PCI-ISA` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `datamaskinprosjekt/PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `daumemo/DIY-Micro-USB-C-DAC-Amplifier` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1441,6 +1562,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `DDeGonge/Shuffle-o-matic` | kicad | `MIT` | Sense | 1 |
 | `DDeGonge/TicTacToe-Bot` | kicad | `MIT` | Sense | 1 |
 | `ddraig68k/hardware_kicad5` | kicad | `MIT` | Macro, Micro, Sense | 6 |
+| `deasisfelicitym/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `deasisfelicitym/KiCad_Traffic_Light_Controller_guide` | kicad | `MIT` | Sense | 1 |
 | `DeepSpace00/Breadboard-Power-Supply` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `Def12345678/M-FC-G474-Rev-A` | kicad | `MIT` | Macro, Micro, Sense | 2 |
@@ -1455,6 +1577,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `DerSpatz/PCB-reflow-solder-table` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `designer2k2/2d-xmas-tree` | kicad | `MIT` | Sense | 1 |
 | `Despairon/kicad_mic_amp` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `dev-campusfab/FabRice` | kicad | `MIT` | Micro | 1 |
 | `devanshjoshi08/CrickHit` | kicad | `MIT` | Sense | 1 |
 | `devbisme/HierPlace` | kicad | `MIT` | Sense | 1 |
 | `devfabiosilva/TeslaSMPS` | kicad | `Unlicense` | Macro, Micro, Sense | 1 |
@@ -1464,6 +1587,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `devttys0/IRis` | kicad | `Unlicense` | Macro, Micro, Sense | 1 |
 | `dey-noh/electronics-lab` | kicad | `MIT` | Sense | 1 |
 | `dgoodlad/esp8266-mitsubishi-aircon` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `dhirptl/MacroPad` | kicad | `MIT` | Macro, Micro | 5 |
 | `dhoizner/ai03-pcb-guide` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `dhylands/kicad` | kicad | `MIT` | Sense | 2 |
 | `DIaLOGIKa-GmbH/modular-nerf-target` | kicad | `MIT` | Macro, Micro, Sense | 3 |
@@ -1495,6 +1619,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `dpicken/atari-hw` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `DPIclimate/ag-node` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `DPIclimate/enviro-node` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `draarivpatel-ui/chirpkey-8` | kicad | `MIT` | Macro, Micro | 1 |
+| `draarivpatel-ui/hackpad` | kicad | `MIT` | Macro | 1 |
 | `draarivpatel-ui/halflife-hardware-suite` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `drabaioli/SdraKb00` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `dragonlock2/kicadboards` | kicad | `Apache-2.0` | Macro, Micro, Sense | 5 |
@@ -1505,9 +1631,11 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `drspangle/infidel-sensor` | kicad | `CC0-1.0` | Sense | 1 |
 | `drtrigon/eagle` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `dshills/KiCadAI` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `DuBento/puffer` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `Duckle29/ATMega32U4-backpack` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Duckle29/PWM-Solar-Charge-Controller` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ducky64/SubLayout` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 2 |
+| `duke3huyan3orah/libreband` | kicad | `Apache-2.0` | Macro, Micro | 1 |
 | `dumaiss/uBITz` | kicad | `Apache-2.0` | Sense | 4 |
 | `dutchman-cad/dutchman-electronics` | kicad | `Apache-2.0` | Sense | 1 |
 | `DVA490-474-Project-Course/SSL-Hardware-Development` | kicad | `MIT` | Macro, Micro, Sense | 4 |
@@ -1526,6 +1654,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Edson8101/EA801---Turma-C` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `edwinDOS/pcb_gofa_gripper` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `EECSB/Soldering-Sponge-Automatic-Water-Dispenser` | kicad | `Unlicense` | Macro, Sense | 1 |
+| `Eelviny/wardrobe-controller` | kicad | `MIT` | Macro | 1 |
 | `eerdemgundogdu/stingrayrov` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `eeucalyptus/ch32v003-usbpd` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ef3ocak/F1StrobeLight` | kicad | `MIT` | Sense | 1 |
@@ -1541,15 +1670,18 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `ekkus93/ai-kicad-designer` | kicad | `Apache-2.0` | Sense | 1 |
 | `el-bart/mini` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `El-Luhb/nvme-Carrier-for-LattePanda-Mu` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `elaizajaena/KiCad_24S_Counter_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `elaizajaena/KiCad_555_Timer_Clock_demo2` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `elcano/V5_Drive-by-wire` | kicad | `MIT` | Macro, Sense | 1 |
 | `elcruzo/learned-pcb-placement` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `EldarTarighat/ECG-Sensor-PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ELEC-Research/papilio_pro_plus` | kicad | `CC0-1.0` | Sense | 1 |
+| `electricant/T10-W5W-LED-Replacement` | kicad | `Unlicense` | Micro | 1 |
 | `electricui/electricui-arena` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `electroniceel/protoboard` | kicad | `CC-BY-4.0` | Sense | 1 |
 | `electroniceel/stm32....c-breakout` | kicad | `CC-BY-4.0` | Sense | 1 |
 | `electroniceel/stm32f0..f-breakout` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
+| `EleDes/3458A-A3-66533-2021-KS-RoHS-SMD-KiCad` | kicad | `CC0-1.0` | Micro | 1 |
 | `EleDes/3458A_A9_REF_PCB_KICAD` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
 | `ELEKTRON14114/WABISZCZUR_2` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `elektrouwe/YATMA` | kicad | `CC0-1.0` | Sense | 2 |
@@ -1580,6 +1712,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Eminkaya0/passive-868mhz-backscatter-tag` | kicad | `MIT` | Macro, Sense | 4 |
 | `emirhanbdk/senkron-buck-30w` | kicad | `MIT` | Macro, Sense | 1 |
 | `emmsey-square/PCB-Business-Card` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `emolagaroxieelaine-del/KiCad_555_Timer_Clock_demo_test` | kicad | `MIT` | Macro | 1 |
 | `emolagaroxieelaine-del/KiCad_Traffic_Light_Controller_guide` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `energietransitie/needforheat-boiler-monitor-hardware` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `Engr-umer-mohammed/Lynx-30-Camera-Trap` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1588,6 +1721,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `ep-infosec/50_google_myelin-acorn-electron-hardware` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `epchain/df-pill` | kicad | `Unlicense` | Sense | 1 |
 | `eRace-Cup/erace-cup-receiver` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
+| `erayfazilordanuc/xy-plotter-pic16f887` | kicad | `MIT` | Macro, Micro | 1 |
 | `ErenErenel/ECG-Design` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ErenErenel/Webcam-Design` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ericmullally/power_supply` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1608,6 +1742,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `explosion33/RCS_Hardware` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `ExTc-aShiSh/buck-converter-kicad-design` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ExTc-aShiSh/PAM-Using-555-Timer` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `ExTc-aShiSh/Power-Supply-12v-DC-` | kicad | `MIT` | Macro | 1 |
 | `extsui/GardeningBoard` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `exysta/2425_ESE_Projet_TagBot` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Ezerwald/stm32-kicad-weather-station` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1620,6 +1755,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `fcoury/knuckles` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `FDSoftware/KiCAD_devops` | kicad | `MIT` | Macro, Sense | 1 |
 | `FDSoftware/rusefi_wideband` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `feastorg/KiCad-Master-Lib` | kicad | `CC0-1.0` | Macro | 1 |
 | `FeatureNAB/smart-sensor-battery-pack` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
 | `fehlfarbe/terraesp` | kicad | `MIT` | Sense | 1 |
 | `FelizCoder/crewstand.hat` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1637,6 +1773,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `FirstLinkConsutlingService/UniversalKilnController` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `flabbergast/kicad` | kicad | `BSD-3-Clause` | Macro, Sense | 2 |
 | `flabou/digital_load` | kicad | `MIT` | Sense | 1 |
+| `FlamboyantEngineer/kicad-tools-rust` | kicad | `Apache-2.0` | Macro, Micro | 1 |
 | `FlamingLotusGirls/haven` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `FletcherJ1/CANSpeedo` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
 | `fliperama86/neopico-hd` | kicad | `Unlicense` | Macro, Micro, Sense | 1 |
@@ -1665,12 +1802,18 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `FrameworkComputer/ExpansionCards` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
 | `franc0r/universal_can_board` | kicad | `BSD-3-Clause` | Sense | 1 |
 | `FrancoSpitale/c3-pico` | kicad | `MIT` | Macro, Sense | 1 |
+| `FrancoSpitale/sht45-qt` | kicad | `MIT` | Micro | 1 |
 | `frandorturtles/FLORA` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `frankyhub/KiCad-ESP32-Arduino_Shields` | kicad | `MIT` | Macro, Sense | 1 |
+| `frankyhub/KiCad-Loetuebung-01` | kicad | `MIT` | Macro | 1 |
 | `frankyhub/KiCad-Loetuebung-02` | kicad | `MIT` | Macro, Micro, Sense | 5 |
+| `frankyhub/KiCad-Loetuebung-03` | kicad | `MIT` | Macro, Micro | 4 |
 | `frankyhub/KiCad-Lucky_Wheel` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `frankyhub/KiCad-Smiley` | kicad | `MIT` | Macro | 2 |
 | `frankyhub/LAB-Tools` | kicad | `MIT` | Macro, Sense | 1 |
+| `fransjacobs/kicad` | kicad | `CC0-1.0` | Macro | 2 |
 | `Franticware/usb-to-ps1-mouse-pro` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `franzvigilar14-glitch/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `franzvigilar14-glitch/KiCad_Traffic_Light_Controller_guide` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `frc971/electrical` | kicad | `Apache-2.0` | Sense | 2 |
 | `fred314159265/m18-usb-interface` | kicad | `Unlicense` | Macro, Micro, Sense | 1 |
@@ -1679,6 +1822,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `freesurfer-rge/pcb` | kicad | `MIT` | Sense | 4 |
 | `Freimor/HRDW-HIDKey` | kicad | `MIT` | Sense | 3 |
 | `FrostByte360/KiCad_24S_Counter_demo` | kicad | `MIT` | Sense | 1 |
+| `FrostByte360/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
+| `FrostByte360/KiCad_Traffic_Light_Controller_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `frozen-signal/Apple_IIe_IOU_3V3` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
 | `frozen-signal/Apple_IIe_MMU_3V3` | kicad | `CC-BY-4.0` | Sense | 1 |
 | `fsivan58/gov-op-design` | kicad | `MIT` | Macro, Micro, Sense | 2 |
@@ -1692,6 +1837,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `futureshocked/KicadLikeAPro-Project-3-BACEE` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `futureshocked/KLP4e_ESP32-Clone-Devkit` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Fyfar/capacitor_leakage_tester` | kicad | `MIT` | Sense | 1 |
+| `Fyfar/mk_52_keyboard` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `G14D0s/VFD-Clock` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `GabrielD98/PickUS_and_PlacUS` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `gabrieldelmonte/Board_Bring-Up` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1700,6 +1846,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `galopago/dil-breakout-pcb` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `galopago/din-rail-circuits` | kicad | `CC-BY-4.0` | Sense | 2 |
 | `galopago/panel-mount-7-segment-display` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `galopago/rak-lora-adaptable-node-breakout-2aa` | kicad | `CC-BY-4.0` | Macro | 1 |
+| `galopago/rak4200-lora-adaptable-node` | kicad | `CC-BY-4.0` | Macro | 1 |
+| `galopago/rak811-lora-adaptable-node` | kicad | `CC-BY-4.0` | Macro | 1 |
 | `gamantaray-safinahone/Electronic-Control-System-ASV-Gamantaray-2026` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `gamblor21/aRGB-Controller` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Gangwa-Labs/Reflow.Card` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
@@ -1709,6 +1858,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `gastelumosiel/active-6-band-audio-equalizer-pcb` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `gatechipdl/GameOfLight` | kicad | `MIT` | Macro, Micro, Sense | 5 |
 | `Gato513/kicad-mcp` | kicad | `Apache-2.0` | Sense | 2 |
+| `Gaurav-Giri/Wireless-Keyboard-kicad-Project-` | kicad | `MIT` | Macro, Micro | 1 |
 | `gautamhritik/Automated-Solar-Panel-Cleaning-Robot-PCB-Design` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `gautamhritik/DC_Mini_UPS_PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `gavanfantom/hello-hardware` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1737,6 +1887,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `git4dcc/RTB_E12` | kicad | `Apache-2.0` | Macro, Sense | 1 |
 | `git4dcc/RTB_E13` | kicad | `Apache-2.0` | Macro, Sense | 1 |
 | `git4dcc/RTB_E15` | kicad | `Apache-2.0` | Macro, Sense | 1 |
+| `git4dcc/RTB_P21` | kicad | `Apache-2.0` | Macro | 1 |
+| `git4dcc/RTB_P24` | kicad | `Apache-2.0` | Macro | 1 |
+| `git4dcc/RTB_P27` | kicad | `Apache-2.0` | Macro | 1 |
 | `GitByKaliMeNope/HackRf-Circuit-Board-KiCad` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `gitRaksha/esp32-4layer-iot-board` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `gkeiel/pcb_design_kicad` | kicad | `MIT` | Macro, Micro, Sense | 6 |
@@ -1750,6 +1903,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `gnGeovane/CNC-Plotter` | kicad | `MIT` | Sense | 1 |
 | `gnilsson2/YAPP_Box_KiCad_Generator` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `goat-hill/bitclock` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `Goga64/ULK` | kicad | `MIT` | Macro | 4 |
 | `golioth/ostentus-hw` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `gongminmin/Coilgun` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `gongminmin/ImpulseDrive` | kicad | `MIT` | Macro, Micro, Sense | 3 |
@@ -1814,12 +1968,14 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `HamTRX/AAIO-V1.0` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `hanneskiene/mdrv` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `hannesweisbach/SturmFront` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `Hans-Baldomer/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `Hans-Baldomer/KiCad_Traffic_Light_Controller_demo` | kicad | `MIT` | Sense | 1 |
 | `HansAchterbahn/AB-AudioMatrix-6x6-Kicad` | kicad | `CC-BY-4.0` | Macro, Sense | 1 |
 | `hardenedlinux/cheap-pcb` | kicad | `CC0-1.0` | Macro, Micro, Sense | 5 |
 | `HarkonenBade/mcp_breadboard` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `HarkonenBade/pwmfan` | kicad | `MIT` | Sense | 1 |
 | `HarryPehkonen/xiao-ac-dimmer` | kicad | `Unlicense` | Macro, Sense | 1 |
+| `HarryPehkonen/xiao-ac-ssr` | kicad | `Unlicense` | Macro | 1 |
 | `Haruki-Ayukawa/Full_Scratch_Drone` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `hash066/siliconsmith` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `Hasnat4763/time-o-matic` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1830,6 +1986,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `HearnChristian/atmos-sense` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `hearthsinger/profane-geometry` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `HeiLaut/ble-physics-sensors` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `HeliosH/stackchan-diy-guide` | kicad | `Apache-2.0` | Macro, Micro | 1 |
 | `Hemo-Dyn/EXG-Bridge` | kicad | `MIT` | Sense | 1 |
 | `henkjannl/RoomThermostat` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `herculanodavi/guitar-pedal` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1849,6 +2006,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `hmcty/kicad-ws` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `hoani/leap-bot` | kicad | `MIT` | Sense | 1 |
 | `hoellwerth/Expansioncards` | kicad | `MIT` | Macro, Micro, Sense | 4 |
+| `holochn/kicad_capacitive_soil_moisture_sensor` | kicad | `Apache-2.0` | Macro | 1 |
 | `homelith/pico-disp-ident` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Honzaaa45/cube-hologram-pcb` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `horih/stm32f0-iolink-master-pcb` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
@@ -1860,6 +2018,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `hotkeysoft/repeatElectronicGame-kicad` | kicad | `MIT` | Sense | 1 |
 | `hotkeysoft/sd2iec-kicad` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `hpbock/esp12-environment-sensor` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `hra1129/KiCad_parts_for_MSX` | kicad | `MIT` | Macro | 1 |
 | `hridaya423/silkreel` | kicad | `Apache-2.0` | Macro, Micro, Sense | 5 |
 | `hrlpavan/kicad-antigravity-project` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `hs3city/cyberskakanka` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
@@ -1881,11 +2040,13 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `hwreverse/PCBDesignLectures` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 5 |
 | `hwreverse/PokeConSerial` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `hwreverse/PokeConSound` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `Hydr0neFN/KiSpice` | kicad | `Apache-2.0` | Macro, Micro | 1 |
 | `HydrogreenPollub/legacy-pcb-hydrogen-cylinder` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `HydrogreenPollub/legacy-pcb-motor-driver-unit` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `HydrogreenPollub/pcb-fuel-cell-module` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `iam4722202468/ThinkpadBattery` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `iamdarshg/copperline` | kicad | `MIT` | Macro, Micro, Sense | 4 |
+| `iammadhav2005/KiCAD_PCB_Design_Projects` | kicad | `Apache-2.0` | Macro | 1 |
 | `IamPhytan/christmas-tree-pcb` | kicad | `CERN-OHL-P-2.0` | Macro, Sense | 1 |
 | `iandouglas96/swarm-thesis` | kicad | `MIT` | Sense | 1 |
 | `ianthongchai/twokey` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1905,6 +2066,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `ikajdan/rc-helicopter-remote` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `ikajdan/reflow-hot-plate` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ikechangexentrick/function_generator` | kicad | `MIT` | Macro, Micro, Sense | 3 |
+| `ilBuso/Orione` | kicad | `MIT` | Macro | 1 |
 | `iley/kamaji` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `Illuminux/Schrankbeleuchtung-KiCad` | kicad | `CC0-1.0` | Sense | 1 |
 | `imagestream/kicad` | kicad | `MIT` | Macro, Micro, Sense | 4 |
@@ -1922,6 +2084,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `inoa-io/satellite` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 6 |
 | `InputBlackBoxOutput/INGAME` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `inspizzz/squid-16` | kicad | `CERN-OHL-P-2.0` | Sense | 1 |
+| `IntelektualProjects/KeyboardPCB` | kicad | `MIT` | Macro, Micro | 1 |
 | `IntersofiaTable/ESP32-LedController` | kicad | `MIT` | Sense | 1 |
 | `INTI-CMNB/spora` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 3 |
 | `iorodeo/i2c_led` | kicad | `CC-BY-4.0` | Sense | 1 |
@@ -1941,14 +2104,18 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `issaimaru/TakenTracker` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `ItsNotDaan/LiberBoard` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 2 |
 | `itsujwal20/ATmega328P_DevBoard_V1_Ujwal` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `ivy-goruden/Smart_GreenHouse_Scheme` | kicad | `MIT` | Macro | 1 |
 | `iZboxo/ZdeHav-Changer-PCB` | kicad | `MIT` | Micro, Sense | 1 |
+| `j0ono0/handheld_game_console_prototype_01` | kicad | `MIT` | Macro | 1 |
 | `jabolos10/Bluetooth_Speaker_PCB` | kicad | `MIT` | Sense | 1 |
+| `jad-jkh/Smart-Table-Solutions` | kicad | `BSD-2-Clause` | Macro, Micro | 1 |
 | `Jadenw9013/Ohmni` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `JAHNAN00/STM32F103C8T6-DevBoard` | kicad | `MIT` | Sense | 1 |
 | `JakeTrans/Arduino-Morse-Code` | kicad | `MIT` | Sense | 1 |
 | `JakobThiessen/OpenThread_Sensors` | kicad | `MIT` | Sense | 3 |
 | `jalbrethsen/serial-router` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `jamesbowman/spidriver` | kicad | `BSD-3-Clause` | Sense | 1 |
+| `jamesbrayy/inefficient-coil-gun` | kicad | `MIT` | Macro | 1 |
 | `jameshanlon/3C-HP-LED-driver` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `jameshpdp/Spectrum-2-TapeIn` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `Jana-Marie/EF-S-Adapter` | kicad | `MIT` | Sense | 2 |
@@ -1971,6 +2138,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Jedi-Vision/Electronics` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `jediminer543/animated-robot` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `jedp/nRF24L01-breakout` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `jeffreydwalter/BlueRetroHW` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 5 |
 | `jemkox/kut-1` | kicad | `MIT` | Sense | 1 |
 | `JennystonJ/Force-Feedback-Yoke` | kicad | `MIT` | Sense | 2 |
 | `jenschr/ATTinyX14-development-board` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1979,6 +2147,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `jeremiahrex/adp40vp` | kicad | `CERN-OHL-P-2.0` | Micro, Sense | 1 |
 | `jeremypoulter/SmartishNight` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
 | `JeremySCook/PCBs` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `Jerome-Graves/fabric-analyser` | kicad | `MIT` | Macro | 1 |
 | `jerryok826/dip_sw_dac` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `jes/scamp-cpu` | kicad | `Unlicense` | Macro, Micro, Sense | 5 |
 | `Jese44/Macroboard` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -1990,6 +2159,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `jgOhYeah/Farm-PJON-LoRa-network` | kicad | `MIT` | Macro, Micro, Sense | 5 |
 | `jibonaronno/kicad_projects` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
 | `jiegec/HT42B534USB2UART` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
+| `jinglebells2020/pdnsim-correlation-kit` | kicad | `CC-BY-4.0` | Macro | 3 |
 | `JiriS97/STM32-RoboCar` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `jjrh/LM3915_audio` | kicad | `MIT` | Sense | 1 |
 | `jkfritcher/ps1_md_cart` | kicad | `CERN-OHL-P-2.0` | Macro, Sense | 1 |
@@ -2022,6 +2192,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `johnmgreenwell/data-logger` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `JohnnyGOX17/4ch-RF-FE` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `JohnnyKaramello/Paperino_HW` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
+| `Johnson-journ1/BJT-Astable-Multivibrator-PCB` | kicad | `MIT` | Macro | 1 |
 | `jojo-monk/Eurorack-quadrature-lfo-Yusynth` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `jojo-monk/MiniMixer-eurorack` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `jojo90123/jojo-6ch-18650-charger` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2043,6 +2214,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `jordanlove123/Temperature-Control` | kicad | `Unlicense` | Macro, Micro, Sense | 1 |
 | `JorisBar/555_Synth` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `josefadamcik/RoomMonitorPcb` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `joshrst/KiCad_Traffic_Light_Controller_guide` | kicad | `MIT` | Macro, Micro | 1 |
 | `josuegaleas/JayK` | kicad | `Apache-2.0` | Macro, Sense | 1 |
 | `jothebuzzyard/echo-matic-clone` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `joubiti/stm32-fan-ctrl` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2065,6 +2237,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `justbuchanan/oasis` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
 | `justraven/FlightController` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `jvanderberg/Kicad-jlcpcb-example` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `jvedder/Biploar-power-supply-KiCAD` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `jvedder/pbm_driver4_v1` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `JVR11-minicomputer/jvr11-hardware` | kicad | `CERN-OHL-P-2.0` | Macro, Sense | 1 |
 | `jvsalo/footswitch` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2085,6 +2258,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `KabukiFlux/jammanator-pi` | kicad | `MIT` | Sense | 1 |
 | `KabukiFlux/MIDI4MiSTer` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `KabukiFlux/Scart-Megadrive-2-12v-cable` | kicad | `MIT` | Sense | 1 |
+| `KabukiFlux/sega-gun-type2-protect-board-hotd2` | kicad | `MIT` | Macro | 1 |
 | `kaihchang/Adept_BLE_3-pin` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `KaiManabe/mixer-fader` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `kaine119/artsfest-hardware` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 3 |
@@ -2101,6 +2275,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `kanengomibako/Chlorine` | kicad | `Unlicense` | Macro, Micro, Sense | 1 |
 | `kanengomibako/EffectsPedals` | kicad | `Unlicense` | Macro, Micro, Sense | 6 |
 | `kanengomibako/Modules` | kicad | `Unlicense` | Macro, Micro, Sense | 5 |
+| `kar-Madhu/PiezoAmpPCB` | kicad | `MIT` | Macro | 1 |
 | `KarakatitsaRISCV/riscv-asm` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `karamble/meshtastic-gate-sensor` | kicad | `ISC` | Macro, Sense | 1 |
 | `KardalHaist/Open_Source-Window_Cleaning-Robot-WCR` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2131,6 +2306,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `kerikun11/IR-Station` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `kevinsun-dev/ESP32-Business-Card` | kicad | `MIT` | Macro, Sense | 2 |
 | `KhaledGhanem0/MCU-Data-Logger-PCB` | kicad | `MIT` | Sense | 1 |
+| `KhaledGhanem0/PCB-Shield-Security-System` | kicad | `MIT` | Macro | 1 |
 | `KhazAkar/espws` | kicad | `MIT` | Sense | 1 |
 | `KIIT-Robotic-Society/Dharma_RoboFest4.0` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `KilowattSynthesis/Braille-Display-DC-Motors-Vertical` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
@@ -2143,6 +2319,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `kitsgit1/Jellyfish-Data-Acquisition-Board-KiCad` | kicad | `MIT` | Sense | 2 |
 | `kitspace-test-repos/kicad6-file-collection` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `kiu/lofence` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `kkckrnz/treble` | kicad | `MIT` | Macro | 1 |
 | `kkuchera/canalyze-hw` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `klaus-liebler/iotrain` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `klaus-liebler/sensact` | kicad | `Apache-2.0` | Macro, Micro, Sense | 6 |
@@ -2188,7 +2365,10 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `La-guajolota/Reflow_Oven` | kicad | `MIT` | Macro, Sense | 1 |
 | `lab11/polypoint` | kicad | `Apache-2.0` | Sense | 4 |
 | `lab11/signpost` | kicad | `Apache-2.0` | Macro, Micro, Sense | 4 |
+| `LabVIEWCommunityTraining/RadxaX4-KiCAD-Files` | kicad | `MIT` | Macro | 1 |
 | `lactobacil/DALI_STM32` | kicad | `Apache-2.0` | Macro, Micro, Sense | 3 |
+| `Ladniy/jiran-ble-lite` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
+| `Ladniy/TK44` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `LadyRoninEngineer/Si473x` | kicad | `Unlicense` | Macro, Micro, Sense | 6 |
 | `laith73/weather-station-project` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Lakemountain-Keyboards/hardware` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 2 |
@@ -2217,6 +2397,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `LeoDJ/SHMod24` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `leomanangka/esp32-4-channel-relays` | kicad | `CERN-OHL-P-2.0` | Sense | 1 |
 | `LeonAbelmann/MagOD` | kicad | `MIT` | Macro, Micro, Sense | 5 |
+| `Leonardo027/Hackpad_Hack_Club` | kicad | `MIT` | Macro | 1 |
 | `leonardoward/ftdi-development-boards` | kicad | `Apache-2.0` | Sense | 1 |
 | `leonardoward/gps-development-boards` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `lernin2doit/DB20-G-APP` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2228,6 +2409,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `lfscruuz/keypad-design` | kicad | `MIT` | Sense | 1 |
 | `lgili/Fenolite` | kicad | `Apache-2.0` | Macro, Sense | 1 |
 | `lheywang/VolumeMixer` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `Liam-Craig/SONATA-ONE-KICAD` | kicad | `Apache-2.0` | Micro | 1 |
 | `Lifearafter/CASE` | kicad | `MIT` | Sense | 2 |
 | `lifewatch-at/LifeWatch-PCBs` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `Lightiam/LightRail-Gerber` | kicad | `MIT` | Sense | 1 |
@@ -2237,8 +2419,11 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `LimeProgramming/InvertingVoltageBlaster` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
 | `limpkin/cdm324_fft` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `limpkin/side_channel_amplifier` | kicad | `MIT` | Macro, Micro, Sense | 3 |
+| `liorknafo/home-robot` | kicad | `MIT` | Macro | 1 |
 | `litex-hub/pythondata-misc-opentitan` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
+| `Litmux-Tech/litmux-projects` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 5 |
 | `little-tesla/KG-Display-Adapter` | kicad | `CERN-OHL-P-2.0` | Sense | 1 |
+| `little-tesla/Surge-Protector` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `ljufa/rsplayer_hardware` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `LjungrennAudio/ryomodular-com-vert-mx` | kicad | `MIT` | Sense | 1 |
 | `LKbrilliant/Brilliant-Reflow` | kicad | `MIT` | Sense | 1 |
@@ -2251,6 +2436,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `lolwutboi987/evleda` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `LongDouble/Simple_Embedded_PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `loopj/short-stack` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
+| `Lopfi/8bit-adder` | kicad | `MIT` | Macro | 1 |
 | `Lopfi/baduino` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `LordsBoards/KiCad_Jobset_Example` | kicad | `CERN-OHL-P-2.0` | Sense | 1 |
 | `loxodes/emc_tools` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2296,6 +2482,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `machdyne/mozart` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `machdyne/sechzig` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 5 |
 | `machdyne/vivaldi` | kicad | `CERN-OHL-P-2.0` | Sense | 1 |
+| `machineagency/bioreactor` | kicad | `CC-BY-4.0` | Macro | 2 |
 | `mackieks/AVEflex` | kicad | `Apache-2.0` | Macro, Sense | 1 |
 | `mackieks/fujiflex` | kicad | `Apache-2.0` | Macro, Micro, Sense | 3 |
 | `MackPI/UProgrammer-Hardware` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2332,6 +2519,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `MarijnVerschuren/USB_key` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Mario-dango/TAILS` | kicad | `MIT` | Macro, Sense | 1 |
 | `Mario-dango/VibraNet` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `mario-nina/controlador-multimedia-bluetooth` | kicad | `MIT` | Macro | 1 |
+| `marjqty/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
+| `marjqty/KiCad_Traffic_Light_Controller_guide` | kicad | `MIT` | Macro | 1 |
 | `MarkJB/ESP32_Plotter_Controller` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `marklynch/pool-controller-pcb` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `MarkSherstan/Drone` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2354,6 +2544,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `MasonStooksbury/OEM-N64-Expansion-Pak` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `MasonStooksbury/Open-Source-N64-Expansion-Pak` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
 | `masumbiswas515/Coursera-Assignments-of-Mastering-KiCAD-Open-Source-PCB-Design-for-Beginners` | kicad | `MIT` | Sense | 1 |
+| `Matan-Vinkler/low-battery-alarm` | kicad | `MIT` | Macro | 1 |
 | `mateopenelas/janus-face-fuzz` | kicad | `CERN-OHL-P-2.0` | Sense | 1 |
 | `mateusz-plociennik/electronic-bimetal` | kicad | `MIT` | Micro, Sense | 1 |
 | `MathieuMH/ArtNetLedPixels` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2414,6 +2605,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Merix-Industries/CanSat-STM-PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Merix-Industries/robotic-arm-controller` | kicad | `MIT` | Sense | 1 |
 | `merouanelakdim/daq-high-precision-module` | kicad | `MIT` | Micro, Sense | 1 |
+| `mfiumara/pcb-routing-benchmark` | kicad | `MIT` | Macro | 2 |
 | `miameows/E-Fidget-SoM` | kicad | `MIT` | Sense | 1 |
 | `miautort/PCB-Shark` | kicad | `MIT` | Macro, Sense | 1 |
 | `mibs510/OpenXTCM5-Head-Unit` | kicad | `MIT` | Sense | 1 |
@@ -2431,6 +2623,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `michpro/Arduino_Pro_Mini_Dx` | kicad | `CERN-OHL-P-2.0` | Macro, Sense | 1 |
 | `michpro/Arduino_Pro_Mini_XL` | kicad | `CERN-OHL-P-2.0` | Macro, Sense | 1 |
 | `michpro/mikroBUS` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 6 |
+| `Mick3DIY/MiniPicoPCB` | kicad | `MIT` | Macro | 1 |
+| `Mick3DIY/TinyRotaryPCB` | kicad | `MIT` | Macro | 1 |
 | `mickabrig7/raccoon` | kicad | `MIT` | Sense | 1 |
 | `MicroLind-Developers/microlind-hw` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 3 |
 | `microphonon/acoustic-leak-detector` | kicad | `CC0-1.0` | Macro, Micro, Sense | 2 |
@@ -2452,8 +2646,12 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `mikelawrence/WiFi-Septic-Controller` | kicad | `MIT` | Sense | 1 |
 | `MikelEscobar123/Adjustable-DC-window-protector` | kicad | `CC-BY-4.0` | Macro, Sense | 1 |
 | `milan-simanek/3-bldc` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `milelo/SMBeeHiveKiCad` | kicad | `CC-BY-4.0` | Macro | 1 |
+| `milelo/SMBeeKiCad` | kicad | `CC-BY-4.0` | Macro | 1 |
+| `milosgarunovic/ep_booster` | kicad | `MIT` | Macro | 1 |
 | `MilosSubotic/LPRS2_2023` | kicad | `MIT` | Macro, Sense | 2 |
 | `MilosSubotic/LPRS2_2024` | kicad | `MIT` | Sense | 2 |
+| `MILOUDIAS/SimpleUSBCCharger` | kicad | `Apache-2.0` | Macro | 1 |
 | `mimok/tsensor-hardware` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
 | `mimok/yast-hw` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
 | `minddot/hw` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2471,6 +2669,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `miselin/M88` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 3 |
 | `MITEVT/opel_driver_interface` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `MITEVT/opel_velocity_interface` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `mithro/esp32-to-433mhz` | kicad | `Apache-2.0` | Macro | 1 |
+| `mithro/fan-controller-kicad` | kicad | `Apache-2.0` | Macro, Micro | 1 |
 | `mitmedialab/generic-pan-tilt-pcb` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `mjbots/power_dist` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
 | `mjuhanne/ikea-fyrtur` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2487,6 +2687,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `mofosyne/roTec_pcb` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 2 |
 | `mohamed-belal-10/can-motor-controller-node` | kicad | `MIT` | Sense | 1 |
 | `Mohamed-U3/3S-parallel-Lithium-ion-Battery-charging-circuit` | kicad | `MIT` | Macro, Sense | 1 |
+| `Mohamed-U3/Dual-Wind-Sensor-NANO-noReg` | kicad | `Unlicense` | Macro, Micro | 1 |
 | `Mohamed-U3/H-bridge-PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Mohamed-U3/LEDs_Flasher_with_battery` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Mohamed-U3/Main-Board-for-STM32-Blue-pill` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2515,6 +2716,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `motii8128/Cduino` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `motivemachine/APRS_Nanomodem` | kicad | `MIT` | Macro, Sense | 1 |
 | `motivemachine/dual_swing_gate_controller` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `mouseart2025/ai-digital-fabrication` | kicad | `MIT` | Macro | 2 |
 | `mpkendall/prototype-badge` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `mprosk/arduino_icsp_shield` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `mprosk/wow_and_flutter` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2531,6 +2733,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `mtthewwatts/12V5VBuckConverter` | kicad | `MIT` | Sense | 1 |
 | `MulletBoy/coolant-sense` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `MUNAKATA-EPC/Hercules_2022` | kicad | `MIT` | Macro, Micro, Sense | 4 |
+| `Munem-ai/Kicad-project_01` | kicad | `CC0-1.0` | Macro | 1 |
+| `Munem-ai/Kicad-project_02` | kicad | `CC0-1.0` | Macro | 1 |
+| `Munem-ai/Kicad-project_03` | kicad | `CC0-1.0` | Macro, Micro | 1 |
 | `muni-works/vcad` | kicad | `Apache-2.0` | Sense | 1 |
 | `murexrobotics/electrical` | kicad | `MIT` | Macro, Micro, Sense | 6 |
 | `MurilloHorvath/KiCad` | kicad | `MIT` | Sense | 2 |
@@ -2544,16 +2749,19 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `MxMueller99/STM32-PMOD` | kicad | `MIT` | Macro, Sense | 1 |
 | `MxMueller99/YAHA` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `myelin/breakout-boards` | kicad | `MIT` | Macro, Sense | 1 |
+| `myt-mthn/PCB-Design` | kicad | `Apache-2.0` | Macro | 1 |
 | `mzollin/talisman` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `mzuelch/CATs-Eurosynth` | kicad | `MIT` | Sense | 6 |
 | `n2048-creative-technology/butterflyeffect` | kicad | `MIT` | Macro, Sense | 2 |
 | `n8thnl/boost-converter` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `NabilHassan11/ESP32-S3` | kicad | `MIT` | Macro, Sense | 1 |
+| `nadellasripad11/starboy-diy` | kicad | `MIT` | Macro, Micro | 1 |
 | `naguirre/mds-builder` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `naifaljohani/bytebend` | kicad | `CERN-OHL-P-2.0` | Sense | 2 |
 | `nakujaproject/recoveryN3` | kicad | `MIT` | Sense | 1 |
 | `namontoy/RobertUN` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
 | `nanbuwks/ESXAR` | kicad | `Unlicense` | Macro, Sense | 2 |
+| `nandhu9342/Heart-Shape-breathing-LED-PCB` | kicad | `MIT` | Macro | 1 |
 | `naokiiwakami/cv-depot` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `NaoPross/z80uPC` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `naoto64/1bit-CPU` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2570,6 +2778,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `navyathangalapally-rgb/APDS9960-color-sensor-PCB` | kicad | `MIT` | Macro, Sense | 1 |
 | `ncsurobotics/SW8E-AcousticsDistributionBoard` | kicad | `MIT` | Macro, Sense | 1 |
 | `ND-HowardGroup/SENTRY-VSFI-LPSCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `nearestexit/alcatel100` | kicad | `MIT` | Macro | 2 |
+| `nearestexit/mx-unsaver` | kicad | `MIT` | Macro, Micro | 5 |
 | `neilenns/74HC165-breakout-board` | kicad | `MIT` | Macro, Sense | 1 |
 | `neilenns/KiCad6-Components` | kicad | `MIT` | Sense | 1 |
 | `neilenns/KiCad7-Components` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2579,6 +2789,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `netik/dc25_spqr_badge` | kicad | `Apache-2.0` | Sense | 3 |
 | `netube99/CH573_KIT` | kicad | `Apache-2.0` | Sense | 1 |
 | `neubauek/CircuitBrains` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `Neuroszima/KiCAD_portfolio` | kicad | `CC0-1.0` | Macro | 1 |
 | `newAM/AmbientSensor` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `newdigate/kicad-samd21g` | kicad | `MIT` | Sense | 1 |
 | `newdigate/samd21g-midi-tool` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2591,14 +2802,19 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `nichtrami/led_tube` | kicad | `Apache-2.0` | Sense | 1 |
 | `NickJWind/electrical-design-portfolio` | kicad | `MIT` | Sense | 2 |
 | `nicklasfrahm/mykilio` | kicad | `MIT` | Sense | 5 |
+| `nickray96/hubble` | kicad | `Apache-2.0` | Macro, Micro | 1 |
 | `nicolaebizi/ZX-OLIMEX_2350PC` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `nicolasfara/Template-for-Kicad-JLCPCB-Projects` | kicad | `Apache-2.0` | Macro | 1 |
 | `nightgryphon/LInTech-network` | kicad | `Apache-2.0` | Macro, Micro, Sense | 3 |
+| `Nigonzalezf/Simons-Piano` | kicad | `MIT` | Macro | 2 |
 | `nikitalita/MU100-DIT` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `nikola825/drone` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `ninscope/Hardware` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `NishanthKiruthivasan/BMS` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `NishitSatapara/DCMotor-Speed-Controller` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `nithinmathewjoji/Schrodinger-Clock-PCB-Watch-` | kicad | `MIT` | Sense | 1 |
+| `niw/mfk5` | kicad | `MIT` | Macro, Micro | 1 |
+| `niw/mfk60` | kicad | `MIT` | Macro, Micro | 1 |
 | `nizarmojab-eng/DC-DC-Buck-Converter` | kicad | `MIT` | Sense | 1 |
 | `nizarmojab-eng/Environmental-Sensor-Board` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `nizarmojab-eng/USB-Audio-DAC` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
@@ -2623,16 +2839,21 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `nsec/badge-2026` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `nsec/nsec-badge` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ntn888/833iot` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `nullvalue0/Cromemco-Cyclops-88-CCC-Reproduction` | kicad | `MIT` | Macro | 2 |
 | `Numata-wasa/Tachometer` | kicad | `MIT` | Macro, Sense | 1 |
 | `nunosousa/TelescopeMirrorTester` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `nwasr/SparkFun-AD8232-Replica` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `nwasr/Stamp-Board-of-AD8232` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `NXP-Robotics/MR-ESC-AM32` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `oaox/pcbdemo` | kicad | `MIT` | Sense | 1 |
+| `obsilab/Quanta75` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 4 |
 | `Octanis3/Octanis3-Electronics` | kicad | `MIT` | Sense | 6 |
+| `octaprog7/LED-Strip-Giant-7-Segment-Display` | kicad | `MIT` | Macro | 2 |
 | `odelayIO/puch-Power-Controller-Board` | kicad | `MIT` | Sense | 1 |
+| `OfficialKris/Ki365` | kicad | `Apache-2.0` | Macro | 1 |
 | `oguztaskin755-lgtm/PCB_3D_Renderer` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ohmai-pcb/pico-k` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
+| `ohmai-pcb/usb-c-12v-stereo` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `oist/smartphone-robot-cad` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `oiver12/VariometerV2` | kicad | `MIT` | Macro, Micro, Sense | 5 |
 | `ojousima/ieeeIV16` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2671,6 +2892,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `ondras12345/multicdc` | kicad | `MIT` | Macro, Sense | 1 |
 | `ondras12345/pm-sensor` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `oniondas/Onion-Ring` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 2 |
+| `Onuryrtsvr/Simple-12V-Regulated-Power-Supply` | kicad | `MIT` | Macro | 1 |
+| `Onuryrtsvr/Transistor-Based-Flip-Flop-PCB` | kicad | `MIT` | Macro | 1 |
+| `Ooyn/4S-Lithium-ion-BMS` | kicad | `MIT` | Macro | 1 |
 | `open-agri/TractorKit-Commander-Board` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Open-Authenticator/hardware-design` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `open-domophone/hardware` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2688,6 +2912,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `OpenResearchInstitute/joco-2018-badge` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `OpenSiPM/sipm-bias-control` | kicad | `MIT` | Sense | 2 |
 | `opentrv/OpenTRV-Arduino-V0p2` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
+| `OpticsFoundry/AQuRA-KiCad-Design-GitHub` | kicad | `MIT` | Macro | 1 |
 | `orbcode/orbtrace_hw` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 2 |
 | `orca-zhang/filens` | kicad | `MIT` | Sense | 1 |
 | `orri93/electronics` | kicad | `MIT` | Sense | 4 |
@@ -2703,6 +2928,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Ottercast/OtterCastAudioV2` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `otvvvio/KiCross` | kicad | `MIT` | Macro, Micro, Sense | 6 |
 | `OUXT-Polaris/plug-in-supply-distributor` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `owen-rp2a03/atari_antic_switch` | kicad | `MIT` | Macro | 1 |
 | `owhite/balancing-robot-notes` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `OxMarco/ethereum-lora` | kicad | `MIT` | Sense | 1 |
 | `oxplot/fpx` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
@@ -2712,12 +2938,14 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `palette-system/az-core` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `palginpav/tracewise` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
 | `panchacharam/stm32-custom-dev-board` | kicad | `MIT` | Macro, Sense | 1 |
+| `PanoramixDeDruide/LEDMetaMatrix` | kicad | `Unlicense` | Macro | 1 |
 | `panovvv/dwm1001-devboard` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `panyam/agni` | kicad | `Apache-2.0` | Sense | 2 |
 | `PanzerPandaNinja/Robot_PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `paoloach/LuminousSaucer` | kicad | `Apache-2.0` | Sense | 1 |
 | `paoloach/ZLight_CC2652` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
 | `Papproni/stm_audio_board_v3_dsp_board` | kicad | `MIT` | Sense | 1 |
+| `parceval/MVME712M_P2` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `PartialScience/Custom-RP2040-Dev-Board` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `partlyhuman/floopydrive` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `partlyhuman/ng2040` | kicad | `BSD-2-Clause` | Macro, Micro, Sense | 3 |
@@ -2734,6 +2962,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `pbdaran/BQ27621-G1` | kicad | `MIT` | Sense | 1 |
 | `pcardaba/mikroBUS_gw1nz` | kicad | `Apache-2.0` | Sense | 1 |
 | `PCBench/PCBench` | kicad | `MIT` | Macro, Micro, Sense | 4 |
+| `pchrischele/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `pchrischele/KiCad_Traffic_Light_Controller_guide` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `pd0wm/simple-sdr` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Pejo-306/asht-kr` | kicad | `MIT` | Sense | 1 |
@@ -2761,6 +2990,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `phonght32/am26ls31` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `phonght32/openSTM32F4_LQFP64` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `phpkadir/KiCad-Sensorless-BLDC-ESC` | kicad | `MIT` | Sense | 1 |
+| `phtomas/Tk95_keyb` | kicad | `CC0-1.0` | Macro | 1 |
 | `Phunkafizer/AllSerial` | kicad | `MIT` | Macro, Micro, Sense | 5 |
 | `PhysicsCowboy/kz4ap-k3ng-keyer` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `PhysicsUofRAUI/hooting_owl` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2772,6 +3002,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `PickledDog/rc-rom` | kicad | `Apache-2.0` | Sense | 1 |
 | `PickledDog/rc-z80ram` | kicad | `Apache-2.0` | Macro, Sense | 1 |
 | `PickledDog/vgavt1593` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
+| `picorubykaigi/adventure-board-pcb` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `piercehowell/DIGIMUSER` | kicad | `MIT` | Sense | 2 |
 | `pierreca/circuits` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `pifactory/watermeter` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
@@ -2822,10 +3053,12 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Praneshs639/buck_MCU_Ctrlboard` | kicad | `MIT` | Macro, Sense | 1 |
 | `PrashantHalai-212/Transmitter_PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Prateek-elec/custom-flight-controller-pcb` | kicad | `MIT` | Sense | 1 |
+| `Prateek-elec/drone-strobe-light-pcb` | kicad | `MIT` | Macro | 1 |
 | `Prateek-elec/elrs-receiver-pcb` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Prateek-elec/esp-devboard-prateek` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Prateek-elec/esp32-drone-flight-controller` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `pratik-mk25/PROJECT-HANDSHAKE` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 2 |
+| `premvy/MacroPad` | kicad | `MIT` | Macro | 1 |
 | `premvy/STM32-FlightController` | kicad | `MIT` | Macro, Sense | 1 |
 | `promesoft/HomeAutomationESP32C2mini_2024` | kicad | `MIT` | Macro, Sense | 1 |
 | `promesoft/HomeAutomationESP32C2mini_2024_2` | kicad | `MIT` | Macro, Sense | 1 |
@@ -2847,7 +3080,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `PUT-Motorsport/PUTM_EV_IMD_SAFETY_2022` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
 | `Pyrojewel-zard/RL_PCB` | kicad | `MIT` | Sense | 1 |
 | `Qeps/USB-hub-project` | kicad | `MIT` | Sense | 1 |
+| `qetad13/atmega128-pov-display` | kicad | `MIT` | Macro, Micro | 1 |
 | `Qeteshpony/climatedisplay` | kicad | `BSD-2-Clause` | Macro, Micro, Sense | 1 |
+| `qst0528/pcb-9801ux_sound_hack-kicad` | kicad | `MIT` | Macro | 1 |
 | `QTProjectsINC/Tamagotchi_hardware` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Quisqueya-Len/Electiva-LM` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `qwertpas/squirrelbrain` | kicad | `MIT` | Macro, Micro, Sense | 2 |
@@ -2855,12 +3090,19 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `r4hulrr/ausign` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `RabbitECUProject/Sparkdog-PF-DI-V2` | kicad | `BSD-2-Clause` | Sense | 1 |
 | `RabbitECUProject/Sparkdog-PF-DI-V3` | kicad | `BSD-2-Clause` | Sense | 1 |
+| `rabbits-robotics/beta_main_pcb` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
+| `rabbits-robotics/gamma_chassis_pcb` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
+| `rabbits-robotics/gamma_neck_pcb` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `rabbits-robotics/gamma_turret_p4x_pcb` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `rabbits-robotics/gamma_turret_pcb` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
+| `rabbits-robotics/proto2_chassis_pcb` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
+| `rabbits-robotics/proto2_turret_pcb` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
+| `rabbits-robotics/proto2_yaw_pcb` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `rabid-inventor/SimpleUSBJTAG` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `rabidaudio/synthesizer` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `racerxdl/kicad-board-collection` | kicad | `MIT` | Sense | 3 |
 | `radiolib-org/RadioHAT` | kicad | `MIT` | Sense | 1 |
+| `raeedcho/temper` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `RafaelEstevamReis/Esp01GenericBoard` | kicad | `MIT` | Sense | 1 |
 | `raffmeier/SensorEvalBoard` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `RaidenTechnology/raiden-s01` | kicad | `CERN-OHL-P-2.0` | Sense | 1 |
@@ -2869,6 +3111,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `rakshitsh45/Custom-Arduino-Uno` | kicad | `MIT` | Macro, Sense | 1 |
 | `Ralim/Xbox-360-Battery-Pack` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `rallepalaveev/A2DVI` | kicad | `MIT` | Sense | 6 |
+| `Ramahabir/6-DOF-Robotics-Arm-Dynamixel` | kicad | `MIT` | Macro | 1 |
 | `RamCodesBetter/SidewalkPilot` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `ramonimbao/stm32_watch` | kicad | `MIT` | Sense | 1 |
 | `ramuroy/LM2596-5V-Buck-Converter-PCB-Design` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2884,8 +3127,10 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Ravinx001/traditional_pcb_design` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ray4477/Senior-design-fit-ml` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `razvysme/Paisa-Soda` | kicad | `CC0-1.0` | Sense | 1 |
+| `RCMgames/BSED` | kicad | `MIT` | Macro | 1 |
 | `RCMgames/RCM-Hardware-BYTE` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `RCMgames/RCM-Hardware-Nibble` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `RCMgames/RCM-Hardware-V4` | kicad | `MIT` | Macro | 1 |
 | `realbakari/desk-key` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `realizator/stereopi-kicad-schematic` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `realthunder/kicad_parser` | kicad | `MIT` | Macro, Sense | 1 |
@@ -2915,6 +3160,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `rfcx/rfcx-sentinel-pcb` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
 | `rfmerrill/genesis_6button` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `rhaamo/kicad-amiga2000` | kicad | `CC0-1.0` | Micro, Sense | 1 |
+| `rhile-ao/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
+| `rhile-ao/KiCad_Traffic_Light_Controller_guide_v9` | kicad | `MIT` | Macro, Micro | 1 |
 | `rhssk/PMW3360DM-T2QU` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ricaflops/Jupiter-II` | kicad | `MIT` | Sense | 1 |
 | `ricaflops/Jupiter-II-Expansion` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -2922,6 +3169,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `RICCIARDI-Adrien/Cyclope` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `RICCIARDI-Adrien/Fridge_Controller` | kicad | `MIT` | Sense | 1 |
 | `RICCIARDI-Adrien/Power_Button_Press_Automation` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `ricelectric/development-board-ch552` | kicad | `MIT` | Macro, Micro | 1 |
 | `ricelectric/development-board-esp32` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ricelectric/usb-pd-decoy` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `richardhosking/PowerMeterKICAD` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
@@ -2935,6 +3183,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `riteshsalikeripatil/ESP32-IoT-Development-Board` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ritscc/IRKit` | kicad | `MIT` | Sense | 1 |
 | `RitvikPatnala/auto-guitar-tuner` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `RivasMario/PublicSecurity96` | kicad | `MIT` | Macro, Micro | 1 |
 | `RIVeR-Lab/BOOST` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Rivercraft911/magtorque-optimization` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `rjhsun/nibelung` | kicad | `MIT` | Sense | 2 |
@@ -2984,6 +3233,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `roman-khvatov/RoboWay` | kicad | `MIT` | Sense | 4 |
 | `Roman3349/led-controller-v2` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `RoMeLaUCLA/romela-motor-driver` | kicad | `MIT` | Macro, Micro, Sense | 3 |
+| `romixlab/better_erc` | kicad | `Apache-2.0` | Macro | 1 |
 | `romkey/pdxhackerspace-portable-co2-monitor` | kicad | `MIT` | Macro, Sense | 1 |
 | `romkey/sensr` | kicad | `MIT` | Macro, Micro, Sense | 5 |
 | `ronaldsieber/ESP32SmartBoard_PCB` | kicad | `MIT` | Sense | 1 |
@@ -2995,6 +3245,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Rose-Rocketry/NASA-USLI-2023-Electrical-Payload` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `rothn/P1P2Adapter` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `rrainey/dropkick` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `rschenk/re-gret` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
+| `rsheldiii/doom-keycap-hardware` | kicad | `MIT` | Macro, Micro | 1 |
 | `rubenbaldewsing/ato-library` | kicad | `MIT` | Micro, Sense | 1 |
 | `rubenbaldewsing/RPDAP` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `rubenbaldewsing/VINDRIKTNING-ESP32-C3` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -3004,12 +3256,14 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `rundekugel/gwxhaus` | kicad | `MIT` | Sense | 1 |
 | `RunlongWang814/gaming_microphone` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 2 |
 | `RwHexa/WaschmFertig` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `rwrife/AgentPing` | kicad | `MIT` | Macro | 1 |
 | `rwrife/bench-breathe` | kicad | `MIT` | Sense | 1 |
 | `rwrife/pinpath` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `rwrife/pot-pulse` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `rwrife/quiet-trace` | kicad | `MIT` | Sense | 1 |
 | `rwrife/spool-sentry` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `RWTH-EBC/OSIGBApp` | kicad | `MIT` | Macro, Micro, Sense | 3 |
+| `ryanabraham1/LSR-drone` | kicad | `MIT` | Macro | 1 |
 | `ryancinsight/kwavers` | kicad | `MIT` | Macro, Sense | 1 |
 | `ryanromeodev/hsb-amcd-sose2025-5` | kicad | `Apache-2.0` | Sense | 1 |
 | `S-k404/heater-driver-v4` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -3026,7 +3280,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `sadekbaroudi/vik` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 2 |
 | `Sadteeto/BuhSat-v0` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `saheenpalayi/ProshPlay-Type-C-Ch340C-Auto-UPDI-FTDI-Converter` | kicad | `MIT` | Macro, Sense | 1 |
+| `Saie12/KiCAD-ESP-32-Sensor-Board-Project` | kicad | `Apache-2.0` | Macro, Micro | 1 |
 | `Saie12/KiCAD-Gigabit-Ethernet-Interface-Project` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `Saie12/KiCAD-Transformerless-Power-Supply-Project` | kicad | `Apache-2.0` | Macro | 1 |
 | `sakhareary12-cmd/Mobile-Call-Indication-System` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Sakib-Ansari/Linear_Programmable_Power_Supply` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `SalehGhobari/HelloBoardPCB` | kicad | `MIT` | Sense | 1 |
@@ -3072,6 +3328,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Se64s/raw-vca` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Se64s/raw-vco` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `sean618/MakerTiles` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `sebastianschlupp/EE_KiCad_EEPROMPROG` | kicad | `Apache-2.0` | Macro, Micro | 1 |
 | `sebastianschlupp/EE_KiCad_TardigradeDebugProbe` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `Secoh/Electronics` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `seed17/QFN48-nRF52811-Bluetooth-5.1-KiCad-and-Altium-Designer` | kicad | `MIT` | Macro, Sense | 2 |
@@ -3096,13 +3353,16 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `sergz72/Projects` | kicad | `MIT` | Sense | 1 |
 | `serioeseGmbH/KiCAD_templates` | kicad | `MIT` | Sense | 1 |
 | `serptail/USB2UART-KiCad-PCB-Design` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
+| `servantesjenelyn-jpg/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `servantesjenelyn-jpg/KiCad_Traffic_Light_Controller` | kicad | `MIT` | Sense | 1 |
 | `set321go/OpenRow` | kicad | `MIT` | Sense | 1 |
+| `Seth-Andrei/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `settinger/nanoraptor_nanosegment` | kicad | `CC0-1.0` | Sense | 1 |
 | `sghctoma/terrapi-boards` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `sgiraz/electronics-boards` | kicad | `BSD-3-Clause` | Macro, Sense | 1 |
 | `shack/knoepfchen` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Shadaab1904/STM32-PCB-Design` | kicad | `MIT` | Sense | 1 |
+| `shannadale/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
 | `shannadale/KiCad_Traffic_Light_Controller_guide` | kicad | `MIT` | Sense | 1 |
 | `shanteacontrols/OpenDeck` | kicad | `Apache-2.0` | Macro, Micro, Sense | 5 |
 | `shareresearchteam/SAMI-Robot` | kicad | `MIT` | Macro, Sense | 2 |
@@ -3110,6 +3370,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `SharKingStudios/carkit` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `SharKingStudios/Santas-Microfactory` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `shazmeenShz/ESP32-Flight-Controller` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `SHC-ASTRA/antenna-electrical` | kicad | `Apache-2.0` | Macro | 1 |
 | `ShekharShwetank/Breakout_Boards` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `shengwen-tw/nixie-clock` | kicad | `MIT` | Sense | 4 |
 | `sherrardTr4129/RealSense-BNO055-Pose-Estimation` | kicad | `MIT` | Sense | 1 |
@@ -3123,6 +3384,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `shotayagami/jjy-timeserver` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `shraken/dual_rail_smps` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Shubham722-227/Mini_Electronics` | kicad | `MIT` | Micro, Sense | 1 |
+| `ShubhamWaingade2024/KiCad-USB_to_UART` | kicad | `MIT` | Macro | 1 |
 | `shubhanshuambashta-code/circuitcheck` | kicad | `MIT` | Sense | 1 |
 | `shukranwambua-maker/Code_and_ShortCircuits` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `shurik179/logicbits` | kicad | `MIT` | Sense | 1 |
@@ -3134,8 +3396,11 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `sicrisembay/ESP32-Solar-Battery` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `siderakb/calcite` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 2 |
 | `siderakb/ergo-snm-keyboard` | kicad | `CERN-OHL-P-2.0` | Sense | 3 |
+| `siderakb/facade` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 2 |
 | `siderakb/keypad` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `siderakb/kicad-keyboard-tutorial` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
 | `siderakb/mdbt-micro` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `siderakb/ms60` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 2 |
 | `siderakb/next-micro` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `siderakb/nrf51-module` | kicad | `MIT` | Macro, Sense | 1 |
 | `siderakb/pmw3360-pcb` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 3 |
@@ -3166,6 +3431,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `skyguru/signalbroker-lin-transceiver` | kicad | `Apache-2.0` | Macro, Sense | 1 |
 | `SL-RU/sdmplayer` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `slightlynybbled/curve_tracer_hardware` | kicad | `MIT` | Sense | 1 |
+| `slimcdk/multical-eye` | kicad | `MIT` | Macro, Micro | 1 |
 | `sloganking/8-bit-counter-PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `slomkowski/octoglow` | kicad | `MIT` | Macro, Micro, Sense | 4 |
 | `smillay1/leif-key` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -3177,7 +3443,9 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `soaviz/pcb-readme` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `Sofianopoulou/UoM-Applied-Informatics` | kicad | `MIT` | Sense | 3 |
 | `SolidElectronics/3D-clock` | kicad | `MIT` | Sense | 1 |
+| `SolidElectronics/Logitech_G11` | kicad | `MIT` | Macro, Micro | 1 |
 | `SoloScriptSage/robotic-hand-esp32` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `sommerper/framework16-keyboard-v1` | kicad | `MIT` | Macro | 1 |
 | `SonOfCheevap/PierogiNixie-PSU` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `Sonosus/HagiwoOscillator` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
 | `Sooner-Rover-Team/Microcontrollers` | kicad | `MIT` | Sense | 1 |
@@ -3187,6 +3455,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Soupalognon/CDR2026-Kicad` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `sourabh-devrukhkar/iot-esp32-hw` | kicad | `MIT` | Sense | 1 |
 | `sourcebox/74hc165-breakout` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
+| `sourcebox/74hc595-breakout` | kicad | `CC-BY-4.0` | Macro, Micro | 1 |
 | `spacecoglabs/ATMEGA328P-AU-Devboard` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `SpacehuhnTech/USB-Nova-MkII-PCB` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `spacekookie/kicad-workshop` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -3218,6 +3487,8 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `SreeniEadara/SynBioDesign-PCBs` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Sreeram-Ramesh/KiCad-Projects` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `ss1-ops/robotic-arm-5-digit-manipulator` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `SshgurkiratSingh/CONTROL_PANEL_ARDUINO` | kicad | `MIT` | Macro, Micro | 2 |
+| `SshgurkiratSingh/OpenChatESPNow` | kicad | `MIT` | Macro | 1 |
 | `SSL-A-Team/electrical` | kicad | `MIT` | Macro, Micro, Sense | 6 |
 | `Stab-Rabbit-coding/SecureControllers` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
 | `stack-chan/stack-chan` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
@@ -3246,6 +3517,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `stevenwdyer/worlds-worst-audio-interface` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `stickteo/HipHopAmp` | kicad | `Unlicense` | Macro, Micro, Sense | 2 |
 | `stockton-stem/stockton-stem-badge` | kicad | `MIT` | Macro, Sense | 1 |
+| `stonedDiscord/Automatenplatinen` | kicad | `BSD-2-Clause` | Macro, Micro | 2 |
 | `strickyak/cocoio-bufferio-kicad` | kicad | `MIT` | Macro, Sense | 1 |
 | `strickyak/copico-bonobo` | kicad | `MIT` | Sense | 5 |
 | `strongwong/BL706_UNO` | kicad | `Apache-2.0` | Sense | 1 |
@@ -3275,10 +3547,15 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `synthetos/gQuintic-LoadCell` | kicad | `MIT` | Sense | 1 |
 | `szolotykh/DRV8874-breakout-board` | kicad | `MIT` | Macro, Sense | 1 |
 | `szym-mie/vga3` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
+| `t-sasatani/KiCad-tutorial` | kicad | `Apache-2.0` | Macro | 1 |
 | `t0132200/custom-esp32` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `taciturnaxolotl/pxlboard` | kicad | `MIT` | Macro | 1 |
+| `taciturnaxolotl/thyme` | kicad | `MIT` | Macro | 2 |
 | `Tactile-electronics/windmill-electronics` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
 | `tactilearena/tactilearena.github.io` | kicad | `MIT` | Sense | 1 |
 | `tadas-s/OSC2Midi` | kicad | `MIT` | Sense | 1 |
+| `tagacanaoshanemartin-bit/KiCad_555_Timer_Clock_demo` | kicad | `MIT` | Macro, Micro | 1 |
+| `tagacanaoshanemartin-bit/KiCad_Traffic_Light_Controller_guide` | kicad | `MIT` | Macro, Micro | 1 |
 | `Tai-Min/Azure-Sphere-Home-Process-Controller` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Tai-Min/Statek-UAV` | kicad | `MIT` | Sense | 1 |
 | `taichan1113/AdeptBLE` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
@@ -3301,12 +3578,14 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `teapotlaboratories/bwlr1b` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `teapotlaboratories/bwlr1e` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `TeaRex-coder/hardwareddc` | kicad | `BSD-3-Clause` | Macro, Sense | 1 |
+| `techn0man1ac/LumiTimeV2` | kicad | `MIT` | Macro, Micro | 1 |
 | `techn0man1ac/SimpleBLDC` | kicad | `MIT` | Sense | 1 |
 | `Technariumas/7-segment-block` | kicad | `Apache-2.0` | Sense | 1 |
 | `Technariumas/ProjectorOfPerestroika` | kicad | `Apache-2.0` | Macro, Sense | 1 |
 | `Technariumas/smalsiukas` | kicad | `Apache-2.0` | Macro, Micro, Sense | 4 |
 | `TechnikWeber/ATMEGA328PB-minimal` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `TechnikWeber/STM32G071CBT6-ILI9341` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `TeddyDo915K/Nett-Sixty-PCB` | kicad | `MIT` | Micro | 1 |
 | `tedmalonos/KiCad_SROJ3_G3` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
 | `tedmalonos/SPROJ4_G2_2-layer` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `tedmalonos/SPROJ4_G2_4-layer` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
@@ -3324,6 +3603,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Testbild-synth/HAGIWO_045_Distortion` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Testbild-synth/HAGIWO_055_dual_vca` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Testbild-synth/super-sweet-16` | kicad | `MIT` | Macro, Sense | 2 |
+| `teya1018/KiCad_555_Timer_Clock_demo_test` | kicad | `MIT` | Macro, Micro | 1 |
 | `TG9541/nrf24stm8l` | kicad | `MIT` | Sense | 1 |
 | `TG9541/stm8s001rs485` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `tgtakaoka/retro-bionic` | kicad | `Apache-2.0` | Sense | 4 |
@@ -3335,6 +3615,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `theapi/solar` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `thecasterian/FT2232-JTAG-UART` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
 | `thecowgoesmoo/ERM-actually` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `TheDuck7702/Nap_pad` | kicad | `MIT` | Macro | 1 |
 | `TheGreatGambit/Capstone-Electrical` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `themagicfrog/lightsaber` | kicad | `MIT` | Macro, Sense | 1 |
 | `themainframe/5g-m2-usb3-interface-pcb` | kicad | `MIT` | Sense | 1 |
@@ -3370,6 +3651,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `TinyTapeout/tt123-demo-pcb` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `tk20dk/krieger` | kicad | `MIT` | Sense | 1 |
 | `tkeller12/openEPR` | kicad | `MIT` | Macro, Micro, Sense | 5 |
+| `tmarhguy/alu` | kicad | `MIT` | Macro | 1 |
 | `tmarkettos/sd-mux` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `tmilkovic51/stm32_usb_device` | kicad | `CERN-OHL-P-2.0` | Macro, Sense | 1 |
 | `toadish-frog/agent-andon-light` | kicad | `MIT` | Macro, Sense | 1 |
@@ -3406,8 +3688,10 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `tonnieshod967/BeavisUltrasound` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `toopayz/KiCAD_PCB-Design` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `tori128/RasPiPico2Effector_Board` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `TotallyNotAHackerTrustMeIAmADolphin/boardproof` | kicad | `MIT` | Macro | 2 |
 | `tqlabs-in/dimled-mini` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `trailcurrentoss/TrailCurrentBearing` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `trailcurrentoss/TrailCurrentPicket` | kicad | `MIT` | Macro | 1 |
 | `trailcurrentoss/TrailCurrentPlateau` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `trailcurrentoss/TrailCurrentSolstice` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `trailcurrentoss/TrailCurrentTapper` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -3419,6 +3703,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `trebb/keytee` | kicad | `MIT` | Sense | 1 |
 | `Trent3211/filter-freq-response-vis` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `triglav-modular/218r_Retrigger_Mod` | kicad | `Unlicense` | Macro, Micro, Sense | 1 |
+| `trmint195/eink-driver-kicad` | kicad | `MIT` | Macro | 1 |
 | `trombik/kicad-avr-programmer` | kicad | `BSD-2-Clause` | Macro, Micro, Sense | 1 |
 | `TroublingSyntax/anvil` | kicad | `Apache-2.0` | Macro, Sense | 1 |
 | `trublion/Boite_a_bourdon_control_board` | kicad | `MIT` | Macro, Micro, Sense | 2 |
@@ -3433,6 +3718,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `tspspi/cp2102n_ttl_rs485` | kicad | `BSD-3-Clause` | Sense | 1 |
 | `tuanpmt/esp_rpi_flasher` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Tufts-SEDS-Rocketry/the-sun-kicad` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `tunaerray/3w-rgb-led-driver` | kicad | `CERN-OHL-P-2.0` | Macro, Micro | 1 |
 | `tunaerray/tripi-7segment` | kicad | `MIT` | Macro, Sense | 1 |
 | `tunkarlu/bq76952-multi-channel-leds-array-monitoring-pcb` | kicad | `Apache-2.0` | Sense | 1 |
 | `turqayqnbrv/Guitar-Pedal-PCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -3449,6 +3735,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `UBCO-Motorsports/ControlBoard` | kicad | `Unlicense` | Macro, Micro, Sense | 1 |
 | `UBCO-Motorsports/ShiftController2020` | kicad | `Unlicense` | Macro, Micro, Sense | 1 |
 | `ucandevices/IO-LINK-Converter` | kicad | `MIT` | Sense | 1 |
+| `ucandevices/SENTToUSB` | kicad | `MIT` | Macro | 1 |
 | `UCHIC/CIWS-MWM-Logger` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
 | `UCLA-Rocket-Project/AresAvionics2021-2022` | kicad | `MIT` | Sense | 4 |
 | `UCSIG/attiny85_time_switch` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -3477,6 +3764,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `usmanghani/pulse-studio` | kicad | `MIT` | Sense | 1 |
 | `USSTRocketry/hardware` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `UT8IFG/PTT-USB-Cable` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `uttkarsh-chimane/Non-Isolated-AC-DC-Power-Module` | kicad | `MIT` | Macro | 1 |
 | `UVicRocketry/CoreSTM` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `UWCubeSat/bonk-electronics` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `UWCubeSat/HS1_Motor_Test` | kicad | `MIT` | Sense | 5 |
@@ -3486,6 +3774,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `UzixLS/zxuno1010-board` | kicad | `MIT` | Sense | 6 |
 | `v-cu/dpf-load-monitor-wide` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
 | `Vaaarad07/PCB_Designs` | kicad | `MIT` | Macro, Micro, Sense | 6 |
+| `vadivelvaishnavi/Transformer_less_power_supply_KiCad_pcb_design_project` | kicad | `MIT` | Macro | 1 |
 | `valeriyproklov/ESP32-devboard` | kicad | `CERN-OHL-P-2.0` | Macro, Micro, Sense | 1 |
 | `valkyren1/robots-to-herta` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `valletw/esp-atx-power` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -3519,10 +3808,13 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Vipin1113/smart-ring-project` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Visaging/ESP32-Gimbal` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `vishhvaan/eve-pi` | kicad | `MIT` | Sense | 4 |
+| `vishnutrakesh/Custom-65-Hotswap-Keyboard` | kicad | `CERN-OHL-P-2.0` | Macro | 1 |
+| `vitaliy-bobrov/business-card-boost` | kicad | `MIT` | Macro | 1 |
 | `vladbalmos/pico-hid-remote` | kicad | `MIT` | Macro, Sense | 1 |
 | `VolcanoKing370/xor-gate-toy` | kicad | `CC0-1.0` | Sense | 1 |
 | `VoltageFoundryMod/IRONMix` | kicad | `MIT` | Macro, Micro, Sense | 2 |
 | `VortacDesign/VortacToolchanger` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
+| `VortexJer/AISight` | kicad | `MIT` | Macro | 1 |
 | `voutti/board_fast_lcd` | kicad | `MIT` | Macro, Sense | 1 |
 | `VSDSquadron/PCB_VSDSquadronFM_Shield` | kicad | `MIT` | Macro, Micro, Sense | 5 |
 | `vsfteam/vsf` | kicad | `Apache-2.0` | Macro, Micro, Sense | 3 |
@@ -3538,6 +3830,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `wallComputer/STM32G4_PCB_V2` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `wangyeee/OpenHardware` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 6 |
 | `wasa-rockoon/WOBC` | kicad | `MIT` | Macro, Micro, Sense | 5 |
+| `wavenumber-eng/kicad_monkey` | kicad | `MIT` | Macro, Micro | 3 |
 | `wayri/SPIKE` | kicad | `Apache-2.0` | Macro, Micro, Sense | 2 |
 | `waywardgeek/infnoise` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
 | `wb1016/BlueSlime-C3` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -3552,9 +3845,12 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `Wetmelon/DifferentialSPIEncoder` | kicad | `MIT` | Sense | 2 |
 | `whbeers/buffer_overflow` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
 | `whollender/SuperAudioBoard` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
+| `WibblyGhost/southerly-split-keeb` | kicad | `Apache-2.0` | Macro | 2 |
 | `WiFIR/pcb` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
 | `Wiles/u-arm` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `wilhelmzeuschner/MPPT_Solar_KiCAD_Rev2.1` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `Wiljapa/wk42` | kicad | `CERN-OHL-P-2.0` | Macro | 2 |
+| `Will946/Cocktail-Machine` | kicad | `MIT` | Macro, Micro | 2 |
 | `Will946/CPRPal` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Will946/GNSS` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `Will946/O-hareAir` | kicad | `MIT` | Sense | 2 |
@@ -3581,6 +3877,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `WRansohoff/CP2102N_simple` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `WRansohoff/STM32_LiPo_Example` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `WRansohoff/STM32WB55Cx_minimal` | kicad | `MIT` | Macro, Sense | 1 |
+| `wuespace/kicad-introduction` | kicad | `CC-BY-4.0` | Micro | 1 |
 | `WunschUnreif/WU-MSNS6101HT` | kicad | `CC-BY-4.0` | Macro, Micro, Sense | 1 |
 | `www-ShapeLabs-de/sgm4_to_mqtt` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `wyager/vumeter` | kicad | `MIT` | Macro, Micro, Sense | 1 |
@@ -3592,6 +3889,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `xdylanm/modular-output` | kicad | `MIT` | Macro, Micro, Sense | 3 |
 | `xdylanm/state-variable-filter` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `XenGi/darling` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `Xharlie1/LightController_PCB_DESIGN` | kicad | `MIT` | Macro | 1 |
 | `xhedit/cm4-carrier-evoke` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `xhivo97/esp-garage-hardware` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `xiphonics/picoTracker-pcb` | kicad | `CC0-1.0` | Macro, Micro, Sense | 1 |
@@ -3625,6 +3923,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `yljhao/Fun_Amp_LM1876_PA` | kicad | `MIT` | Sense | 2 |
 | `ymei/TMSPlane` | kicad | `BSD-3-Clause` | Macro, Micro, Sense | 1 |
 | `yoonjustin/WinchesterPCB` | kicad | `MIT` | Macro, Micro, Sense | 1 |
+| `youngchamp67-rgb/BeagleBone-MultiServo-Cape` | kicad | `MIT` | Macro | 1 |
 | `YozoraKurage/YozoLab-JellyTracker` | kicad | `MIT` | Sense | 2 |
 | `ypc2e55orj/lipocharger` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `ysoyjcgoxohxoh/Bird3` | kicad | `MIT` | Macro, Micro, Sense | 3 |
@@ -3661,6 +3960,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `zappanaut/usb-atx-ctrl` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `zapta/simple_stepper_motor_analyzer` | kicad | `CC0-1.0` | Sense | 1 |
 | `zayinconde/escPCB` | kicad | `MIT` | Macro, Micro, Sense | 2 |
+| `zdenekru/ESP32-Mark0` | kicad | `MIT` | Macro | 2 |
 | `Zektopic/universal-zigbee-sensor-kicad` | kicad | `MIT` | Macro, Sense | 1 |
 | `zemonkey/DAC80501-Budget-Voltage-Reference` | kicad | `Apache-2.0` | Macro, Micro, Sense | 1 |
 | `zemonkey/INA228_Simple` | kicad | `Apache-2.0` | Sense | 1 |
@@ -3689,6 +3989,7 @@ All 7 ONNX neural models (`sense`, `draft`, `draft_judge`, `macro`, `micro`, `mi
 | `zleffke/kicad_xfer-sw_interface` | kicad | `MIT` | Sense | 2 |
 | `zmuhammad07/Walky_Talky` | kicad | `MIT` | Macro, Micro, Sense | 1 |
 | `znuh/kicad-chm36` | kicad | `BSD-2-Clause` | Sense | 1 |
+| `znuh/kicad-frontpanel-generator` | kicad | `MIT` | Macro, Micro | 1 |
 | `zoftko/pcrap` | kicad | `BSD-3-Clause` | Sense | 3 |
 | `zongr-ce/PCB_Design` | kicad | `CC0-1.0` | Sense | 2 |
 | `zshivers/PlayaNavigator` | kicad | `MIT` | Macro, Micro, Sense | 1 |

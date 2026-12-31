@@ -1,12 +1,12 @@
-# OXME — Open EDA / PCB Neural Model Factory (`v1.0.0`)
+# OXME — Open EDA / PCB Neural Model Factory (`v1.1.0`)
 
 [![Zone 1: Apache-2.0](https://img.shields.io/badge/Zone%201%20(Code%20%2B%20apache2%2F)-Apache--2.0-blue.svg)](./apache2/LICENSE)
 [![Zone 2: GPL-3.0](https://img.shields.io/badge/Zone%202%20(gpl3%2F)-GPL--3.0--only-orange.svg)](./gpl3/LICENSE)
 [![REUSE SPDX](https://img.shields.io/badge/SPDX%20Boundary-REUSE.toml-brightgreen.svg)](./REUSE.toml)
-[![Suite Version](https://img.shields.io/badge/Suite-v1.0.0--apache2%20(7%2F7%20Verified)-success.svg)](./MODEL_ROSTER.md)
+[![Suite Version](https://img.shields.io/badge/Suite-v1.1.0--apache2%20(7%2F7%20Verified)-success.svg)](./MODEL_ROSTER.md)
 [![Main App](https://img.shields.io/badge/Main%20App-JLC--Easy--EDA--Pi--Agents-blueviolet.svg)](https://github.com/bac213/JLC-Easy-EDA-Pi-Agents/)
 
-**OXME** 是面向原理图（Schematic）与 PCB 自动布局、审查和知识检索的开源神经网络模型工厂与双许可发布仓。全套 `v1.0.0-apache2` 模型均基于**纯宽松开源硬件语料（`3,682` 个审计仓库、`1,163` 块多引擎标定主板）从零训练（From-Scratch Clean-Room）**，导出为轻量级跨平台 ONNX（全套 7 个模型仅 **`42.76 MB`**）。
+**OXME** 是面向原理图（Schematic）与 PCB 自动布局、审查和知识检索的开源神经网络模型工厂与双许可发布仓。全套 `v1.1.0-apache2` 模型均基于**纯宽松开源硬件语料（`3,983` 个审计仓库、`6,430` 块板、`1,690` 块多引擎标定主板）从零训练（From-Scratch Clean-Room）**，采用**优胜门控（Champion-Gated，零回退）**策略升级 `Draft / Draft-Judge / Micro-Judge (Balanced & Copper)` 与 RAG 知识库，导出为轻量级跨平台 ONNX（全套 7 个模型仅 **`42.76 MB`**）。
 
 > [!NOTE]
 > **姐妹仓库 / 主工程开源地址**：[**bac213/JLC-Easy-EDA-Pi-Agents**](https://github.com/bac213/JLC-Easy-EDA-Pi-Agents/)  
@@ -22,7 +22,7 @@
 
 | 你想做什么 | 直接看这个目录 | 一句话说明 |
 |---|---|---|
-| **直接拿模型 / RAG / 数据去生产用** | **[`apache2/`](./apache2/)** | **默认主发布区（纯 `Apache-2.0`，可放心商用）**。里面装好了可直接加载的 `7/7` 个 ONNX 模型、`3` 个精炼版 Lite RAG 知识包，以及 `1,163` 块主板的开源打标数据集。 |
+| **直接拿模型 / RAG / 数据去生产用** | **[`apache2/`](./apache2/)** | **默认主发布区（纯 `Apache-2.0`，可放心商用）**。里面装好了可直接加载的 `7/7` 个 ONNX 模型、`3` 个精炼版 Lite RAG 知识包，以及 `1,690` 块主板的开源打标数据集。 |
 | **需要额外 `GPL-3.0 / CC-BY-SA-4.0` 扩展语料** | **[`gpl3/`](./gpl3/)** | **严格隔离的可选扩展区（`GPL-3.0-only`）**。目前收录 `11` 条 `CC-BY-SA-4.0` 额外标注数据，模型训练暂缓（`0/7`，后续可独立补齐，绝不污染 `apache2/`）。 |
 | **想复现训练、看数据处理或跑验签** | **[`src/`](./src/)** | **全部训练、清洗、RAG 蒸馏、Colab 编排与质检脚本**（详见 [`src/README.md`](./src/README.md)）。核心技术文档精简归档在 [`research/`](./research/)（详见 [`research/README.md`](./research/README.md)）。 |
 
@@ -41,7 +41,7 @@
 > **生产直接取用清单（最常用）**：
 > - **原理图全套（SCH）**：`apache2/models/sense/sense.onnx` + `apache2/models/draft/draft.onnx` + `apache2/models/draft/draft_judge.onnx`
 > - **PCB 全套（Macro + Micro）**：`apache2/models/macro/macro.onnx` + `apache2/models/micro/micro.onnx` + `apache2/models/micro/micro_judge_balanced.onnx` + `apache2/models/micro/micro_judge_copper.onnx`
-> - **精炼 RAG 生产三件套（共 `8.20 MB`）**：`apache2/rag/distilled-rag-pack.lite.json` + `apache2/rag/seed-modules.lite.json` + `apache2/rag/recurring-pitfalls.lite.json`
+> - **精炼 RAG 生产三件套（共 `8.28 MB`）**：`apache2/rag/distilled-rag-pack.lite.json` + `apache2/rag/seed-modules.lite.json` + `apache2/rag/recurring-pitfalls.lite.json`
 
 ---
 
@@ -51,36 +51,38 @@
 
 | 许可区 | 目录范围 | 完整许可文本 | 语料范围与隔离规则 |
 |---|---|---|---|
-| **Zone 1 · `Apache-2.0`** *（默认主区）* | **`apache2/`** + `src/` + `schemas/` + `research/` | [LICENSE](./LICENSE) · [apache2/LICENSE](./apache2/LICENSE) | 全部源码 + **100% From-Scratch** 净室权重，严格仅使用 **`3,682` 个纯宽松开源硬件仓库**（`0` Copyleft / ShareAlike / NC）。默认集成发行版（`v1.0.0-apache2`）。 |
-| **Zone 2 · `GPL-3.0-only`** *（严格隔离可选区）* | **`gpl3/`** | [gpl3/LICENSE](./gpl3/LICENSE) | 严格隔离的可选扩展区（`v1.0.0-gpl3`，允许 `Permissive + GPL-3.0 / LGPL / CC-BY-SA-4.0`，拒绝 `CERN-OHL-S/W` 与 `NC`）。与 `apache2/` 保持完全一致的 ONNX ABI，绝不回流至 `apache2/`。 |
+| **Zone 1 · `Apache-2.0`** *（默认主区）* | **`apache2/`** + `src/` + `schemas/` + `research/` | [LICENSE](./LICENSE) · [apache2/LICENSE](./apache2/LICENSE) | 全部源码 + **100% From-Scratch** 净室权重，严格仅使用 **`3,983` 个纯宽松开源硬件仓库**（`0` Copyleft / ShareAlike / NC）。默认集成发行版（`v1.1.0-apache2`）。 |
+| **Zone 2 · `GPL-3.0-only`** *（严格隔离可选区）* | **`gpl3/`** | [gpl3/LICENSE](./gpl3/LICENSE) | 严格隔离的可选扩展区（`v1.0.0-gpl3` 待 `v1.5.0` 扩展，允许 `Permissive + GPL-3.0 / LGPL / CC-BY-SA-4.0`，拒绝 `CERN-OHL-S/W` 与 `NC`）。与 `apache2/` 保持完全一致的 ONNX ABI，绝不回流至 `apache2/`。 |
 
 ---
 
-## 2. `v1.0.0-apache2` 全套模型实测总表（`7/7` 完工，`42.76 MB`）
+## 2. `v1.1.0-apache2` 全套模型实测总表（`7/7` 完工，`42.76 MB`，优胜门控零回退）
 
 详细张量接口见 [CONTRACTS.md](./CONTRACTS.md)，完整花名册与旧版迁移映射见 [MODEL_ROSTER.md](./MODEL_ROSTER.md)，机器清单见 [apache2/manifest.json](./apache2/manifest.json)：
 
-| Model ID | 角色 | 规范路径（`apache2/` 下） | 张量 ABI 契约 | 体积 / 算子 | 推理运行时 | `v1.0.0-apache2` 净室从零训练实测亮点 |
+| Model ID | 角色 | 规范路径（`apache2/` 下） | 张量 ABI 契约 | 体积 / 算子 | 推理运行时 | `v1.1.0-apache2` 净室从零训练实测亮点 |
 |---|---|---|---|---:|---|---|
-| **`sense`** | 子电路识别 & RAG | `models/sense/sense.onnx` | `oxme.sense.v1` | `6.36 MB` / 20 | Rust 零依赖 | `best=0.5783` · `ad_val mF1=0.8109` · `kicad_test mF1=0.8013` · `jlc_val mF1=0.7815` · `PT/ORT=2.62e-6` |
-| **`draft`** | 原理图布局生成 | `models/draft/draft.onnx` | **`oxme.draft.v2`** *(52d)* | `7.08 MB` / 22 | ONNX Runtime | `sel_v35=0.8563 (SWA Top-5)` · `kicad_test netF1=0.9226` · `ad_val blkAUC=0.9480` · `jlc_val flow_ρ=0.8908` |
-| **`draft_judge`** | 原理图裁判 & 查错 | `models/draft/draft_judge.onnx` | `oxme.draft_judge.v1` | `4.10 MB` / 19 | ONNX Runtime | **`CAD Probe AUC=0.5178`** · **`Engine Probe AUC=0.5080`** *(近乎完美零偏见)* · `test_defects AUC=0.9906` |
-| **`macro`** | 整板宏观规划 | `models/macro/macro.onnx` | `oxme.macro.v1` | `6.54 MB` / 40 | ONNX Runtime | `best=-0.5566` · `KiCad test hpwl=0.990 / dp95=4.85mm` · `JLC hpwl=0.846 / dp95=3.06mm / poseC2=62.6%` · `lock_drift=0` |
-| **`micro`** | 子电路微操 (`fast`/`turbo`) | `models/micro/micro.onnx` | `oxme.micro.v1` | `8.44 MB` / 22 | ONNX Runtime | 真实 Rust RL `score 1.5816→1.5909` · `K1 Cu=79.44% / Col300=95.76%` · **`Oracle Cu=86.40% / Col300=100%`** |
-| **`micro_judge_balanced`** | 布通裁判（均衡） | `models/micro/micro_judge_balanced.onnx` | `oxme.micro_judge.v1` | `5.12 MB` / 23 | ONNX Runtime | `R5 S=+0.5245 / Acc=68.11% / CuR2=0.0022` · `ECE_bal=0.0324` · `JLC Synth AUC=0.8788` |
-| **`micro_judge_copper`** | 布通裁判（极铜） | `models/micro/micro_judge_copper.onnx` | `oxme.micro_judge.v1` | `5.12 MB` / 23 | ONNX Runtime | **`R5 S=+0.6120 / CuR2=0.0010 / Top2Hit=98.44%`** · `ECE_bal=0.0337` · **`KiCad Test AUC=0.9544`** |
+| **`sense`** | 子电路识别 & RAG | `models/sense/sense.onnx` | `oxme.sense.v1` | `6.36 MB` / 20 | Rust 零依赖 | *(`v1.0.0` 冠军保留)* `best=0.5783` · `ad_val mF1=0.8109` · `kicad_test mF1=0.8013` · `jlc_val mF1=0.7815` |
+| **`draft`** | 原理图布局生成 | `models/draft/draft.onnx` | **`oxme.draft.v2`** *(52d)* | `7.08 MB` / 22 | ONNX Runtime | **`v1.1.0` 升级** · `sel_v35=0.8553 (SWA Top-3)` · **`kicad_test pin_axis=83.56% (+2.87%)`** · `kicad_val netF1=91.37% (+1.80%)` · `4.65 ms/sheet` |
+| **`draft_judge`** | 原理图裁判 & 查错 | `models/draft/draft_judge.onnx` | `oxme.draft_judge.v1` | `4.10 MB` / 19 | ONNX Runtime | **`v1.1.0` 升级** · **`sameL2_wacc=61.20% (+2.25%)`** · **`val_defAUC=0.9942` / `test_defAUC=0.9923`** · `CAD Probe=0.5270` · `Engine Probe=0.4821` |
+| **`macro`** | 整板宏观规划 | `models/macro/macro.onnx` | `oxme.macro.v1` | `6.54 MB` / 40 | ONNX Runtime | *(`v1.0.0` 冠军保留)* `best=-0.5566` · `KiCad test hpwl=0.990 / dp95=4.85mm` · `JLC hpwl=0.846 / dp95=3.06mm / poseC2=62.6%` · `lock_drift=0` |
+| **`micro`** | 子电路微操 (`fast`/`turbo`) | `models/micro/micro.onnx` | `oxme.micro.v1` | `8.44 MB` / 22 | ONNX Runtime | *(`v1.0.0` 冠军保留)* 真实 Rust RL `score 1.5816→1.5909` · `K1 Cu=79.44% / Col300=95.76%` · **`Oracle Cu=86.40% / Col300=100%`** |
+| **`micro_judge_balanced`** | 布通裁判（均衡） | `models/micro/micro_judge_balanced.onnx` | `oxme.micro_judge.v1` | `5.12 MB` / 23 | ONNX Runtime | **`v1.1.0` 暴涨** · **`R5 S=+0.5668 (+0.042)` / `Top1Hit=96.35%`** · `CuR1=0.0061` · `ViaR2=0.286` · **`KiCad Test AUC=0.9446 (+8.6%)` / `JLC AUC=0.9413 (+6.3%)`** |
+| **`micro_judge_copper`** | 布通裁判（极铜） | `models/micro/micro_judge_copper.onnx` | `oxme.micro_judge.v1` | `5.12 MB` / 23 | ONNX Runtime | **`v1.1.0` 暴涨** · **`R5 S=+0.7138 (+0.102!)` / `CuR1=0.0029 (-66%!)` / `Top1Hit=96.35%`** · `K296 S=+0.5545 (+0.073)` · **`Test AUC=0.9563` / `JLC AUC=0.9531`** |
+
+> **注（`v1.5.0` 路线预告）**：本次 `v1.1.0` 实测中发现 KiCad 10（`version 20260206`）将焊盘/走线的 `(net <id> "<name>")` 改为了单引号字符串 `(net "<name>")`，已在 [`kicad_parser.py`](./src/core/sense/src/kicad_parser.py) 完整修复并补跑了全量 KiCad v3 **4-Gate 几何质检**（`apache2` 筛出 **`764` 块 `GOLD`** + `39 SILVER`、`gpl3` 筛出 **`512` 块 `GOLD`** + `31 SILVER`）。`Macro / Micro` 本版采用优胜门控保持 `v1.0.0` 更强净室冠军权重，将在 `v1.5.0` 基于 4-Gate `GOLD` KiCad 10 + AD26 + JLC 语料重新从零训练。
 
 ---
 
-## 3. 精炼 RAG 知识包与多引擎标定开源数据集（`v1.0.0`）
+## 3. 精炼 RAG 知识包与多引擎标定开源数据集（`v1.1.0`）
 
 - **开源标注集（`apache2/datasets/`，随 Git 同步发布）**：
-  - `v4_project_annotations_apache2.jsonl.gz`：**`1,163`** 块纯宽松 3-CAD 主板标注（`515` Altium + `166` JLC/EasyEDA 官方渲染 + `482` KiCad，`14.97 MB`），全部经 Bench-40 标定对齐至统一评分标尺。
-  - `v4_cross_audit_apache2.jsonl.gz`（`45` 块跨引擎盲测标定集）、`calibration_anchor_20.json` 与 `engine_calibration_registry.json`（5 引擎跨代校准注册表）。
+  - `v4_project_annotations_apache2.jsonl.gz`：**`1,690`** 块纯宽松 3-CAD 主板标注（`561` Altium + `206` JLC/EasyEDA 官方渲染 + `923` KiCad，`20.62 MB`，较 `v1.0.0` 扩充 **`+45.3%`**），全部经 Bench-40 标定对齐至统一评分标尺。
+  - `v4_cross_audit_apache2.jsonl.gz`（`45` 块跨引擎盲测标定集）、`calibration_anchor_20.json` 与 `engine_calibration_registry.json`（6 引擎跨代校准注册表，新增无偏置 `vibe_mistral_5_flash_max_v42_nopersona`）。
 - **精炼生产 RAG 包（`apache2/rag/`，已全面采用去版本号规范命名，详见 [`apache2/rag/manifest.json`](./apache2/rag/manifest.json)）**：
-  - `distilled-rag-pack.lite.json`（`4.82 MB`）：`555` 套典型电路方案、`560` 个子模块、`250` 个整板方案、覆盖 `28` 个 L2 硬件大类。
-  - `seed-modules.lite.json`（`3.04 MB`）：`696` 套 `board_proven` 实板验证子电路蓝图。
-  - `recurring-pitfalls.lite.json`（`0.34 MB`）：经语义聚类与去位号泛化蒸馏的 **`240` 张中英双语避坑经验卡**（`0` 条单板噪声，`min_support=3`，`max_support=717`，涵盖 `15` PCB + `12` SCH + `213` L2 专项审板要点）。
+  - `distilled-rag-pack.lite.json`（`4.72 MB`）：`560` 套典型电路方案、`560` 个子模块、`250` 个整板方案、覆盖 `28` 个 L2 硬件大类（全量版 `18.40 MB`，含 `1,690` 套整板方案与 `12,403` 个子电路）。
+  - `seed-modules.lite.json`（`3.22 MB`）：`741` 套 `board_proven` 实板验证子电路蓝图（全量版 `15.21 MB`，`2,280` 个模块）。
+  - `recurring-pitfalls.lite.json`（`0.34 MB`）：经语义聚类与去位号泛化蒸馏的 **`240` 张中英双语避坑经验卡**（`0` 条单板噪声，`min_support=3`，`max_support=998`，全量版 `740` 张：`475` L2 审板 + `76` PCB + `189` SCH）。
 
 ---
 
@@ -105,15 +107,15 @@ oxme/
 │
 ├── apache2/                           # [ZONE 1: Apache-2.0 — 100% 纯宽松净室发布区]
 │   ├── LICENSE / NOTICE / README.md
-│   ├── THIRD_PARTY_NOTICES.md         # 3,682 个纯宽松开源硬件仓库完整致谢台账
-│   ├── manifest.json                  # v1.0.0-apache2 (7/7 COMPLETE & VERIFIED)
-│   ├── datasets/                      # 1,163 主板标注 + 45 盲测 + Bench-40 跨引擎校准表
+│   ├── THIRD_PARTY_NOTICES.md         # 3,983 个纯宽松开源硬件仓库完整致谢台账
+│   ├── manifest.json                  # v1.1.0-apache2 (7/7 COMPLETE & VERIFIED)
+│   ├── datasets/                      # 1,690 主板标注 + 45 盲测 + Bench-40 跨引擎校准表
 │   ├── models/                        # 7 个 ONNX 权重文件（Git 忽略，走 Release 附件分发）
 │   └── rag/                           # 精炼 Lite / Full RAG 知识包、PGIX 标签与 manifest.json
 │
 ├── gpl3/                              # [ZONE 2: GPL-3.0-only — 严格隔离可选扩展区]
 │   ├── LICENSE / THIRD_PARTY_NOTICES.md / README.md
-│   ├── manifest.json                  # v1.0.0-gpl3 (partial_staging, 0/7, 独立按需构建)
+│   ├── manifest.json                  # v1.0.0-gpl3 (partial_staging, 0/7, 待 v1.5.0 按需构建)
 │   ├── datasets/                      # 11 条 CC-BY-SA-4.0 额外开源标注数据
 │   ├── models/                        # 可选 GPL-3.0 权重（Git 忽略）
 │   └── rag/
@@ -132,16 +134,16 @@ oxme/
 # 1. 运行 8 关全自动双许可边界 + 数据集 SPDX + ONNX 契约与元数据验签
 python src/pipelines/v4/check_license_zones.py
 
-# 2. 重新封包并生成 v1.0.0-apache2 (7/7 完整) 规范模型清单与 SHA-256
-python src/pipelines/v4/package_release.py --suite-version 1.0.0 --zone apache2 --strict-complete
+# 2. 重新封包并生成 v1.1.0-apache2 (7/7 完整) 规范模型清单与 SHA-256
+python src/pipelines/v4/package_release.py --suite-version 1.1.0 --zone apache2 --strict-complete
 
 # 3. 导出并验签双许可区开源标注数据集（apache2/datasets/ 与 gpl3/datasets/）
-python src/data_ops/v4_project_annot/export_open_datasets.py --suite-version 1.0.0
+python src/data_ops/v4_project_annot/export_open_datasets.py --suite-version 1.1.0
 
 # 4. 重新蒸馏并推送纯宽松去版本号 RAG 生产包（apache2/rag/）
 python src/data_ops/v4_project_annot/stage_apache2_rag.py
 
-# 5. 重新生成 3,682 仓库纯宽松第三方开源致谢台账
+# 5. 重新生成 3,983 仓库纯宽松第三方开源致谢台账
 python src/data_ops/v4_project_annot/regenerate_apache2_notices.py
 
 # 6. 快捷一键验签入口

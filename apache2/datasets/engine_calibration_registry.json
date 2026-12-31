@@ -1,7 +1,7 @@
 {
   "contract": "oxme.calib-registry.v2",
   "suite": "bench40",
-  "updated_at": "2026-12-27T21:57:08",
+  "updated_at": "2026-12-30T23:04:52",
   "anchor_manifest": "apache2/benchmarks/oxme_eda_bench_40.json",
   "reference_ruler": {
     "engine_tag": "agy_gemini_neon_high_v42",
@@ -702,6 +702,67 @@
         "fp_ok": null
       },
       "admitted": false
+    },
+    "vibe_mistral_5_flash_max_v42_nopersona": {
+      "n_boards": 40,
+      "n_completed_cand": 40,
+      "ic_coverage": {
+        "covered": 0,
+        "gt_total": 383,
+        "rate": 0.0
+      },
+      "pcb": {
+        "n": 40,
+        "raw_mean": 3.575,
+        "astra_mean": 3.383,
+        "mean_bias_raw_minus_astra": 0.193,
+        "mae": 0.408,
+        "pearson_r": 0.8157,
+        "spearman_rho": 0.7775,
+        "equating_linear": {
+          "a": 1.5874,
+          "b": -2.2929,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "sch": {
+        "n": 40,
+        "raw_mean": 3.824,
+        "astra_mean": 3.367,
+        "mean_bias_raw_minus_astra": 0.457,
+        "mae": 0.506,
+        "pearson_r": 0.8549,
+        "spearman_rho": 0.8383,
+        "equating_linear": {
+          "a": 1.3526,
+          "b": -1.8048,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "scheme": {
+        "n": 40,
+        "raw_mean": 4.237,
+        "astra_mean": 3.55,
+        "mean_bias_raw_minus_astra": 0.688,
+        "mae": 0.787,
+        "pearson_r": 0.5683,
+        "spearman_rho": 0.6235,
+        "equating_linear": {
+          "a": 1.9126,
+          "b": -4.5546,
+          "formula": "clip(a * y_raw + b, 1.0, 5.0)"
+        }
+      },
+      "l2_agreement": {
+        "matched": 20,
+        "total": 40,
+        "rate": 0.5
+      },
+      "pgix_agreement": {
+        "matched": 30,
+        "total": 40,
+        "rate": 0.75
+      }
     }
   },
   "historical_v41_chain_link": {

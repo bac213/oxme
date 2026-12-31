@@ -38,7 +38,7 @@ import export_v4_rag_packs as EXP  # noqa: E402
 from distill_pitfalls import select_balanced_lite_pitfalls  # noqa: E402
 
 APACHE2_RAG_DIR = OXME_ROOT / "apache2" / "rag"
-SUITE_VERSION = "1.0.0"
+SUITE_VERSION = "1.1.0"
 
 
 def _sha256(p: Path) -> str:

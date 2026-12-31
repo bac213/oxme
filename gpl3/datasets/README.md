@@ -1,4 +1,4 @@
-# OXME `v1.0.0-gpl3` Extra Labeled Dataset (`gpl3/datasets/`)
+# OXME `v1.1.0-gpl3` Extra Labeled Dataset (`gpl3/datasets/`)
 
 - **License**: `GPL-3.0-only` (see [`../LICENSE`](../LICENSE))
 - **Scope**: Additional project-level annotations (`eda_project_v4.1`) derived strictly from **GPL-3.0-compatible** open-hardware repositories (`GPL-3.0`, `LGPL-3.0`, `LGPL-2.1`, and one-way compatible **`CC-BY-SA-4.0`**) that cannot be included in `apache2/datasets/`.

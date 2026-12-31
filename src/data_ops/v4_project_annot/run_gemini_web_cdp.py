@@ -568,6 +568,8 @@ def main() -> int:
     ap.add_argument("--include-small", action="store_true", help="After remaining medium boards, continue seamlessly into 3-CAD interleaved small boards")
     ap.add_argument("--bench-suite", type=str, default="", choices=("", "anchor20", "hard20", "bench40"), help="Run isolated OXME-EDA-Bench suite into annotations_anchor20/<bench-tag>/ without overwriting primary annotations")
     ap.add_argument("--bench-tag", type=str, default="gemini_web_tasks_neon_v42", help="Output engine tag under annotations_anchor20/ when --bench-suite is set")
+    ap.add_argument("--manifest", type=str, default="", help="Custom JSON manifest (e.g. v2_flagship_gemini_web_manifest.json) to annotate into --out-dir")
+    ap.add_argument("--out-dir", type=str, default="", help="Output directory for --manifest mode (defaults to annotations_v2_expansion/<bench-tag>)")
     ap.add_argument("--retry-failed", type=int, default=1, help="In-session fresh-tab retries for transient board failures (keeps CDP authorization alive!)")
     ap.add_argument("--continue-to-main", action="store_true", help="After --bench-suite finishes, keep the same CDP connection alive and continue into unannotated main medium/large queue")
     args = ap.parse_args()
@@ -580,7 +582,24 @@ def main() -> int:
     q_all = DP.build_scale_queue(force=False)
     proj_by_id = {p["project_id"]: p for p in q_all}
     bench_out_dir: Optional[Path] = None
-    if args.bench_suite:
+    if args.manifest.strip():
+        bench_out_dir = Path(args.out_dir) if args.out_dir.strip() else (P.V4_CORPUS_DIR / "annotations_v2_expansion" / args.bench_tag)
+        bench_out_dir.mkdir(parents=True, exist_ok=True)
+        m_doc = json.loads(Path(args.manifest).read_text(encoding="utf-8"))
+        med_queue = []
+        for x in m_doc.get("projects") or []:
+            pid = x["project_id"]
+            if (bench_out_dir / f"{pid}.json").is_file():
+                continue
+            med_queue.append({
+                "project_id": pid,
+                "cad_source": x.get("cad_source", pid.split("__")[0]),
+                "sheet_count": int(x.get("n_sch_imgs") or x.get("sheet_count") or 1),
+                "active_ic_count": int(x.get("n_ics") or x.get("active_ic_count") or 1),
+                "comp_count": int(x.get("n_comps") or x.get("comp_count") or 0),
+            })
+        q_label = f"MANIFEST:{Path(args.manifest).stem}"
+    elif args.bench_suite:
         bench_out_dir = P.V4_CORPUS_DIR / "annotations_anchor20" / args.bench_tag
         bench_out_dir.mkdir(parents=True, exist_ok=True)
         b_path = OXME_ROOT / "apache2" / "benchmarks" / "oxme_eda_bench_40.json"

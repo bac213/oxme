@@ -1,10 +1,10 @@
 {
   "schema": "oxme.dataset-manifest.v1",
-  "suite_version": "1.0.0",
+  "suite_version": "1.1.0",
   "zone": "gpl3",
   "license_spdx": "GPL-3.0-only",
   "permissive_only": false,
-  "generated_at": "2026-12-27T20:36:44Z",
+  "generated_at": "2026-12-31T00:51:41Z",
   "annotation_schema": "eda_project_v4.1",
   "allowed_extra_spdx": [
     "CC BY-SA 4.0",
@@ -34,8 +34,8 @@
       "path": "v4_project_annotations_gpl3_extra.jsonl.gz",
       "records": 11,
       "raw_bytes": 508461,
-      "bytes": 155259,
-      "sha256": "f365cfa2202fc338a6329bef37bf0502ef41f9d91ecf67f560daef9a0c25a50a"
+      "bytes": 155258,
+      "sha256": "fad5b27e8dcc2a7219d065d3145100b70bf392c523198a3eef137d224c78aa36"
     }
   }
 }

@@ -1,6 +1,6 @@
-# Third-Party Open-Hardware Attribution Notices (`OXME v1.0.0-gpl3`, `gpl3/`)
+# Third-Party Open-Hardware Attribution Notices (`OXME v1.1.0-gpl3`, `gpl3/`)
 
-- **Generated At**: `2026-12-28 04:36:48`
+- **Generated At**: `2026-12-31 08:51:51`
 - **Zone License**: `GPL-3.0-only` (via one-way compatibility with `CC-BY-SA-4.0` per Creative Commons official GPLv3 compatibility designation)
 - **Extra GPL-3.0-Compatible Projects Included**: `11` (`{'CC-BY-SA-4.0': 11}`)
 - **Incompatible Projects Strictly Excluded**: `0` (`{}`)

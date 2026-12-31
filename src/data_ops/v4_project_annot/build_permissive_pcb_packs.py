@@ -135,7 +135,7 @@ def build_strict_license_index() -> Tuple[Dict[str, str], Dict[str, str]]:
             if repo and spdx:
                 by_repo[repo] = spdx
 
-    # 4. V4 license_audit_v4.json (authoritative override for all 2,073 permissive + 302 quarantined)
+    # 4. V4 license_audit_v4.json (authoritative override for all 2,073+ permissive + 302 quarantined)
     lic_v4 = P.V4_CORPUS_DIR / "license_audit_v4.json"
     if lic_v4.is_file():
         lv = json.loads(lic_v4.read_text(encoding="utf-8")).get("projects") or {}
@@ -148,6 +148,41 @@ def build_strict_license_index() -> Tuple[Dict[str, str], Dict[str, str]]:
             by_bid[_norm(raw)] = spdx
             if info.get("repo"):
                 by_repo[_norm(info["repo"])] = spdx
+
+    # 5. V2/V3 Pure-Permissive Expansion Manifests (KiCad v3, AD26 apache2, JLC Pro v3)
+    kc_v3 = P.DATASETS_DIR / "raw_cad" / "kicad_v3_expansion" / "apache2" / "manifest_apache2.jsonl"
+    if kc_v3.is_file():
+        for ln in kc_v3.read_text(encoding="utf-8", errors="replace").splitlines():
+            if not ln.strip():
+                continue
+            try:
+                it = json.loads(ln)
+            except Exception:
+                continue
+            spdx = str(it.get("license_spdx") or "").strip()
+            bid = _norm(it.get("board_id"))
+            repo = _norm(it.get("repo"))
+            if bid and spdx:
+                by_bid[bid] = spdx
+            if repo and spdx:
+                by_repo[repo] = spdx
+
+    for qm_p in (
+        P.DATASETS_DIR / "raw_cad" / "ad26_expansion" / "apache2" / "ad26_apache2_4gate_quality_manifest.json",
+        P.DATASETS_DIR / "raw_cad" / "jlc_raw" / "v3_deep_scan" / "jlc_v3_real_hw_quality_manifest.json",
+    ):
+        if qm_p.is_file():
+            qm = json.loads(qm_p.read_text(encoding="utf-8")).get("boards") or {}
+            for bid_k, it in qm.items():
+                spdx = str(it.get("license") or it.get("license_spdx") or "").strip()
+                if not spdx:
+                    continue
+                bid_n = _norm(bid_k)
+                by_bid[bid_n] = spdx
+                if bid_n.startswith("apache2_"):
+                    by_bid[bid_n[len("apache2_"):]] = spdx
+                if it.get("repo"):
+                    by_repo[_norm(it["repo"])] = spdx
 
     return by_bid, by_repo
 

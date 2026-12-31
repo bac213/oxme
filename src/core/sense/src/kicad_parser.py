@@ -1,4 +1,4 @@
-"""Fast streaming S-expression parser for KiCad 5/6/7/8/9 .kicad_pcb files.
+"""Fast streaming S-expression parser for KiCad 5/6/7/8/9/10 .kicad_pcb files.
 
 Converts any routed .kicad_pcb into a platform-independent BoardIR with:
 - Component list, intrinsic package dimensions (from pad envelope, immune to silkscreen bloat)
@@ -103,7 +103,47 @@ def parse_kicad_pcb_text(text: str, board_id: str = "board", source_path: str = 
         raise ValueError(f"Malformed kicad_pcb root: {source_path}")
 
     kicad_version = "unknown"
+    is_kicad10 = False
     net_names: Dict[int, str] = {}
+    name_to_id: Dict[str, int] = {}
+    next_synth_nid = [1]
+
+    def _resolve_net_ref(sub: List[Any]) -> Tuple[int, str]:
+        """Resolve KiCad 5-9 `(net <id> ["<name>"])` OR KiCad 10 `(net "<name>")`."""
+        if len(sub) < 2:
+            return 0, ""
+        if len(sub) >= 3:
+            nid = _to_int(sub[1], -1)
+            nname = str(sub[2])
+            if nid >= 0:
+                if nid > 0 and nname:
+                    net_names.setdefault(nid, nname)
+                    name_to_id.setdefault(nname, nid)
+                    if nid >= next_synth_nid[0]:
+                        next_synth_nid[0] = nid + 1
+                return nid, nname or net_names.get(nid, "")
+        tok = str(sub[1])
+        if not tok:
+            return 0, ""
+        if not is_kicad10:
+            try:
+                nid = int(tok)
+                if nid > 0:
+                    return nid, net_names.get(nid, "")
+                return 0, ""
+            except ValueError:
+                pass
+        # KiCad 10 quoted net-name string (e.g. `(net "/HDMI/D2_P")`)
+        nid = name_to_id.get(tok)
+        if nid is None:
+            while next_synth_nid[0] in net_names:
+                next_synth_nid[0] += 1
+            nid = next_synth_nid[0]
+            next_synth_nid[0] += 1
+            net_names[nid] = tok
+            name_to_id[tok] = nid
+        return nid, tok
+
     components: List[ComponentInfo] = []
 
     num_segments = 0
@@ -122,12 +162,17 @@ def parse_kicad_pcb_text(text: str, board_id: str = "board", source_path: str = 
 
         if tag == "version" and len(item) >= 2:
             kicad_version = str(item[1])
+            is_kicad10 = len(kicad_version) >= 4 and kicad_version[:4].isdigit() and int(kicad_version[:4]) >= 2026
 
         elif tag == "net" and len(item) >= 3:
             nid = _to_int(item[1], -1)
             nname = str(item[2])
             if nid >= 0:
                 net_names[nid] = nname
+                if nid > 0 and nname:
+                    name_to_id.setdefault(nname, nid)
+                    if nid >= next_synth_nid[0]:
+                        next_synth_nid[0] = nid + 1
 
         elif tag == "segment":
             num_segments += 1
@@ -139,7 +184,7 @@ def parse_kicad_pcb_text(text: str, board_id: str = "board", source_path: str = 
                     continue
                 stag = sub[0]
                 if stag == "net" and len(sub) >= 2:
-                    seg_net = _to_int(sub[1], 0)
+                    seg_net, _ = _resolve_net_ref(sub)
                 elif stag == "start" and len(sub) >= 3:
                     s_pt = (_to_float(sub[1]), _to_float(sub[2]))
                 elif stag == "end" and len(sub) >= 3:
@@ -157,7 +202,7 @@ def parse_kicad_pcb_text(text: str, board_id: str = "board", source_path: str = 
             num_segments += 1
             for sub in item[1:]:
                 if isinstance(sub, list) and len(sub) >= 2 and sub[0] == "net":
-                    nid = _to_int(sub[1], 0)
+                    nid, _ = _resolve_net_ref(sub)
                     if nid > 0:
                         routed_net_ids.add(nid)
 
@@ -165,7 +210,7 @@ def parse_kicad_pcb_text(text: str, board_id: str = "board", source_path: str = 
             num_vias += 1
             for sub in item[1:]:
                 if isinstance(sub, list) and len(sub) >= 2 and sub[0] == "net":
-                    nid = _to_int(sub[1], 0)
+                    nid, _ = _resolve_net_ref(sub)
                     if nid > 0:
                         routed_net_ids.add(nid)
 
@@ -176,7 +221,9 @@ def parse_kicad_pcb_text(text: str, board_id: str = "board", source_path: str = 
             for sub in item[1:]:
                 if isinstance(sub, list) and sub:
                     if sub[0] == "net" and len(sub) >= 2:
-                        z_net = _to_int(sub[1], 0)
+                        z_net, _ = _resolve_net_ref(sub)
+                    elif sub[0] == "net_name" and len(sub) >= 2 and z_net == 0:
+                        z_net, _ = _resolve_net_ref(["net", sub[1]])
                     elif sub[0] == "filled_polygon":
                         has_fill = True
             if z_net > 0 and has_fill:
@@ -201,7 +248,7 @@ def parse_kicad_pcb_text(text: str, board_id: str = "board", source_path: str = 
                     edge_ys.append(y)
 
         elif tag in ("footprint", "module"):
-            comp = _parse_footprint(item, net_names)
+            comp = _parse_footprint(item, net_names, _resolve_net_ref)
             if comp is not None:
                 components.append(comp)
 
@@ -282,7 +329,11 @@ def parse_kicad_pcb_text(text: str, board_id: str = "board", source_path: str = 
     )
 
 
-def _parse_footprint(item: List[Any], net_names: Dict[int, str]) -> Optional[ComponentInfo]:
+def _parse_footprint(
+    item: List[Any],
+    net_names: Dict[int, str],
+    resolve_net_ref: Any = None,
+) -> Optional[ComponentInfo]:
     fp_name = str(item[1]) if len(item) >= 2 and isinstance(item[1], str) else ""
     ref = ""
     value = ""
@@ -342,11 +393,14 @@ def _parse_footprint(item: List[Any], net_names: Dict[int, str]) -> Optional[Com
                     sx = _to_float(psub[1], 0.5)
                     sy = _to_float(psub[2], 0.5)
                 elif ptag == "net" and len(psub) >= 2:
-                    nid = _to_int(psub[1], 0)
-                    if len(psub) >= 3:
-                        nname = str(psub[2])
+                    if resolve_net_ref is not None:
+                        nid, nname = resolve_net_ref(psub)
                     else:
-                        nname = net_names.get(nid, "")
+                        nid = _to_int(psub[1], 0)
+                        if len(psub) >= 3:
+                            nname = str(psub[2])
+                        else:
+                            nname = net_names.get(nid, "")
             if nid > 0 and not nname:
                 nname = net_names.get(nid, "")
             gx, gy = _kicad_local_to_global(fx, fy, frot, lx, ly)

@@ -650,7 +650,7 @@ Var
     Line, Rest, PrjPath, JobOutJob, OutIrPath, PcbDocPath, LogPath, OutDir, PcbGeoPath, SchGeoPath: String;
     OutDoc, PcbDoc: IServerDocument;
 Begin
-    LogPath := 'e:\rwkk\tools\pcb-rag-judge-lab\tools_ad26\batch_run.log';
+    LogPath := 'E:\oxme\src\core\rag\tools_ad26\batch_run.log';
     AppendLog(LogPath, 'BATCH_START');
     WS := GetWorkspace;
     If WS = Nil Then
@@ -661,7 +661,7 @@ Begin
 
     Jobs := TStringList.Create;
     Try
-        Jobs.LoadFromFile('e:\rwkk\tools\pcb-rag-judge-lab\tools_ad26\batch_jobs.txt');
+        Jobs.LoadFromFile('E:\oxme\src\core\rag\tools_ad26\batch_jobs.txt');
 
         For I := 0 To Jobs.Count - 1 Do
         Begin
@@ -844,12 +844,12 @@ Var
     I, P1, P2, P3: Integer;
     Line, Rest, PrjPath, JobOutJob, OutIrPath, PcbDocPath, OutDir, SchGeoPath, LogPath: String;
 Begin
-    LogPath := 'e:\\rwkk\\tools\\pcb-rag-judge-lab\\tools_ad26\\batch_run.log';
+    LogPath := 'E:\oxme\src\core\rag\tools_ad26\batch_run.log';
     AppendLog(LogPath, 'SCH_BATCH_START');
     WS := GetWorkspace;
     Jobs := TStringList.Create;
     Try
-        Jobs.LoadFromFile('e:\\rwkk\\tools\\pcb-rag-judge-lab\\tools_ad26\\batch_jobs.txt');
+        Jobs.LoadFromFile('E:\oxme\src\core\rag\tools_ad26\batch_jobs.txt');
         For I := 0 To Jobs.Count - 1 Do
         Begin
             Line := Trim(Jobs[I]);

@@ -15,7 +15,7 @@ from typing import Any, Dict, Iterable, List, Optional, Tuple
 sys.dont_write_bytecode = True
 
 LAB_ROOT = Path(__file__).resolve().parent.parent
-GNN_LAB_ROOT = LAB_ROOT.parent / "pcb-gnn-lab"
+GNN_LAB_ROOT = (LAB_ROOT.parent / "pcb-gnn-lab") if (LAB_ROOT.parent / "pcb-gnn-lab" / "src").is_dir() else (LAB_ROOT.parent / "sense")
 EDA_CORE_CLI = LAB_ROOT.parent.parent / "packages" / "eda-core" / "target" / "release" / "eda-core-cli.exe"
 
 ARTIFACTS_DIR = LAB_ROOT / "artifacts"

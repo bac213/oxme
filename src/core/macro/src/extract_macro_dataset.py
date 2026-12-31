@@ -42,8 +42,9 @@ import torch
 # Enforce pure CPU locally (never touch local RTX 5060 Ti)
 os.environ["CUDA_VISIBLE_DEVICES"] = ""
 
-GNN_LAB_ROOT = Path(r"e:\rwkk\tools\pcb-gnn-lab")
-MACRO_LAB_ROOT = Path(r"e:\rwkk\tools\pcb-macro-lab")
+_HERE_MACRO = Path(__file__).resolve().parent
+GNN_LAB_ROOT = (_HERE_MACRO.parents[1] / "sense") if (_HERE_MACRO.parents[1] / "sense" / "src").is_dir() else (_HERE_MACRO.parents[1] / "pcb-gnn-lab")
+MACRO_LAB_ROOT = _HERE_MACRO.parent
 
 # Read-only import of universal classifiers & fast S-expr tokenizer (namespace-safe)
 import importlib.util as _ilu
